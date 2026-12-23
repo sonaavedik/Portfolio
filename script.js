@@ -742,3 +742,13 @@ document.querySelectorAll(".spin-star").forEach((star) => {
     spin.onfinish = () => (wobble.animationPlayState = "");
   };
 });
+
+// SciFM before and after slider
+(() => {
+  const box = document.getElementById("compare");
+  if (!box) return;
+  const range = box.querySelector("input");
+  const show = () => box.style.setProperty("--p", range.value + "%");
+  range.oninput = show;
+  show();
+})();

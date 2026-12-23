@@ -1273,8 +1273,8 @@ img.shot.natural {
   line-height: 1.35;
 }
 .navmap {
-  --tab: #d9d9d3;
-  --panel: #ebebe7;
+  --tab: #d5d2cc;
+  --panel: #e8e6e2;
 }
 :root[data-theme="dark"] .navmap {
   --tab: #414148;
@@ -1795,4 +1795,78 @@ img.shot.natural {
 .stars .spin-star {
   position: absolute;
   pointer-events: auto;
+}
+
+/* SciFM before and after slider */
+.compare {
+  --p: 50%;
+  position: relative;
+  aspect-ratio: 1040/631;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+}
+.compare img {
+  position: absolute;
+  inset: -1px;
+  width: calc(100% + 2px);
+  max-width: none;
+  height: calc(100% + 2px);
+  object-fit: cover;
+  object-position: top;
+}
+.compare .compare-before {
+  clip-path: inset(0 calc(100% - var(--p)) 0 0);
+}
+.compare input {
+  position: absolute;
+  top: 0;
+  left: -22px;
+  z-index: 1;
+  width: calc(100% + 44px);
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.compare input::-webkit-slider-runnable-track {
+  height: 100%;
+}
+.compare input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 44px;
+  height: 100%;
+}
+.compare input::-moz-range-thumb {
+  width: 44px;
+  height: 100%;
+  border: 0;
+}
+.compare-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--p);
+  width: 3px;
+  margin-left: -1.5px;
+  background: #e2674c;
+  pointer-events: none;
+}
+.compare-handle svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  box-sizing: content-box;
+  padding: 8px;
+  border-radius: 50%;
+  background: #e2674c;
+  color: #161616;
+  transform: translate(-50%, -50%);
+}
+.compare input:focus-visible + .compare-handle svg {
+  outline: 3px solid #161616;
+  box-shadow: 0 0 0 5px #fff;
 }

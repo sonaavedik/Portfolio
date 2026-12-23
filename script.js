@@ -1,11 +1,5 @@
 /* ==========================================================
-   script.js
-   Everything that makes the page interactive.
-   Each section below is labeled and independent of the others.
-   ========================================================== */
-
-/* ==========================================================
-   1. ROUTER: shows the home page or a case study page based on the # link in the address
+   1. ROUTER
    ========================================================== */
 const home = document.getElementById("home"),
   pages = [...document.querySelectorAll(".page")];
@@ -39,7 +33,7 @@ if (
     });
 
 /* ==========================================================
-   2. DARK MODE: the Dark mode button in the header
+   2. DARK MODE
    ========================================================== */
 const root = document.documentElement,
   btn = document.getElementById("theme");
@@ -103,9 +97,11 @@ new MutationObserver(() => {
 /* ==========================================================
    3. SONG PLAYER
    ========================================================== */
+
 (() => {
   // ============================================================
-  const SPOTIFY_TRACK_ID = "58ZvuqZgeuZMCbpCsH9E76";
+
+  const SPOTIFY_TRACK_ID = "40JQMs7D25XNqopygLGS42";
   // ============================================================
 
   const b = document.getElementById("play"),
@@ -118,6 +114,7 @@ new MutationObserver(() => {
   }
   if (!b || !SPOTIFY_TRACK_ID) return;
 
+  // Spotify calls this once its script has loaded; it builds the hidden player
   window.onSpotifyIframeApiReady = (api) => {
     api.createController(
       document.getElementById("spotify-embed"),
@@ -134,11 +131,12 @@ new MutationObserver(() => {
   document.head.append(script);
 
   b.onclick = () => player && player.togglePlay();
+  // pause when someone opens a project page
   addEventListener("hashchange", () => player && player.pause());
 })();
 
 /* ==========================================================
-   4. PORTRAIT
+   4. PORTRAIT: the photo card animates in when it scrolls into view
    ========================================================== */
 // same deal-in as the project tickets, played when the portrait scrolls into view
 (() => {
@@ -156,7 +154,7 @@ new MutationObserver(() => {
 })();
 
 /* ==========================================================
-   5. MEALY PROTOTYPE
+   5. MEALY PROTOTYPE: the clickable phone prototype (screens and tap areas come from the Figma file)
    ========================================================== */
 /* clickable Mealy prototype: screens, positions and links come from the Figma file (375 x 812 frames) */
 (() => {

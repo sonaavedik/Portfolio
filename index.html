@@ -1,0 +1,2159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <style>
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+      }
+      img {
+        max-width: 100%;
+      }
+    </style>
+
+    <title>The Working Catalog</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201000%201000%22%3E%3Cpolygon%20points=%22500.0%2C120.0%20611.7%2C366.3%20880.4%2C396.4%20680.7%2C578.7%20735.1%2C843.6%20500.0%2C710.0%20264.9%2C843.6%20319.3%2C578.7%20119.6%2C396.4%20388.3%2C366.3%22%20fill=%22%23f4c52f%22%20stroke=%22%23f4c52f%22%20stroke-width=%22100%22%20stroke-linejoin=%22round%22/%3E%3C/svg%3E"
+    />
+    <meta
+      name="claude:search"
+      content="Design portfolio website with ticket-style project cards. Browse UX and web design projects, open full case studies with wireframes, an interactive app prototype and before-and-after images, and see client work, skills and experience. Light by default with a dark mode button."
+    />
+    <meta name="claude:viewport-fit-sides" content="cover" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+     HEADER
+     ============================================================ -->
+    <div class="wrap">
+      <div class="top" id="top">
+        <a class="name" href="#top">Sona Avedikian</a>
+        <nav>
+          <a href="#about">about</a><a href="#experience">experience</a
+          ><a href="#contact">contact</a
+          ><button type="button" class="theme" id="theme" aria-pressed="false">
+            Dark mode
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     HOME PAGE
+     ============================================================ -->
+    <div id="home">
+      <div class="wrap">
+        <div class="hero">
+          <h1>
+            <span class="ln">Hi! I'm a product</span>
+            <span class="ln">designer who likes</span>
+            <span class="ln">understanding why</span>
+            <span class="ln">people use things</span>
+          </h1>
+          <div class="side-col">
+            <!-- DECORATIVE STARS-->
+            <div class="stars" aria-hidden="true">
+              <svg
+                class="star spin"
+                style="
+                  --r0: 0deg;
+                  --k: 1;
+                  --c: #e2674c;
+                  --s: 40px;
+                  --d: 1.56s;
+                  --w: 0s;
+                  left: 0px;
+                  top: 14px;
+                "
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="50.0,10.0 64.1,30.6 88.0,37.6 72.8,57.4 73.5,82.4 50.0,74.0 26.5,82.4 27.2,57.4 12.0,37.6 35.9,30.6"
+                />
+              </svg>
+              <svg
+                class="star spin"
+                style="
+                  --r0: 10deg;
+                  --k: -1;
+                  --c: #f4c52f;
+                  --s: 30px;
+                  --d: 1.17s;
+                  --w: -0.39s;
+                  left: 58px;
+                  top: 0px;
+                "
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="50.0,10.0 64.1,30.6 88.0,37.6 72.8,57.4 73.5,82.4 50.0,74.0 26.5,82.4 27.2,57.4 12.0,37.6 35.9,30.6"
+                />
+              </svg>
+              <svg
+                class="star spin"
+                style="
+                  --r0: 20deg;
+                  --k: -1;
+                  --c: #2545c9;
+                  --s: 36px;
+                  --d: 1.95s;
+                  --w: -0.65s;
+                  left: 106px;
+                  top: 16px;
+                "
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="50.0,10.0 64.1,30.6 88.0,37.6 72.8,57.4 73.5,82.4 50.0,74.0 26.5,82.4 27.2,57.4 12.0,37.6 35.9,30.6"
+                />
+              </svg>
+              <svg
+                class="star spin"
+                style="
+                  --r0: 32deg;
+                  --k: 1;
+                  --c: #e2674c;
+                  --s: 25px;
+                  --d: 0.98s;
+                  --w: -0.2s;
+                  left: 156px;
+                  top: 2px;
+                "
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="50.0,10.0 64.1,30.6 88.0,37.6 72.8,57.4 73.5,82.4 50.0,74.0 26.5,82.4 27.2,57.4 12.0,37.6 35.9,30.6"
+                />
+              </svg>
+              <svg
+                class="star spin"
+                style="
+                  --r0: 45deg;
+                  --k: 1;
+                  --c: #f4c52f;
+                  --s: 33px;
+                  --d: 1.37s;
+                  --w: -1.04s;
+                  left: 194px;
+                  top: 18px;
+                "
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="50.0,10.0 64.1,30.6 88.0,37.6 72.8,57.4 73.5,82.4 50.0,74.0 26.5,82.4 27.2,57.4 12.0,37.6 35.9,30.6"
+                />
+              </svg>
+            </div>
+            <div class="player">
+              <button
+                type="button"
+                id="play"
+                aria-pressed="false"
+                aria-label="Play sample sound"
+              >
+                <svg
+                  viewBox="0 0 12 12"
+                  width="12"
+                  height="12"
+                  aria-hidden="true"
+                >
+                  <path id="icon" d="M2 1l9 5-9 5z" fill="currentColor" />
+                </svg>
+              </button>
+              <p>
+                <small>Currently listening to</small
+                ><span>Right Where You Want Me, Jesse McCartney</span>
+              </p>
+            </div>
+            <!-- ==========================================================
+             SONG PLAYER 
+             ========================================================== -->
+            <div class="song-embed" aria-hidden="true">
+              <div id="spotify-embed"></div>
+            </div>
+            <p>
+              UX research and design student, first semester, University of
+              Michigan School of Information. Interested in how the way people
+              find information shapes whether they use the services meant for
+              them.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+       HOME: PROJECT CARDS
+       ============================================================ -->
+      <main class="wrap">
+        <div class="work" id="work">
+          <article style="--i: 0">
+            <div class="cast">
+              <a class="ticket" href="#mealy"
+                ><header><span>Mealy</span></header>
+                <dl>
+                  <div>
+                    <dt>Type</dt>
+                    <dd>Mobile app design</dd>
+                  </div>
+                  <div>
+                    <dt>Year</dt>
+                    <dd>2026</dd>
+                  </div>
+                </dl>
+                <figure>
+                  <img
+                    src="img/mealy-card.jpg"
+                    alt="Mealy logo: a steaming bowl on a yellow circle"
+                  /></figure
+              ></a>
+            </div>
+            <p>
+              A meal-planning app for older adults adjusting their eating
+              habits, with a dashboard that adapts to each person's goals.
+            </p>
+            <a class="more" href="#mealy">View project</a>
+          </article>
+          <article style="--i: 1">
+            <div class="cast">
+              <a class="ticket" href="#scifm"
+                ><header><span>SciFM Site</span></header>
+                <dl>
+                  <div>
+                    <dt>Type</dt>
+                    <dd>Website redesign</dd>
+                  </div>
+                  <div>
+                    <dt>Year</dt>
+                    <dd>2026</dd>
+                  </div>
+                </dl>
+                <figure>
+                  <img
+                    src="img/scifm-card.jpg"
+                    alt="SciFM27 logo in white and orange on a dark navy background"
+                  /></figure
+              ></a>
+            </div>
+            <p>
+              A redesign and new information architecture for the website of
+              SciFM, an annual conference series on AI for science.
+            </p>
+            <a class="more" href="#scifm">View project</a>
+          </article>
+          <!-- HIDDEN for now (Washtenaw ID card): <article style="- -i:2"><div class="cast"><a class="ticket" href="#washtenaw-id"><header><span>Washtenaw ID</span></header>
+<dl><div><dt>Type</dt><dd>UX research</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl>
+<figure><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#2545c9"/><circle cx="330" cy="60" r="90" fill="#f0a6c8"/><rect x="60" y="60" width="200" height="128" rx="12" fill="#f2efe6" transform="rotate(-10 160.0 124.0)"/><g transform="rotate(-10 160 124)"><rect x="60" y="74" width="200" height="22" rx="0" fill="#f4c52f"/><rect x="78" y="110" width="54" height="62" rx="4" fill="#161616"/><circle cx="105" cy="130" r="12" fill="#f2efe6"/><path d="M85 172a20 22 0 0 1 40 0z" fill="#f2efe6"/><rect x="148" y="114" width="90" height="8" rx="0" fill="#161616"/><rect x="148" y="132" width="66" height="8" rx="0" fill="#161616"/><rect x="148" y="150" width="78" height="8" rx="0" fill="#f4c52f"/></g><rect x="136" y="130" width="200" height="128" rx="12" fill="#f2efe6" transform="rotate(7 236.0 194.0)"/><g transform="rotate(7 236 194)"><rect x="136" y="144" width="200" height="22" rx="0" fill="#176b4d"/><rect x="154" y="180" width="54" height="62" rx="4" fill="#161616"/><circle cx="181" cy="200" r="12" fill="#f2efe6"/><path d="M161 242a20 22 0 0 1 40 0z" fill="#f2efe6"/><rect x="224" y="184" width="90" height="8" rx="0" fill="#161616"/><rect x="224" y="202" width="66" height="8" rx="0" fill="#161616"/><rect x="224" y="220" width="78" height="8" rx="0" fill="#176b4d"/></g></svg><figcaption>Placeholder art</figcaption></figure></a></div>
+<p>Research with the Washtenaw County Clerk's Office on why fewer residents apply for the County ID, and how trained community organizations could help reach them.</p><a class="more" href="#washtenaw-id">View project</a></article> -->
+          <article style="--i: 3">
+            <div class="cast">
+              <a class="ticket" href="#course-catalog"
+                ><header><span>Course Catalog</span></header>
+                <dl>
+                  <div>
+                    <dt>Type</dt>
+                    <dd>Website</dd>
+                  </div>
+                  <div>
+                    <dt>Year</dt>
+                    <dd>2026</dd>
+                  </div>
+                </dl>
+                <figure>
+                  <img
+                    src="img/catalog-card.jpg"
+                    alt="Block M favicon of the UMSI Course Catalog"
+                  /></figure
+              ></a>
+            </div>
+            <p>
+              A website that turns UMSI's course spreadsheet into a catalog
+              students can search and filter through.
+            </p>
+            <a class="more" href="#course-catalog">View project</a>
+          </article>
+          <article style="--i: 4">
+            <div class="cast">
+              <a class="ticket" href="#client-work"
+                ><header><span>Fun!</span></header>
+                <dl>
+                  <div>
+                    <dt>Type</dt>
+                    <dd>Branding and illustration</dd>
+                  </div>
+                  <div>
+                    <dt>Includes</dt>
+                    <dd>Logos, icons, animation, web</dd>
+                  </div>
+                </dl>
+                <figure>
+                  <img
+                    src="img/side-sos-logo.gif"
+                    alt="Animated Summer of Stories at Farmington Community Library logo over a campfire at dusk"
+                  /></figure
+              ></a>
+            </div>
+            <p>
+              Branding client work, personal design projects, and illustrations.
+            </p>
+            <a class="more" href="#client-work">View work</a>
+          </article>
+        </div>
+
+        <!-- ============================================================
+         HOME: ABOUT
+         ============================================================ -->
+        <section id="about">
+          <h2>About</h2>
+          <div class="about">
+            <figure class="portrait">
+              <img src="img/IMG_00723.jpg" alt="portrait" />
+            </figure>
+            <div>
+              <p>
+                I’m a product designer and researcher earning my Masters in
+                Information Science at the University of Michigan. My focus is
+                on UX research and design with an interest in user centered
+                agile development.
+              </p>
+              <p>
+                Before coming to UMICH I worked as a graphic designer and
+                illustrator, and have worked with publishing houses like Harper
+                Collins and MacMillan to create editorial illustrations.
+                Currently, I’m working as a web designer for the Michigan
+                Institute of Computational Discovery (MICDE) to redesign their
+                landing page and as a graphic design fellow at the Center for
+                Academic Innovation.
+              </p>
+              <p>
+                Outside of design I like playing video games and learning chess!
+                (I’m at 1200 right now)
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================
+         HOME: SKILLS
+         ============================================================ -->
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul class="skills">
+            <li>
+              <span class="chip" style="background: #e2674c; color: #fff"
+                ><svg
+                  viewBox="0 0 32 32"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M23.6,11.6c1-0.6,1.7-1.5,2.1-2.6c0.4-1.1,0.4-2.2,0.1-3.3c-0.3-1.1-1-2-1.9-2.7c-0.9-0.7-2.1-1-3.2-1h-9.2	c-1.2,0-2.3,0.4-3.2,1C7.2,3.7,6.6,4.7,6.2,5.7C5.9,6.8,5.9,8,6.3,9c0.4,1.1,1.1,2,2.1,2.6c-0.7,0.5-1.4,1.1-1.8,1.9	C6.2,14.3,6,15.1,6,16c0,0.9,0.2,1.7,0.6,2.5c0.4,0.8,1,1.4,1.8,1.9c-1,0.6-1.7,1.5-2.1,2.6c-0.4,1.1-0.4,2.2-0.1,3.3	c0.3,1.1,1,2,2,2.7c0.9,0.7,2.1,1,3.2,1c1.4,0,2.8-0.6,3.9-1.5c1-1,1.6-2.3,1.6-3.7v-4.8c1,0.9,2.3,1.4,3.6,1.4h0.1	c1.2,0,2.3-0.4,3.2-1c0.9-0.7,1.6-1.6,1.9-2.7c0.3-1.1,0.3-2.2-0.1-3.3C25.3,13.1,24.5,12.2,23.6,11.6z M16.9,3.7h3.7	c0.5,0,1,0,1.4,0.2c0.5,0.2,0.9,0.4,1.2,0.8c0.4,0.3,0.6,0.7,0.8,1.2s0.3,0.9,0.3,1.4c0,0.5-0.1,1-0.3,1.4c-0.2,0.4-0.5,0.8-0.8,1.2	c-0.4,0.3-0.8,0.6-1.2,0.8c-0.5,0.2-1,0.2-1.4,0.2h-3.7V3.7z M11.4,3.7h3.7v7h-3.7c-0.9,0-1.8-0.4-2.4-1.1C8.3,9,8,8.1,8,7.2	s0.4-1.8,1-2.4C9.6,4.2,10.5,3.8,11.4,3.7L11.4,3.7z M7.8,16c0-0.9,0.4-1.8,1.1-2.5c0.7-0.7,1.6-1,2.6-1h3.7v7h-3.7	c-1,0-1.9-0.4-2.6-1C8.2,17.8,7.8,16.9,7.8,16L7.8,16z M15.1,24.7c0,1-0.4,1.9-1.1,2.5c-0.7,0.7-1.6,1-2.6,1c-0.5,0-1,0-1.4-0.2	c-0.5-0.2-0.9-0.4-1.2-0.7c-0.4-0.3-0.6-0.7-0.8-1.2c-0.2-0.4-0.3-0.9-0.3-1.4c0-0.5,0.1-1,0.3-1.4c0.2-0.4,0.5-0.8,0.8-1.2	c0.4-0.3,0.8-0.6,1.2-0.8c0.5-0.2,1-0.2,1.4-0.2h3.7L15.1,24.7z M20.6,19.5h-0.1c-0.9,0-1.8-0.4-2.4-1.1c-0.6-0.7-1-1.5-1-2.4	c0-0.9,0.4-1.8,1-2.4c0.6-0.7,1.5-1,2.4-1.1h0.1c0.5,0,1,0,1.4,0.2c0.5,0.2,0.9,0.4,1.2,0.8c0.4,0.3,0.6,0.7,0.8,1.2	c0.2,0.4,0.3,0.9,0.3,1.4c0,0.5-0.1,1-0.3,1.4c-0.2,0.4-0.5,0.8-0.8,1.2c-0.4,0.3-0.8,0.6-1.2,0.8C21.6,19.5,21.1,19.5,20.6,19.5	L20.6,19.5z"
+                  /></svg
+              ></span>
+              <div>
+                <h3>Figma</h3>
+                <p>Wireframing, prototyping, components, motion</p>
+              </div>
+            </li>
+            <li>
+              <span class="chip" style="background: #f4c52f; color: #161616"
+                ><svg
+                  viewBox="0 0 32 32"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"
+                  />
+                  <path
+                    d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"
+                  />
+                  <path
+                    d="M5.91 15H26.080000000000002V17H5.91z"
+                    transform="rotate(-75 15.996 16)"
+                  /></svg
+              ></span>
+              <div>
+                <h3>HTML and CSS</h3>
+                <p>Accessibility, responsive design, layout</p>
+              </div>
+            </li>
+            <li>
+              <span class="chip" style="background: #f4c52f; color: #161616"
+                ><span class="abbr" aria-hidden="true">Ai</span></span
+              >
+              <div>
+                <h3>Adobe Illustrator</h3>
+                <p>Illustration, vector graphics, print design</p>
+              </div>
+            </li>
+            <li>
+              <span class="chip" style="background: #2545c9; color: #fff"
+                ><svg
+                  viewBox="0 0 32 32"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M23.4882,9.14v2.9663a4.2843,4.2843,0,0,1-4.173,4.2352H12.6431a3.4077,3.4077,0,0,0-3.34,3.3945v6.3607c0,1.81,1.5742,2.8751,3.34,3.3945a11.1762,11.1762,0,0,0,6.6721,0c1.6817-.4869,3.34-1.4668,3.34-3.3945V23.55H15.983v-.8486H25.9951c1.9414,0,2.6648-1.3542,3.34-3.3867a11.4642,11.4642,0,0,0,0-6.7889c-.48-1.9327-1.3961-3.3867-3.34-3.3867ZM19.7356,25.2476a1.2731,1.2731,0,1,1-1.2534,1.269A1.2607,1.2607,0,0,1,19.7356,25.2476Z"
+                  />
+                  <path
+                    fill="none"
+                    d="M19.7356,25.2476a1.2731,1.2731,0,1,1-1.2534,1.269A1.2607,1.2607,0,0,1,19.7356,25.2476Z"
+                  />
+                  <path
+                    d="M15.8351,2a19.0717,19.0717,0,0,0-3.192.2725c-2.8268.4994-3.34,1.5447-3.34,3.4723V8.2909h6.68V9.14H6.7962a4.1708,4.1708,0,0,0-4.173,3.3867,12.4855,12.4855,0,0,0,0,6.7889c.4748,1.9776,1.6088,3.3867,3.55,3.3867H8.47V19.65a4.2449,4.2449,0,0,1,4.173-4.15h6.6721a3.3654,3.3654,0,0,0,3.34-3.3944V5.745a3.729,3.729,0,0,0-3.34-3.4723A20.8377,20.8377,0,0,0,15.8351,2ZM12.2226,4.0478a1.2731,1.2731,0,1,1-1.2534,1.2768A1.2675,1.2675,0,0,1,12.2226,4.0478Z"
+                  />
+                  <path
+                    fill="none"
+                    d="M12.2226,4.0478a1.2731,1.2731,0,1,1-1.2534,1.2768A1.2675,1.2675,0,0,1,12.2226,4.0478Z"
+                  /></svg
+              ></span>
+              <div>
+                <h3>Python</h3>
+                <p>Data cleaning, analysis, scripting</p>
+              </div>
+            </li>
+            <li>
+              <span class="chip" style="background: #2545c9; color: #fff"
+                ><span class="abbr" aria-hidden="true">Ae</span></span
+              >
+              <div>
+                <h3>After Effects</h3>
+                <p>Motion graphics, animation, video</p>
+              </div>
+            </li>
+            <li>
+              <span class="chip" style="background: #e2674c; color: #fff"
+                ><svg
+                  class="tile"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"
+                  /></svg
+              ></span>
+              <div>
+                <h3>JavaScript</h3>
+                <p>Interactivity, working with data, search and filtering</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============================================================
+         HOME: EXPERIENCE
+         ============================================================ -->
+        <section id="experience">
+          <h2>Experience</h2>
+          <ol class="jobs">
+            <li>
+              <h3>Graphic Design Fellow</h3>
+              <p class="org">
+                University of Michigan Center for Academic Innovation
+              </p>
+              <p class="when">Sep 2026 to present</p>
+              <p>
+                Designed marketing materials and icon systems for Michigan
+                Online certificate programs.
+              </p>
+            </li>
+            <li>
+              <h3>Web Designer</h3>
+              <p class="org">
+                Michigan Institute for Computational Discovery and Engineering
+                (MICDE)
+              </p>
+              <p class="when">Jul 2026 to present</p>
+              <p>
+                Redesigned the SciFM conference website and restructured its
+                information architecture.
+              </p>
+            </li>
+            <li>
+              <h3>Graphic Designer</h3>
+              <p class="org">Farmington Community Library</p>
+              <p class="when">Jun 2022 to Mar 2026</p>
+              <p>
+                Designed print and digital marketing that supported a 24.2%
+                year-over-year increase in program attendance.
+              </p>
+            </li>
+          </ol>
+          <a
+            class="btn"
+            href="https://drive.google.com/file/d/1kXD6uw3-zZGnl2Pyf_TH4y5nW84G50hh/view?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            >View resume</a
+          >
+        </section>
+
+        <!-- ============================================================
+         HOME: CONTACT
+         ============================================================ -->
+        <section id="contact">
+          <h2>Contact</h2>
+          <p>
+            Email: sonagavny@gmail.com<br />LinkedIn:
+            <a
+              href="https://www.linkedin.com/in/sona-a-2990ab195"
+              target="_blank"
+              rel="noopener"
+              >linkedin.com/in/sona-a-2990ab195</a
+            >
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- ============================================================
+     CASE STUDY PAGE: Washtenaw County ID (hidden for now). To show it again, change the id to p-washtenaw-id and restore its card in the project cards above.
+     ============================================================ -->
+    <div class="page wrap" id="p-hidden-washtenaw-id" hidden>
+      <a class="back" href="#work">Back to all projects</a>
+      <h1 tabindex="-1">Washtenaw County ID</h1>
+      <p class="lede">
+        Research with the Washtenaw County Clerk's Office that reframed a
+        declining ID program's problem, from public awareness to giving
+        community organizations what they need to refer residents.
+      </p>
+      <dl>
+        <div>
+          <dt>Role</dt>
+          <dd><span class="todo">Your role</span></dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Team 3, SI 500. <span class="todo">Teammates</span></dd>
+        </div>
+        <div>
+          <dt>Partner</dt>
+          <dd>Washtenaw County Clerk's Office</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>Fall 2026</dd>
+        </div>
+      </dl>
+      <ul class="stats">
+        <li><b>8</b><span>stakeholder interviews</span></li>
+        <li><b>2</b><span>expert meetings</span></li>
+        <li><b>4</b><span>ID program websites reviewed</span></li>
+        <li><b>~250</b><span>affinity notes</span></li>
+      </ul>
+      <figure class="logo-hero">
+        <img
+          src="img/wash-clerk-logo.png"
+          alt="Washtenaw County Clerk and Register of Deeds logo"
+        />
+      </figure>
+      <div class="block">
+        <h2>Context</h2>
+        <div>
+          <p>
+            Many people need a current ID for housing, healthcare, banking and
+            food banks, but can't get a state ID because of missing documents, a
+            changed name or no fixed address. In 2015 Washtenaw County became
+            the first in the Midwest to offer its own ID as an alternative.
+          </p>
+          <p>
+            Applications have declined since, and in 2025 the Clerk's Office
+            received a Department of Homeland Security subpoena for program
+            records. Trust in government shaped every part of our project.
+          </p>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Research</h2>
+        <div>
+          <p>
+            We started by asking how the Clerk's Office could raise awareness
+            through advertising, with residents who did and didn't already have
+            an ID as two audiences.
+          </p>
+          <p>
+            <b>Interviews:</b> eight semi-structured interviews with people in
+            healthcare, social services, education, local government and
+            research, including a bilingual outreach coordinator, a social
+            worker, a school superintendent and a county commissioner.
+          </p>
+          <p>
+            <b>Expert meetings:</b> the Clerk's Office on current operations,
+            and a community advocate who helped launch the program.
+          </p>
+          <p>
+            <b>Website review:</b> how Washtenaw, Detroit, Kalamazoo County and
+            IDNYC explain eligibility, applying and benefits.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/wash-site-comparison.jpg"
+          alt="Comparison of the Washtenaw County ID and Detroit ID websites: who can apply, where and cost, requirements, and uses listed"
+          loading="lazy"
+        />
+      </div>
+      <div class="block">
+        <h2>Synthesis</h2>
+        <div>
+          <p>
+            Every source got an ID in a shared spreadsheet so each note could be
+            traced back to where it came from. Over two interpretation sessions
+            we built an
+            <a
+              href="https://www.figma.com/board/Qkl2iyW5SjaAbuanBTEApJ/Team3-SI-500-Affinity-Wall?node-id=0-1&amp;t=MxufFBu4GZmu1dkX-1"
+              target="_blank"
+              rel="noopener"
+              >affinity wall in Figma</a
+            >: about 250 notes became 19 themes, then 6, then 3 key findings.
+          </p>
+          <img
+            class="shot natural wide"
+            src="img/wash-databank-full.jpg"
+            alt="Our shared research spreadsheet. Each row logs a source ID, source type, question, quote and affinity note."
+            loading="lazy"
+          /><img
+            class="shot natural wide"
+            src="img/wash-affinity-wall.jpg"
+            alt="The full affinity wall in Figma. Yellow notes on the left are grouped into blue clusters, then pink meta clusters, then green meta-meta clusters, with a parking lot for notes that didn't fit."
+            loading="lazy"
+          />
+          <p class="proto-note">
+            The full wall, from yellow notes to blue clusters, pink meta
+            clusters and green meta-meta clusters.
+          </p>
+        </div>
+      </div>
+      <div class="block">
+        <h2>The pivot</h2>
+        <div>
+          <p>
+            Interviews showed awareness was only one step. Staff at community
+            organizations often didn't know who qualifies, what documents to
+            bring or how to answer privacy questions, so a chance to refer
+            someone ended with general information. Three pieces of feedback
+            moved us:
+          </p>
+          <ul>
+            <li>
+              Our instructor pushed us to narrow to residents without government
+              ID and the organizations that serve them.
+            </li>
+            <li>
+              Our partner told us outreach rests on one staff member, and
+              organizations had asked for training materials.
+            </li>
+            <li>
+              Peers pushed us to tie every theme to multiple sources and make
+              materials adaptable, which led to the referral checklist idea.
+            </li>
+          </ul>
+          <p>
+            <b>New question:</b> How might we increase engagement through
+            training so more community organizations can do outreach to the
+            residents who need the ID?
+          </p>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Key findings</h2>
+        <div>
+          <ol>
+            <li>
+              <b>Staff hesitate to refer without clear information.</b> A social
+              worker called the 300-point document system hard to recall on the
+              spot, and the county site links to a PDF instead of explaining it.
+              Staff also couldn't answer privacy questions, even though the
+              program doesn't store applicant data and none was handed over.
+            </li>
+            <li>
+              <b>Staff don't see where the ID fits their clients' needs.</b> A
+              Meals on Wheels staffer said they'd mention it only with a clear
+              reason, like an expired ID being rejected. The Clerk's Office
+              itself said the card has little practical benefit today.
+            </li>
+            <li>
+              <b>Organizations are ready to help with the right training.</b>
+              The ones the office contacted were open to training materials and
+              referrals, but need step-by-step guidance for when a resident asks
+              what to bring or where to go.
+            </li>
+          </ol>
+        </div>
+        <div
+          class="shot"
+          style="background: #2545c9"
+          role="img"
+          aria-label="Image placeholder: key quotes from interviews"
+        >
+          <span>Image: key quotes from interviews</span>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Recommendations</h2>
+        <div>
+          <ul>
+            <li>
+              <b>Practical training materials:</b> a program overview, a guide
+              to the 300-point system, application steps with locations and
+              fees, and a referral checklist, in printable and digital formats.
+            </li>
+            <li>
+              <b>Transparency about privacy:</b> a FAQ on what's collected and
+              kept, without promising zero risk, so residents can make informed
+              decisions.
+            </li>
+            <li>
+              <b>Referral guidance tailored to each organization:</b> shared
+              core information, with checklists adapted to how a housing or
+              health organization actually works.
+            </li>
+            <li>
+              <b>Organizations as trusted intermediaries:</b> they inform and
+              refer, and the Clerk's Office keeps responsibility for eligibility
+              and administration.
+            </li>
+          </ul>
+          <p>
+            The training materials and privacy information come first, because
+            they address the knowledge and trust gaps underneath everything
+            else. We proposed rolling them out in three phases: develop them
+            with the Clerk's Office, pilot with a few interested organizations,
+            then refine and expand.
+          </p>
+        </div>
+        <div
+          class="shot"
+          style="background: #176b4d"
+          role="img"
+          aria-label="Image placeholder: training materials concept"
+        >
+          <span>Image: training materials concept</span>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Limitations</h2>
+        <div>
+          <p>
+            We heard from service providers and officials, not from residents
+            without ID, so their voices are the next thing to include. Whether
+            training leads to more referrals or applications is still untested.
+          </p>
+        </div>
+      </div>
+      <a class="next" href="#course-catalog"
+        >Next project: UMSI Course Catalog</a
+      >
+    </div>
+
+    <!-- ============================================================
+     CASE STUDY PAGE: SciFM site
+     ============================================================ -->
+    <div class="page wrap" id="p-scifm" hidden>
+      <a class="back" href="#work">Back to all projects</a>
+      <h1 tabindex="-1">SciFM Site Redesign</h1>
+      <p class="lede">
+        A redesign of the SciFM conference website, with a new look and a
+        reorganized information architecture.
+      </p>
+      <dl>
+        <div>
+          <dt>Role</dt>
+          <dd>Website designer</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Team of 2</dd>
+        </div>
+        <div>
+          <dt>For</dt>
+          <dd>
+            Michigan Institute for Computational Discovery and Engineering
+            (MICDE)
+          </dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>June to December 2026</dd>
+        </div>
+        <div>
+          <dt>Links</dt>
+          <dd>
+            <a
+              href="https://www.scifmconferences.org/"
+              target="_blank"
+              rel="noopener"
+              >Live site</a
+            >
+          </dd>
+        </div>
+      </dl>
+      <figure>
+        <img
+          class="lead-img"
+          src="img/scifm-hero-large.jpg"
+          width="2422"
+          height="1342"
+          alt="Redesigned SciFM home page, with a dark hero, the conference tagline and key facts"
+        />
+      </figure>
+      <div class="block">
+        <h2>Overview</h2>
+        <div>
+          <p>
+            SciFM is an annual conference series on foundation models and AI
+            agents for science, founded by MICDE at the University of Michigan
+            in 2024. It brings together researchers from universities, national
+            labs and industry.
+          </p>
+          <p>
+            We redesigned the site and redid its information architecture. The
+            old menu gave each conference year its own tab. The new one has four
+            items: the upcoming conference, About, Past Conferences and Library.
+          </p>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Problem</h2>
+        <div>
+          <p>
+            We met with the SciFM site committee to discuss what needed to
+            change. They wanted SciFM to have a clear identity of its own, so
+            the next host school wouldn’t have to worry about rebranding it to
+            fit their school. The new site also needed to cover four things.
+          </p>
+          <ul style="padding: 0; list-style: none">
+            <li>
+              <b>Next conference.</b> Sections that link to the next
+              conference’s site.
+            </li>
+            <li>
+              <b>Navigation.</b> A menu that still makes sense as the series
+              grows, since there would no longer be room to list every
+              conference page.
+            </li>
+            <li>
+              <b>Accessibility.</b> Information that meets WCAG AA standards.
+            </li>
+            <li><b>Sponsors.</b> A way to highlight sponsors.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Findings</h2>
+        <div>
+          <ul style="margin-top: 0; padding: 0; list-style: none">
+            <li>
+              <b>No clear introduction.</b> The landing page had no hero section
+              explaining what SciFM was, and no links to the current conference.
+            </li>
+            <li><b>Hard to skim.</b> The content was one wall of text.</li>
+            <li>
+              <b>Duplicate pages.</b> The About page and the landing page were
+              exactly the same.
+            </li>
+            <li>
+              <b>Inconsistent styling.</b> Each conference page looked
+              different.
+            </li>
+            <li>
+              <b>No visual identity.</b> There was no branding or imagery
+              describing what SciFM was about.
+            </li>
+          </ul>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Original site, scrollable"
+          >
+            <img
+              src="img/scifm-original-full.jpg"
+              width="1431"
+              height="2292"
+              loading="lazy"
+              alt="Original SciFM site: a menu with a tab for each conference year above a long About page, magazine issues and a sponsor footer"
+            />
+          </div>
+          <p>Original landing page</p>
+        </div>
+      </div>
+      <div class="navmap">
+        <h2>Navigation map</h2>
+        <div class="panel">
+          <h3>Original site</h3>
+          <p>
+            Every conference year had its own tab, and SciFM24 left the site for
+            MICDE’s.
+          </p>
+          <ul class="map old">
+            <li><b>About</b></li>
+            <li>
+              <b>SciFM26 Conference</b>
+              <ul>
+                <li>Registration</li>
+                <li>Program</li>
+                <li>Travel</li>
+              </ul>
+            </li>
+            <li>
+              <b>SciFM25 Conference</b>
+              <ul>
+                <li>Registration</li>
+                <li>Program</li>
+                <li>Speakers &amp; Panelists</li>
+                <li>Discover Ann Arbor</li>
+              </ul>
+            </li>
+            <li>
+              <b>SciFM24 Conference</b>
+              <ul>
+                <li>Linked out to the MICDE site</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Redesigned site</h3>
+          <p>
+            The upcoming conference comes first, and earlier years, now
+            including SciFM24, are grouped under Past Conferences.
+          </p>
+          <ul class="map new">
+            <li>
+              <b>SciFM27</b>
+              <ul>
+                <li>Registration</li>
+                <li>Program</li>
+                <li>Speakers &amp; Panelists</li>
+                <li>Travel</li>
+              </ul>
+            </li>
+            <li><b>About</b></li>
+            <li>
+              <b>Past Conferences</b>
+              <ul class="years">
+                <li>
+                  <b>SciFM24</b>
+                  <ul>
+                    <li>Registration</li>
+                    <li>Program</li>
+                    <li>Speakers &amp; Panelists</li>
+                    <li>Discover Ann Arbor</li>
+                  </ul>
+                </li>
+                <li>
+                  <b>SciFM25</b>
+                  <ul>
+                    <li>Registration</li>
+                    <li>Program</li>
+                    <li>Speakers &amp; Panelists</li>
+                    <li>Discover Ann Arbor</li>
+                  </ul>
+                </li>
+                <li>
+                  <b>SciFM26</b>
+                  <ul>
+                    <li>Registration</li>
+                    <li>Program</li>
+                    <li>Travel</li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><b>Library</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Wireframes</h2>
+        <div>
+          <div class="figs">
+            <div class="fig">
+              <div
+                class="tall"
+                tabindex="0"
+                role="region"
+                aria-label="Section breakdown wireframe, scrollable"
+              >
+                <img
+                  src="img/scifm-wire-1.jpg"
+                  width="1044"
+                  height="2371"
+                  loading="lazy"
+                  alt="Section breakdown wireframe"
+                />
+              </div>
+              <p>
+                A breakdown of which sections to include, testing how to split
+                up the original site’s large blocks of text
+              </p>
+            </div>
+            <div class="fig">
+              <div
+                class="tall"
+                tabindex="0"
+                role="region"
+                aria-label="First draft wireframe, scrollable"
+              >
+                <img
+                  src="img/scifm-wire-2.jpg"
+                  width="1044"
+                  height="4558"
+                  loading="lazy"
+                  alt="First draft wireframe"
+                />
+              </div>
+              <p>
+                Our first draft, with a large header instead of the small strip
+                before
+              </p>
+            </div>
+            <div class="fig">
+              <div
+                class="tall"
+                tabindex="0"
+                role="region"
+                aria-label="Draft after feedback wireframe, scrollable"
+              >
+                <img
+                  src="img/scifm-wire-3.jpg"
+                  width="1044"
+                  height="4138"
+                  loading="lazy"
+                  alt="Draft after feedback wireframe"
+                />
+              </div>
+              <p>Draft after feedback</p>
+            </div>
+            <div class="fig">
+              <div
+                class="tall"
+                tabindex="0"
+                role="region"
+                aria-label="Final iteration wireframe, scrollable"
+              >
+                <img
+                  src="img/scifm-wire-4.jpg"
+                  width="1034"
+                  height="3965"
+                  loading="lazy"
+                  alt="Final iteration wireframe"
+                />
+              </div>
+              <p>
+                Final iteration, testing changes to the history, about and
+                sponsor sections
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Redesign</h2>
+        <div>
+          <ul style="margin-top: 0; padding: 0; list-style: none">
+            <li>
+              <b>Header.</b> One large section about SciFM, with a
+              call-to-action button to learn more about the program.
+            </li>
+            <li><b>Next conference.</b> A new section dedicated to SciFM27.</li>
+            <li>
+              <b>History.</b> A breakdown of past conferences, to give people
+              context about the series.
+            </li>
+            <li>
+              <b>Archive.</b> Instead of linking to the magazines, we added a
+              Library page within the site. The “Explore the Archive” section
+              links to it and to the YouTube channel.
+            </li>
+          </ul>
+          <p>
+            The committee wanted a plain, universal style that could work for
+            whichever school hosts next. Each conference’s own page can then
+            carry its own styling.
+          </p>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Full redesigned SciFM home page, scrollable"
+          >
+            <img
+              src="img/scifm-final.jpg"
+              width="1211"
+              height="4633"
+              loading="lazy"
+              alt="Full redesigned SciFM home page"
+            />
+          </div>
+          <p>Redesigned landing page</p>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>SciFM27 page</h2>
+        <div>
+          <p>
+            The page for the upcoming conference, with registration, the
+            conference focus, confirmed speakers and sponsors.
+          </p>
+          <p>
+            We wanted to use the blue and orange chosen by the committee. They
+            also wanted a background image in the hero section, since that is a
+            running theme across past conference sites.
+          </p>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Full SciFM27 conference page, scrollable"
+          >
+            <img
+              src="img/scifm27-page.jpg"
+              width="1211"
+              height="4285"
+              loading="lazy"
+              alt="Full SciFM27 conference page"
+            />
+          </div>
+          <p>SciFM27 page</p>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>SciFM27 logo</h2>
+        <div>
+          <div class="figs">
+            <div>
+              <p>
+                The original SciFM logo and its font came from the University of
+                Chicago. This year’s theme centered on pharmacy, so the MICDE
+                SciFM committee wanted a molecule or a hand, to reference either
+                the theme or last year’s logo.
+              </p>
+              <p>
+                We kept the logo’s text and turned it into a system. Each year,
+                the next host school can change the year number and color, and
+                add a graphic for that year’s theme.
+              </p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/scifm27-logo-final.png"
+                width="920"
+                height="558"
+                loading="lazy"
+                alt="Final SciFM27 logo: thin line lettering, an orange 27 and a navy molecule"
+              />
+              <p>Final logo</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/scifm27-logo-page-2.png"
+                width="2000"
+                height="1214"
+                loading="lazy"
+                alt="Twelve SciFM27 logo drafts with robotic hands, molecules, orbits and a robot arm"
+              />
+              <p>Drafts</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/scifm27-logo-page-1.png"
+                width="2000"
+                height="1214"
+                loading="lazy"
+                alt="Three SciFM27 logo options, with the final as number 1, beside matching SciFM26, SciFM25 and SciFM24 logos"
+              />
+              <p>
+                Iterations after feedback. Number 1 was the final logo chosen.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Outcome and accessibility</h2>
+        <div>
+          <p>
+            The redesigned site has launched and meets WCAG AA standards.
+            SciFM27 will open soon to prepare for the conference in spring 2027.
+            Next, we will be working on redesigning the MICDE landing page and
+            performing an information audit on the education pages.
+          </p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/scifm-upcoming.jpg"
+            width="1040"
+            height="631"
+            loading="lazy"
+            alt="Upcoming conference section of the live site: SciFM 2027 at the University of Michigan, May 26 to 28, 2027, with a Register button"
+          />
+          <p>The upcoming conference section on the live site</p>
+        </div>
+      </div>
+      <div class="live">
+        <a
+          class="btn"
+          href="https://www.scifmconferences.org/"
+          target="_blank"
+          rel="noopener"
+          >View live site</a
+        >
+      </div>
+      <a class="next" href="#course-catalog"
+        >Next project: UMSI Course Catalog</a
+      >
+    </div>
+
+    <!-- ============================================================
+     CASE STUDY PAGE: UMSI Course Catalog
+     ============================================================ -->
+    <div class="page wrap" id="p-course-catalog" hidden>
+      <a class="back" href="#work">Back to all projects</a>
+      <h1 tabindex="-1">UMSI Course Catalog</h1>
+      <p class="lede">
+        A website that turns UMSI's course spreadsheet into a catalog students
+        can search and filter through.
+      </p>
+      <dl>
+        <div>
+          <dt>Role</dt>
+          <dd>Solo: data, design and front-end development</dd>
+        </div>
+        <div>
+          <dt>Project type</dt>
+          <dd>Independent project, SI 539</dd>
+        </div>
+        <div>
+          <dt>Built with</dt>
+          <dd>Python, HTML, CSS, JavaScript</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>Fall 2026</dd>
+        </div>
+        <div>
+          <dt>Links</dt>
+          <dd>
+            <a
+              href="https://sonaavedik.github.io/course_catalog/"
+              target="_blank"
+              rel="noopener"
+              >Live site</a
+            >
+            ·
+            <a
+              href="https://github.com/sonaavedik/course_catalog"
+              target="_blank"
+              rel="noopener"
+              >GitHub repo</a
+            >
+          </dd>
+        </div>
+      </dl>
+      <figure>
+        <img
+          class="lead-img"
+          src="img/catalog-hero.jpg"
+          width="2400"
+          height="1153"
+          alt="UMSI Course Catalog site: a navy header with search and program filters above a grid of white course cards"
+        />
+      </figure>
+      <div class="block">
+        <h2>Problem</h2>
+        <div>
+          <p>
+            The UMSI Course Catalog is a public Google Sheet split across
+            several tabs. It works as a source of truth, but it's hard to
+            browse: information is spread across columns and tabs, and there's
+            no quick way to find a course by number or title.
+          </p>
+          <p>My goal was to turn it into a catalog that's easier to scan.</p>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Preparing the data</h2>
+        <div>
+          <p>
+            Before designing anything, the data needed to be consistent. The
+            Excel sheet was changed into a JSON file, which the site reads from.
+          </p>
+          <p>
+            The catalog's tabs were combined into a single courses.json file
+            with consistent fields, and categories that didn't match what the
+            site needed were reorganized.
+          </p>
+          <div class="figs">
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-sheet.jpg"
+                width="1500"
+                height="910"
+                loading="lazy"
+                alt="Course catalog spreadsheet with many columns and long descriptions"
+              />
+              <p>The original spreadsheet</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-json.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="JSON record for SI 101 with consistent field names"
+              />
+              <p>The same course in courses.json</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>First version</h2>
+        <div>
+          <p>
+            The first version put color on the whole card and had a plain search
+            box, with no filters.
+          </p>
+          <p>
+            For the final version, I moved the color to the syllabus links and
+            set white cards against a light blue background. I also gave the
+            header more structure, with a search icon and program filters.
+          </p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/catalog-first.jpg"
+            width="1200"
+            height="728"
+            loading="lazy"
+            alt="First version of the catalog, with pink, green and blue cards and a small search box"
+          />
+          <p>The first version on desktop</p>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Design decisions</h2>
+        <div>
+          <div class="figs">
+            <div>
+              <p>
+                Each card shows only what helps a student decide: the course
+                name, number, credits, description and syllabus link. Long
+                descriptions stay collapsed until someone opens them, so the
+                grid is easy to scan. The syllabus link colors repeat in a
+                pattern across the white cards, which helps the eye move through
+                a long list.
+              </p>
+              <p>
+                Students can search by course number (like SI 500) or title, and
+                use radio buttons to narrow the list to BSI, MSI or Special
+                Topics. The layout adapts from a single column on phones to a
+                multi-column grid on tablet and desktop.
+              </p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-desktop.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Course catalog on desktop"
+              />
+              <p>The final catalog on desktop</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-search.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Catalog filtered to Special Topics courses with design in the title"
+              />
+              <p>Searching “design” within Special Topics</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-resp.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Catalog in two columns on a tablet and one column on a phone"
+              />
+              <p>Tablet and phone layouts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Accessibility</h2>
+        <div>
+          <ul>
+            <li>
+              A skip link takes keyboard and screen reader users straight to the
+              course list.
+            </li>
+            <li>
+              A clear heading structure, with one heading per course, makes the
+              page easy to navigate by screen reader.
+            </li>
+            <li>Expandable descriptions work with the keyboard by default.</li>
+            <li>All text meets WCAG AA color contrast.</li>
+          </ul>
+          <div class="figs">
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-skip.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Skip to Main Content link showing at the top of the page"
+              />
+              <p>The skip link, shown on keyboard focus</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-open.jpg"
+                width="1200"
+                height="729"
+                loading="lazy"
+                alt="A course card with its description expanded"
+              />
+              <p>An expanded description</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Building it</h2>
+        <div>
+          <p>
+            I built the front end in HTML, CSS and JavaScript, loading course
+            data from the JSON file. The hardest part was keeping the data
+            structure, markup and scripts in sync: every field name and
+            reference had to match across all three.
+          </p>
+          <p>
+            That taught me to set clear, consistent naming conventions early.
+            It's a small decision that makes a project much easier to change
+            later.
+          </p>
+          <p>
+            Next, I plan to add study abroad courses, which were left out of
+            this version.
+          </p>
+        </div>
+      </div>
+      <div class="live">
+        <a
+          class="btn"
+          href="https://sonaavedik.github.io/course_catalog/"
+          target="_blank"
+          rel="noopener"
+          >View live site</a
+        >
+      </div>
+      <a class="next" href="#mealy">Next project: Mealy</a>
+    </div>
+
+    <!-- ============================================================
+     CASE STUDY PAGE: Mealy
+     ============================================================ -->
+    <div class="page wrap" id="p-mealy" hidden>
+      <a class="back" href="#work">Back to all projects</a>
+      <h1 tabindex="-1">Mealy</h1>
+      <p class="lede">
+        A meal-planning app for older adults that adapts to each person's goals,
+        so planning meals doesn't come with decision fatigue or complicated
+        setups.
+      </p>
+      <dl>
+        <div>
+          <dt>Role</dt>
+          <dd>UX designer</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Team of 3</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>Fall 2026</dd>
+        </div>
+        <div>
+          <dt>Methods</dt>
+          <dd>
+            Interviews, paper prototypes, wireframes, usability evaluations
+          </dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>Figma</dd>
+        </div>
+        <div>
+          <dt>Links</dt>
+          <dd>
+            <a
+              href="https://www.figma.com/proto/Y8VIq81NUk3UQXLarB5gPa/SI-582?node-id=709-286&amp;t=RVJBNsdUwByXzLyR-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=548%253A98"
+              target="_blank"
+              rel="noopener"
+              >Interactive prototype</a
+            >
+          </dd>
+        </div>
+      </dl>
+      <figure>
+        <img
+          class="lead-img"
+          src="img/mealy-hero.jpg"
+          alt="Five final Mealy screens: welcome, dashboard, recipe details, Discover and the recipe shelf"
+        />
+      </figure>
+      <div class="block">
+        <h2>Problem</h2>
+        <div>
+          <p>
+            Older adults going through changes like a more active routine or
+            living alone for the first time often struggle to adjust how they
+            eat. Existing meal planners offer tracking, grocery lists and recipe
+            storage, but people abandon them or never start because of decision
+            fatigue, complicated setups and plans that fall apart when real life
+            gets in the way. Low app use is part of the picture, in a
+            <a
+              href="https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/mobile-health-app-use-among-older-adults"
+              target="_blank"
+              rel="noopener"
+              >2021 University of Michigan poll</a
+            >
+            of U.S. adults ages 50 to 80, only 28% were using a health app of
+            any kind, and 56% had never used one.
+          </p>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Research</h2>
+        <div>
+          <p>
+            We interviewed seven adults ages 51 to 83 who cook for themselves
+            about how they plan meals, shop and think about their health. Three
+            themes came up repeatedly.
+          </p>
+          <ol class="themes">
+            <li>
+              <b
+                >People stick to familiar recipes, even when they want
+                change.</b
+              ><span class="quote"
+                >“I love cooking and finding new recipes, but I definitely have
+                narrowed down the cuisines I enjoy over the years. I need to
+                watch my blood sugar, so I like finding new stuff that work for
+                that, too.”</span
+              ><span class="who">Participant, 63</span>
+            </li>
+            <li>
+              <b>Portions and leftovers are hard to get right.</b
+              ><span class="quote"
+                >“Cooking for only one person is difficult. If I prepare too
+                much food, I cannot finish it. But if I cook only a small
+                amount, it can be difficult to make a healthy and varied
+                meal.”</span
+              ><span class="who">Participant, 51, who lives alone</span>
+            </li>
+            <li>
+              <b>People want help without giving up control.</b
+              ><span class="quote"
+                >“[I don't want a tool] telling me what to eat or how much I
+                should eat.”</span
+              ><span class="who">Participant, 56</span>
+            </li>
+          </ol>
+          <p>
+            Together, these shifted our problem. We started out designing an
+            all-in-one app for planning, dietary guidance and grocery shopping.
+            We ended up designing an experience that adapts to how involved each
+            person wants to be, and supports their decisions instead of making
+            them.
+          </p>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Persona</h2>
+        <div>
+          <p>
+            Our primary persona, Elaine, wants more protein and heart-healthy
+            food and doesn't like tracking nutrition. The prototype follows her
+            version of the app.
+          </p>
+        </div>
+        <img
+          class="shot natural"
+          src="img/mealy-persona.jpg"
+          alt="Primary persona card"
+          loading="lazy"
+        />
+      </div>
+      <div class="block">
+        <h2>User flow</h2>
+        <div>
+          <p>
+            The user flow maps how people move through the app. Everyone starts
+            with the same onboarding, which turns their personal information,
+            preferences and dietary restrictions into a personalized profile.
+            The path then splits based on what experience the person wants.
+          </p>
+          <ul>
+            <li>
+              <b>Hands-off.</b> Improve a personal recipe with AI-generated
+              options, or browse new recipes and save favorites.
+            </li>
+            <li>
+              <b>Hands-on.</b> Build a grocery list, plan meals for the week, or
+              monitor nutrition and compare it to health goals.
+            </li>
+          </ul>
+          <p>
+            The paths also connect. Someone building a grocery list or checking
+            their nutrition can move into improving a recipe.
+          </p>
+        </div>
+      </div>
+      <div
+        class="flow-view"
+        id="flow"
+        tabindex="0"
+        role="region"
+        aria-label="User flow diagram"
+      >
+        <img
+          src="img/mealy-user-flow.jpg"
+          width="8000"
+          height="1723"
+          draggable="false"
+          loading="lazy"
+          alt="Mealy user flow: onboarding leads to a choice between a hands-off path, with recipe improvement and browsing, and a hands-on path, with a grocery list, weekly meal plan and nutrition monitoring"
+        />
+      </div>
+      <div class="flow-ctl">
+        <button type="button" id="flow-btn" aria-controls="flow">
+          Zoom in
+        </button>
+      </div>
+      <div class="block pic">
+        <h2>Sketches to wireframes</h2>
+        <div>
+          <p>
+            Our first sketches and paper prototypes covered meal planning,
+            dietary guidance and grocery shopping.
+          </p>
+          <p>
+            When we were stuck on how to handle conflicting interviews, we
+            decided on two dashboards, one for tracking nutrition and one for
+            discovering recipes. Our wireframes included both, plus a grocery
+            list built from saved recipes.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-wireframes.jpg"
+          alt="Two wireframed dashboards: a hands-on one with nutrition tracking, and a hands-off one with meals and recipes only"
+          loading="lazy"
+        />
+      </div>
+      <div class="block">
+        <h2>Low-fidelity wireframes</h2>
+        <div>
+          <div
+            class="pan"
+            tabindex="0"
+            role="region"
+            aria-label="Low-fidelity wireframes, scrollable in both directions"
+          >
+            <img
+              src="img/mealy-lowfi.jpg"
+              width="3000"
+              height="4976"
+              loading="lazy"
+              alt="Low-fidelity grayscale wireframes of every Mealy screen with notes: onboarding, both dashboards, my recipes and the grocery list, improving a recipe with AI suggestions, and discovering new recipes"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Key decision</h2>
+        <div>
+          <p>
+            Some people wanted hands-on planning and tracking, while others
+            wanted inspiration and nothing more. Instead of choosing one group,
+            we designed a single dashboard that adapts to the preferences each
+            person picks during onboarding, and can change anytime. We narrowed
+            the app to personalized meal planning and recipe customization.
+          </p>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>Onboarding</h2>
+        <div>
+          <p>
+            A short questionnaire asks about goals, meal preferences, dietary
+            restrictions and what the person wants from the app. Their answers
+            decide which goals and panels appear on the dashboard.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-onboarding.jpg"
+          alt="Onboarding screens: goals, dietary preferences and the plan-ready confirmation"
+          loading="lazy"
+        />
+      </div>
+      <div class="block pic">
+        <h2>Dashboard</h2>
+        <div>
+          <p>
+            Elaine's dashboard leaves nutrition tracking off. It shows today's
+            meal plan, ways to discover and improve recipes, and a Goals section
+            that tracks progress and reminds her goals can change anytime.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-dashboard-pair.jpg"
+          alt="Two phone screens of Elaine's dashboard. The first shows today's four-meal plan with a Change meal plan button. The second, scrolled down, shows Your Goals with protein and heart-healthy progress bars and a Change button."
+          loading="lazy"
+        />
+      </div>
+      <div class="block pic">
+        <h2>Improving recipes</h2>
+        <div>
+          <p>
+            In our interviews, people kept coming back to the recipes they
+            already know and love, so we didn't want to ask them to start over.
+            We designed this feature so they can add a favorite recipe, adjust
+            its nutrition to fit their goals, and put it on their meal plan.
+          </p>
+          <p>
+            Elaine adds a recipe by pasting text, adding a link or uploading a
+            photo, and the app suggests changes based on her goals, like more
+            protein or less sodium. If none fit, "Something else" opens a text
+            field for her own idea, which keeps the buttons simple without
+            limiting her.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-improve-typing.jpg"
+          alt="Adding a recipe in the text box, then choosing what to improve, with Something Else selected and a text field open for her own change"
+          loading="lazy"
+        />
+      </div>
+      <div class="block pic">
+        <h2>Recipe shelf</h2>
+        <div>
+          <p>
+            Recipes are saved to a shelf grouped by edited, in today's plan and
+            saved, with edited ones tagged "modified." On Discover she can find
+            new recipes, improve them and save them.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-shelf.jpg"
+          alt="The recipe shelf and the Discover page"
+          loading="lazy"
+        />
+      </div>
+      <div class="block pic">
+        <h2>Testing and iteration</h2>
+        <div>
+          <p>
+            Evaluators tested our first digital prototype, and their feedback
+            focused on recipe recommendations.
+          </p>
+          <p>
+            The biggest change was making recommendations more flexible.
+            Originally there was no "other" option, only our suggestions.
+            Evaluators felt more of the decision should be up to the person
+            using the app, so we added a "Something else" option that lets
+            people type their own change when none of the suggestions fit.
+          </p>
+        </div>
+        <img
+          class="shot"
+          src="img/mealy-before-after.jpg"
+          alt="The dashboard as a wireframe and in the final design"
+          loading="lazy"
+        />
+      </div>
+      <div class="block">
+        <h2>Reflection</h2>
+        <div>
+          <p>
+            The interviews changed what we were designing. We started with an
+            all-in-one app, but people told us they wanted help without giving
+            up control. That shaped the features that matter most in Mealy, a
+            dashboard that adapts to each person and suggestions they can ignore
+            or replace with their own.
+          </p>
+          <p>
+            The biggest open question is whether that personalization works in
+            everyday life, since we tested only one dashboard and not over time.
+          </p>
+          <p>
+            An app like this also has to earn trust through accurate nutrition
+            information, accessible screens, and AI suggestions that stay
+            optional and transparent. With that in place, Mealy could help older
+            adults stay independent and eat healthier, while still cooking the
+            recipes they love.
+          </p>
+        </div>
+      </div>
+      <div class="block proto-wrap">
+        <h2>Try the prototype</h2>
+        <div>
+          <div class="proto" id="proto">
+            <div
+              class="phone"
+              role="group"
+              aria-label="Clickable Mealy prototype"
+            >
+              <div class="app-view" tabindex="-1">
+                <div class="app-canvas">
+                  <img
+                    src="img/proto/01.jpg"
+                    alt="Mealy welcome screen"
+                    draggable="false"
+                    loading="lazy"
+                  />
+                  <div class="app-spots"></div>
+                </div>
+              </div>
+              <div class="app-nav" hidden></div>
+            </div>
+            <div class="proto-ctl">
+              <p class="step" aria-live="polite"><b>Welcome</b></p>
+              <div class="btns">
+                <button
+                  type="button"
+                  class="pbtn"
+                  id="app-back"
+                  aria-label="Go back one screen"
+                  title="Back"
+                >
+                  ←</button
+                ><button
+                  type="button"
+                  class="pbtn"
+                  id="app-restart"
+                  aria-label="Restart the prototype"
+                  title="Restart"
+                >
+                  ↺
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="next" href="#scifm">Next project: SciFM Site Redesign</a>
+    </div>
+
+    <!-- ============================================================
+     MORE PROJECTS PAGE (link: #client-work), opened by the Fun! card
+     ============================================================ -->
+    <div class="page wrap" id="p-client-work" hidden>
+      <a class="back" href="#work">Back to all projects</a>
+      <h1 tabindex="-1">More Projects!</h1>
+      <div class="gallery">
+        <div class="gcol">
+          <ul class="stack">
+            <li style="--i: 0">
+              <figure>
+                <img
+                  src="img/side-sos-logo.gif"
+                  alt="Animated Summer of Stories at Farmington Community Library logo over a campfire at dusk"
+                />
+                <figcaption><b>Summer of Stories</b> Animated logo</figcaption>
+              </figure>
+            </li>
+            <li style="--i: 1">
+              <figure>
+                <img
+                  src="img/side-sos-icons.gif"
+                  alt="Flat illustrated icons, including a sun, heart, book, cat and dog, floating over a lake and lighthouse"
+                />
+                <figcaption>
+                  <b>Summer of Stories</b> Animated illustration set
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 2">
+              <figure>
+                <img
+                  src="img/side-sos-shirt.jpg"
+                  alt="Summer of Stories logo printed on a blue tie-dye t-shirt, over a photo of a campsite at dusk"
+                />
+                <figcaption><b>Summer of Stories</b> T-shirt mockup</figcaption>
+              </figure>
+            </li>
+            <li style="--i: 3">
+              <figure>
+                <img
+                  src="img/side-hawk-logo.jpg"
+                  alt="The Hawk logo, a stylized hawk head with concentric arcs, in charcoal, yellow and mint on cream"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>The Hawk, Farmington Hills</b> Logo in three colors
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 4">
+              <figure>
+                <img
+                  src="img/side-illo-figures.jpg"
+                  alt="Flat illustration of people playing tennis, cycling, throwing pottery, swimming, painting and playing basketball"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>The Hawk, Farmington Hills</b> Illustration
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 5">
+              <figure>
+                <video
+                  src="img/side-hawk-site.mp4"
+                  poster="img/side-hawk-site-poster.jpg"
+                  width="540"
+                  height="1168"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  aria-label="Screen recording scrolling through The Hawk mobile website: hero illustration, hours, Hawk Pass and amenities icons"
+                ></video>
+                <figcaption>
+                  <b>The Hawk, Farmington Hills</b> Mobile website walkthrough
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+        <div class="gcol">
+          <ul class="stack">
+            <li style="--i: 6">
+              <figure>
+                <img
+                  src="img/side-extrav-posts.jpg"
+                  alt="Three Instagram post mockups for the Farmington Community Library Extravaganza, in cream, black and event-details versions"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Library Extravaganza</b> Social posts
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 7">
+              <figure>
+                <img
+                  src="img/side-extrav-icons.jpg"
+                  alt="Colorful sticker-style icons including a camera, book, dice, chess pieces, headphones, a puzzle piece and a burger"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Library Extravaganza</b> Custom icon set
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 8">
+              <figure>
+                <img
+                  src="img/side-extrav-alphabet.jpg"
+                  alt="Hand-lettered alphabet, A to Z, each letter in pink, yellow, purple, red or green with a black shadow"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Library Extravaganza</b> Hand-lettered alphabet
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 9">
+              <figure>
+                <img
+                  src="img/side-250-brand.jpg"
+                  alt="Branding for 250 Books Before 6th Grade: bold black 250 with curved text, surrounded by hand-drawn characters, a rocket, a butterfly and an open book on pastel shapes"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>250 Books Before 6th Grade</b> Branding
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 10">
+              <figure>
+                <img
+                  src="img/side-250-characters.jpg"
+                  alt="Six hand-drawn characters on colored squares: a wizard, a girl with pigtails, a chef, a scientist with a pumpkin head, a vampire and a girl in a striped dress and beret"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>250 Books Before 6th Grade</b> Character set
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 11">
+              <figure>
+                <img
+                  src="img/side-250-icons.jpg"
+                  alt="Hand-drawn icons on a cream background, including a cupcake, books, a rainbow, a soccer ball, a whisk, a turtle, a paint palette, a rocket, a wand, a butterfly, a bat and a football"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>250 Books Before 6th Grade</b> Icon set
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 12">
+              <figure>
+                <img
+                  src="img/side-250-tote.jpg"
+                  alt="Hand holding a kraft paper tote bag with green handles printed with the 250 Books Before 6th Grade logo"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>250 Books Before 6th Grade</b> Tote bag mockup
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+        <div class="gcol">
+          <ul class="stack">
+            <li style="--i: 13">
+              <figure>
+                <img
+                  src="img/side-fcl-anim.gif"
+                  alt="Animated white map pin on a teal background"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Farmington Community Library</b> Logo animation
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 14">
+              <figure>
+                <img
+                  src="img/side-illo-zine.jpg"
+                  alt="Numbered zine cards of animal characters doing library activities, such as getting a library card and joining a book discussion, on a dark background"
+                  loading="lazy"
+                />
+                <figcaption><b>Custom illustrations</b> Zine cards</figcaption>
+              </figure>
+            </li>
+            <li style="--i: 15">
+              <figure>
+                <img
+                  src="img/side-illo-serpent.jpg"
+                  alt="Illustration of a red sea serpent rising from green waves beside a sailing ship and a lighthouse at night"
+                  loading="lazy"
+                />
+                <figcaption><b>Custom illustrations</b> Sea serpent</figcaption>
+              </figure>
+            </li>
+            <li style="--i: 16">
+              <figure>
+                <img
+                  src="img/side-illo-astronaut.jpg"
+                  alt="Illustration of an astronaut on a red planet looking at colorful planets and stars"
+                  loading="lazy"
+                />
+                <figcaption><b>Custom illustrations</b> Astronaut</figcaption>
+              </figure>
+            </li>
+            <li style="--i: 17">
+              <figure>
+                <img
+                  src="img/side-chess-icons.png"
+                  alt="The full custom chess icon set: knight, rook, queen, bishop, pawn and king, each in navy on cream and cream on navy"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Chess icon set</b> Full set of pieces
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 18">
+              <figure>
+                <img
+                  src="img/side-chess-phone.jpg"
+                  alt="Phone showing a chess game with a custom icon set for the pieces, lying on a dark textured surface"
+                  loading="lazy"
+                />
+                <figcaption>
+                  <b>Chess icon set</b> Pieces in a mobile app
+                </figcaption>
+              </figure>
+            </li>
+            <li style="--i: 19">
+              <figure>
+                <img
+                  src="img/side-chess-rules.jpg"
+                  alt="Poster titled The Rules, explaining how each chess piece moves, with the custom piece icons"
+                  loading="lazy"
+                />
+                <figcaption><b>Chess icon set</b> Rules reference</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+     SCRIPT: all interactivity lives in script.js
+     ============================================================ -->
+    <script src="script.js"></script>
+  </body>
+</html>

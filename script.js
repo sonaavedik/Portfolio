@@ -725,3 +725,20 @@ document.querySelectorAll(".flow-view").forEach((v) => {
     );
   });
 })();
+
+// Contact stars
+document.querySelectorAll(".spin-star").forEach((star) => {
+  const wobble = star.querySelector(".star").style;
+  star.onclick = () => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const now = new DOMMatrix(getComputedStyle(star).transform);
+    const angle = ((Math.atan2(now.b, now.a) * 180) / Math.PI + 360) % 360;
+    star.getAnimations().forEach((spin) => spin.cancel());
+    wobble.animationPlayState = "paused";
+    const spin = star.animate(
+      [{ transform: `rotate(${angle}deg)` }, { transform: "rotate(1080deg)" }],
+      { duration: 2200, easing: "cubic-bezier(0.35, 0.15, 0.35, 1)" }
+    );
+    spin.onfinish = () => (wobble.animationPlayState = "");
+  };
+});

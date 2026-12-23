@@ -1761,3 +1761,38 @@ img.shot.natural {
   position: absolute;
   left: -9999px;
 }
+
+/* Contact stars */
+.contact-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+.contact-title h2 {
+  margin: 0 10px 0 0;
+}
+.spin-star {
+  will-change: transform;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.spin-star .star {
+  position: static;
+  transform-origin: 50% 50%;
+  overflow: visible;
+}
+
+/* Home page intro stars */
+.stars .spin-star {
+  position: absolute;
+  pointer-events: auto;
+}

@@ -1,6 +1,4 @@
-/* ==========================================================
-   1. ROUTER
-   ========================================================== */
+// Page navigation
 const home = document.getElementById("home"),
   pages = [...document.querySelectorAll(".page")];
 function route(first) {
@@ -32,9 +30,7 @@ if (
       t.onpointerleave = () => (t.style.transform = "");
     });
 
-/* ==========================================================
-   2. DARK MODE
-   ========================================================== */
+// Dark mode button
 const root = document.documentElement,
   btn = document.getElementById("theme");
 function theme(t) {
@@ -88,57 +84,36 @@ btn.onclick = () => {
     )
     .catch(() => {});
 };
-// the host page may set its own theme after load; the visitor's choice here wins
 let chosen = root.dataset.theme;
 new MutationObserver(() => {
   if (root.dataset.theme !== chosen) theme(chosen);
 }).observe(root, { attributeFilter: ["data-theme"] });
 
-/* ==========================================================
-   3. SONG PLAYER
-   ========================================================== */
-
-(() => {
-  // ============================================================
-
-  const SPOTIFY_TRACK_ID = "40JQMs7D25XNqopygLGS42";
-  // ============================================================
-
-  const b = document.getElementById("play"),
-    icon = document.getElementById("icon");
-  let player;
-  function set(on) {
-    b.setAttribute("aria-pressed", on);
-    b.setAttribute("aria-label", on ? "Pause song" : "Play song");
-    icon.setAttribute("d", on ? "M2 2h8v8H2z" : "M2 1l9 5-9 5z");
-  }
-  if (!b || !SPOTIFY_TRACK_ID) return;
-
-  // Spotify calls this once its script has loaded; it builds the hidden player
-  window.onSpotifyIframeApiReady = (api) => {
-    api.createController(
-      document.getElementById("spotify-embed"),
-      { uri: "spotify:track:" + SPOTIFY_TRACK_ID, width: 300, height: 80 },
-      (controller) => {
-        player = controller;
-        controller.addListener("playback_update", (e) => set(!e.data.isPaused));
-      },
-    );
+// Spotify player
+// Song player
+window.onSpotifyIframeApiReady = (api) => {
+  const button = document.getElementById("play");
+  const icon = document.getElementById("icon");
+  const options = {
+    uri: "spotify:track:40JQMs7D25XNqopygLGS42",
+    width: 300,
+    height: 80,
   };
-  const script = document.createElement("script");
-  script.src = "https://open.spotify.com/embed/iframe-api/v1";
-  script.async = true;
-  document.head.append(script);
-
-  b.onclick = () => player && player.togglePlay();
-  // pause when someone opens a project page
-  addEventListener("hashchange", () => player && player.pause());
-})();
-
-/* ==========================================================
-   4. PORTRAIT: the photo card animates in when it scrolls into view
-   ========================================================== */
-// same deal-in as the project tickets, played when the portrait scrolls into view
+  api.createController(
+    document.getElementById("song-embed"),
+    options,
+    (player) => {
+      button.onclick = () => player.togglePlay();
+      player.addListener("playback_update", (e) => {
+        const playing = !e.data.isPaused;
+        button.setAttribute("aria-pressed", playing);
+        button.setAttribute("aria-label", playing ? "Pause song" : "Play song");
+        icon.setAttribute("d", playing ? "M2 2h8v8H2z" : "M2 1l9 5-9 5z");
+      });
+    },
+  );
+};
+// About photo animation
 (() => {
   const el = document.querySelector(".portrait");
   if (!el || !window.IntersectionObserver) return;
@@ -153,10 +128,7 @@ new MutationObserver(() => {
   ).observe(el);
 })();
 
-/* ==========================================================
-   5. MEALY PROTOTYPE: the clickable phone prototype (screens and tap areas come from the Figma file)
-   ========================================================== */
-/* clickable Mealy prototype: screens, positions and links come from the Figma file (375 x 812 frames) */
+// Mealy prototype
 (() => {
   const r = document.getElementById("proto");
   if (!r) return;
@@ -547,9 +519,18 @@ new MutationObserver(() => {
   );
 })();
 
-/* ==========================================================
-   6. ZOOMABLE DIAGRAMS: the Mealy user flow, with the Zoom in button and drag to pan
-   ========================================================== */
+// Prototype zoom button
+(function () {
+  const z = document.getElementById("app-zoom");
+  if (!z) return;
+  z.onclick = () => {
+    const on = document.getElementById("proto").classList.toggle("zoomed");
+    z.textContent = on ? "Zoom out" : "Zoom in";
+    z.setAttribute("aria-pressed", on);
+  };
+})();
+
+// User flow zoom
 document.querySelectorAll(".flow-view").forEach((v) => {
   const b =
     v.nextElementSibling && v.nextElementSibling.querySelector("button");
@@ -597,9 +578,7 @@ document.querySelectorAll(".flow-view").forEach((v) => {
   );
 });
 
-/* ==========================================================
-   7. IMAGE ENLARGE: click an image on the More Projects page to open it large, with arrows and Escape
-   ========================================================== */
+// More Projects enlarged images
 (function () {
   const g = document.querySelector(".gallery");
   if (!g) return;
@@ -715,9 +694,7 @@ document.querySelectorAll(".flow-view").forEach((v) => {
   addEventListener("hashchange", close);
 })();
 
-/* ==========================================================
-   8. SCROLL HINTS: the "Scroll to see the full page" pill on scrollable frames
-   ========================================================== */
+// Scroll hints
 (function () {
   let wires = 0;
   document.querySelectorAll(".tall,.pan").forEach((t) => {

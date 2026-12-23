@@ -6,18 +6,6 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <style>
-      [hidden] {
-        display: none !important;
-      }
-      body {
-        margin: 0;
-      }
-      img {
-        max-width: 100%;
-      }
-    </style>
-
     <title>Sona</title>
     <link
       rel="icon"
@@ -25,20 +13,17 @@
       href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201000%201000%22%3E%3Cpolygon%20points=%22500.0%2C120.0%20611.7%2C366.3%20880.4%2C396.4%20680.7%2C578.7%20735.1%2C843.6%20500.0%2C710.0%20264.9%2C843.6%20319.3%2C578.7%20119.6%2C396.4%20388.3%2C366.3%22%20fill=%22%23f4c52f%22%20stroke=%22%23f4c52f%22%20stroke-width=%22100%22%20stroke-linejoin=%22round%22/%3E%3C/svg%3E"
     />
     <meta
-      name="claude:search"
-      content="Design portfolio website with ticket-style project cards. Browse UX and web design projects, open full case studies with wireframes, an interactive app prototype and before-and-after images, and see client work, skills and experience. Light by default with a dark mode button."
+      name="description"
+      content="Portfolio of Sona Avedikian, a product designer and researcher."
     />
-    <meta name="claude:viewport-fit-sides" content="cover" />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <!-- ============================================================
-     HEADER
-     ============================================================ -->
+    <!-- Header and navigation -->
     <div class="wrap">
       <div class="top" id="top">
         <a class="name" href="#top">Sona Avedikian</a>
@@ -52,9 +37,7 @@
       </div>
     </div>
 
-    <!-- ============================================================
-     HOME PAGE
-     ============================================================ -->
+    <!-- Home page -->
     <div id="home">
       <div class="wrap">
         <div class="hero">
@@ -65,7 +48,7 @@
             <span class="ln">people use things</span>
           </h1>
           <div class="side-col">
-            <!-- DECORATIVE STARS: sit above the song player and wobble; they do not move any text -->
+            <!-- Stars -->
             <div class="stars" aria-hidden="true">
               <svg
                 class="star spin"
@@ -163,6 +146,7 @@
                 />
               </svg>
             </div>
+            <!-- Spotify player -->
             <div class="player">
               <button
                 type="button"
@@ -184,12 +168,7 @@
                 ><span>Right Where You Want Me, Jesse McCartney</span>
               </p>
             </div>
-            <!-- ==========================================================
-             
-             ========================================================== -->
-            <div class="song-embed" aria-hidden="true">
-              <div id="spotify-embed"></div>
-            </div>
+            <div class="song-frame" inert><div id="song-embed"></div></div>
             <p>
               UX research and design student, first semester, University of
               Michigan School of Information. Interested in how the way people
@@ -200,9 +179,7 @@
         </div>
       </div>
 
-      <!-- ============================================================
-       HOME: PROJECT CARDS 
-       ============================================================ -->
+      <!-- Project cards -->
       <main class="wrap">
         <div class="work" id="work">
           <article style="--i: 0">
@@ -259,7 +236,8 @@
             </p>
             <a class="more" href="#mealy">View project</a>
           </article>
-          <!-- HIDDEN for now (Washtenaw ID card): <article style="- -i:2"><div class="cast"><a class="ticket" href="#washtenaw-id"><header><span>Washtenaw ID</span></header>
+          <!-- Washtenaw ID card (hidden)
+       <article style="- -i:2"><div class="cast"><a class="ticket" href="#washtenaw-id"><header><span>Washtenaw ID</span></header>
 <dl><div><dt>Type</dt><dd>UX research</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl>
 <figure><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#2545c9"/><circle cx="330" cy="60" r="90" fill="#f0a6c8"/><rect x="60" y="60" width="200" height="128" rx="12" fill="#f2efe6" transform="rotate(-10 160.0 124.0)"/><g transform="rotate(-10 160 124)"><rect x="60" y="74" width="200" height="22" rx="0" fill="#f4c52f"/><rect x="78" y="110" width="54" height="62" rx="4" fill="#161616"/><circle cx="105" cy="130" r="12" fill="#f2efe6"/><path d="M85 172a20 22 0 0 1 40 0z" fill="#f2efe6"/><rect x="148" y="114" width="90" height="8" rx="0" fill="#161616"/><rect x="148" y="132" width="66" height="8" rx="0" fill="#161616"/><rect x="148" y="150" width="78" height="8" rx="0" fill="#f4c52f"/></g><rect x="136" y="130" width="200" height="128" rx="12" fill="#f2efe6" transform="rotate(7 236.0 194.0)"/><g transform="rotate(7 236 194)"><rect x="136" y="144" width="200" height="22" rx="0" fill="#176b4d"/><rect x="154" y="180" width="54" height="62" rx="4" fill="#161616"/><circle cx="181" cy="200" r="12" fill="#f2efe6"/><path d="M161 242a20 22 0 0 1 40 0z" fill="#f2efe6"/><rect x="224" y="184" width="90" height="8" rx="0" fill="#161616"/><rect x="224" y="202" width="66" height="8" rx="0" fill="#161616"/><rect x="224" y="220" width="78" height="8" rx="0" fill="#176b4d"/></g></svg><figcaption>Placeholder art</figcaption></figure></a></div>
 <p>Research with the Washtenaw County Clerk's Office on why fewer residents apply for the County ID, and how trained community organizations could help reach them.</p><a class="more" href="#washtenaw-id">View project</a></article> -->
@@ -318,14 +296,13 @@
           </article>
         </div>
 
-        <!-- ============================================================
-         HOME: ABOUT
-         ============================================================ -->
+        <!-- About -->
         <section id="about">
           <h2>About</h2>
           <div class="about">
             <figure class="portrait">
-              <img src="img/IMG_00723.jpg" alt="portrait" />
+              <!-- About photo -->
+              <img src="img/IMG_00723.jpg" alt="Sona" />
             </figure>
             <div>
               <p>
@@ -351,9 +328,7 @@
           </div>
         </section>
 
-        <!-- ============================================================
-         HOME: SKILLS
-         ============================================================ -->
+        <!-- Skills -->
         <section id="skills">
           <h2>Skills</h2>
           <ul class="skills">
@@ -461,9 +436,7 @@
           </ul>
         </section>
 
-        <!-- ============================================================
-         HOME: EXPERIENCE
-         ============================================================ -->
+        <!-- Experience -->
         <section id="experience">
           <h2>Experience</h2>
           <ol class="jobs">
@@ -509,9 +482,7 @@
           >
         </section>
 
-        <!-- ============================================================
-         HOME: CONTACT
-         ============================================================ -->
+        <!-- Contact -->
         <section id="contact">
           <h2>Contact</h2>
           <p>
@@ -527,9 +498,7 @@
       </main>
     </div>
 
-    <!-- ============================================================
-     CASE STUDY PAGE: Washtenaw County ID (hidden for now). To show it again, change the id to p-washtenaw-id and restore its card in the project cards above.
-     ============================================================ -->
+    <!-- Washtenaw County ID case study (hidden) -->
     <div class="page wrap" id="p-hidden-washtenaw-id" hidden>
       <a class="back" href="#work">Back to all projects</a>
       <h1 tabindex="-1">Washtenaw County ID</h1>
@@ -767,9 +736,7 @@
       >
     </div>
 
-    <!-- ============================================================
-     CASE STUDY PAGE: SciFM site
-     ============================================================ -->
+    <!-- SciFM case study -->
     <div class="page wrap" id="p-scifm" hidden>
       <a class="back" href="#work">Back to all projects</a>
       <h1 tabindex="-1">SciFM Site Redesign</h1>
@@ -1237,9 +1204,7 @@
       >
     </div>
 
-    <!-- ============================================================
-     CASE STUDY PAGE: UMSI Course Catalog
-     ============================================================ -->
+    <!-- Course Catalog case study -->
     <div class="page wrap" id="p-course-catalog" hidden>
       <a class="back" href="#work">Back to all projects</a>
       <h1 tabindex="-1">UMSI Course Catalog</h1>
@@ -1496,9 +1461,7 @@
       <a class="next" href="#mealy">Next project: Mealy</a>
     </div>
 
-    <!-- ============================================================
-     CASE STUDY PAGE: Mealy
-     ============================================================ -->
+    <!-- Mealy case study -->
     <div class="page wrap" id="p-mealy" hidden>
       <a class="back" href="#work">Back to all projects</a>
       <h1 tabindex="-1">Mealy</h1>
@@ -1616,7 +1579,7 @@
           </p>
         </div>
       </div>
-      <div class="block pic">
+      <div class="block">
         <h2>Persona</h2>
         <div>
           <p>
@@ -1625,12 +1588,123 @@
             version of the app.
           </p>
         </div>
-        <img
-          class="shot natural"
-          src="img/mealy-persona.jpg"
-          alt="Primary persona card"
-          loading="lazy"
-        />
+      </div>
+      <!-- Mealy persona card -->
+      <div class="persona" role="group" aria-label="Primary persona card">
+        <div class="pc-col">
+          <div class="pc pc-who">
+            <p class="pc-kind">Primary persona</p>
+            <h3 class="pc-name">Elaina Thompson</h3>
+            <img
+              src="img/mealy-persona-photo.jpg"
+              width="422"
+              height="422"
+              alt="Smiling woman with short curly brown hair in a striped cardigan"
+              loading="lazy"
+            />
+            <dl>
+              <div>
+                <dt>Age</dt>
+                <dd>63</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>Master of Education</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Married with two adult children</dd>
+              </div>
+              <div>
+                <dt>Occupation</dt>
+                <dd>Elementary School Teacher</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Ann Arbor, MI</dd>
+              </div>
+              <div>
+                <dt>Cooking experience</dt>
+                <dd>40+ years</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+        <div class="pc-col">
+          <div class="pc">
+            <h3>Bio</h3>
+            <p>
+              Elaina grew up in a house where home-cooked dinners were a big
+              part of her day, that’s where her love of cooking started. As an
+              elementary school teacher, she’s busy on weeknights lesson
+              planning, so she plans meals loosely in her head and picks up
+              groceries on the way home. Ever since her doctor told her to watch
+              her cholesterol, she’s been more careful about what she eats, and
+              she keeps falling back on the same few recipes. She'd love to go
+              back to being more creative with the food she cooks.
+            </p>
+          </div>
+        </div>
+        <div class="pc-col">
+          <div class="pc">
+            <h3>Goals</h3>
+            <ul>
+              <li>Wants to eat a more varied diet</li>
+              <li>
+                Wants to be aware of the ingredients she’s buying for her long
+                term health
+              </li>
+              <li>
+                Wants to channel some of her creative energy into her cooking
+              </li>
+            </ul>
+          </div>
+          <div class="pc">
+            <h3>Frustrations</h3>
+            <ul>
+              <li>Struggles to plan what foods to buy for grocery shopping</li>
+              <li>Doesn’t want meal planning to take the fun out of cooking</li>
+              <li>
+                Doesn’t know what she needs to change in a recipe so it can be
+                adjusted for her high cholesterol
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="pc-col">
+          <div class="pc pc-quote">
+            <svg viewBox="0 0 40 34" aria-hidden="true">
+              <path
+                d="M17 0v6c-5 1-8 4-8 9h8v19H0V16C0 6 6 0 17 0zM39 0v6c-5 1-8 4-8 9h8v19H22V16C22 6 28 0 39 0z"
+                fill="currentColor"
+              />
+            </svg>
+            <p>
+              I love trying new recipes, but lately I eat the same few foods
+              because they feel safe
+            </p>
+          </div>
+          <div class="pc">
+            <h3>Personality</h3>
+            <ul class="pc-tags">
+              <li>Curious</li>
+              <li>Creative</li>
+              <li>Sociable</li>
+              <li>Conscientious</li>
+            </ul>
+          </div>
+          <div class="pc">
+            <h3>Websites used for health advice and recipe searches</h3>
+            <img
+              class="pc-sites"
+              src="img/mealy-persona-sites.png"
+              width="568"
+              height="100"
+              alt="Facebook, YouTube, Half-Baked Harvest and Pinterest"
+              loading="lazy"
+            />
+          </div>
+        </div>
       </div>
       <div class="block">
         <h2>User flow</h2>
@@ -1665,9 +1739,9 @@
         aria-label="User flow diagram"
       >
         <img
-          src="img/mealy-user-flow.jpg"
-          width="8000"
-          height="1723"
+          src="img/mealy-user-flow-wide.jpg"
+          width="7500"
+          height="3000"
           draggable="false"
           loading="lazy"
           alt="Mealy user flow: onboarding leads to a choice between a hands-off path, with recipe improvement and browsing, and a hands-on path, with a grocery list, weekly meal plan and nutrition monitoring"
@@ -1701,22 +1775,20 @@
       </div>
       <div class="block">
         <h2>Low-fidelity wireframes</h2>
-        <div>
-          <div
-            class="pan"
-            tabindex="0"
-            role="region"
-            aria-label="Low-fidelity wireframes, scrollable in both directions"
-          >
-            <img
-              src="img/mealy-lowfi.jpg"
-              width="3000"
-              height="4976"
-              loading="lazy"
-              alt="Low-fidelity grayscale wireframes of every Mealy screen with notes: onboarding, both dashboards, my recipes and the grocery list, improving a recipe with AI suggestions, and discovering new recipes"
-            />
-          </div>
-        </div>
+      </div>
+      <div
+        class="pan full-pan"
+        tabindex="0"
+        role="region"
+        aria-label="Low-fidelity wireframes, scrollable in both directions"
+      >
+        <img
+          src="img/mealy-lowfi.jpg"
+          width="3000"
+          height="4976"
+          loading="lazy"
+          alt="Low-fidelity grayscale wireframes of every Mealy screen with notes: onboarding, both dashboards, my recipes and the grocery list, improving a recipe with AI suggestions, and discovering new recipes"
+        />
       </div>
       <div class="block">
         <h2>Key decision</h2>
@@ -1847,59 +1919,59 @@
           </p>
         </div>
       </div>
-      <div class="block proto-wrap">
+      <div class="block">
         <h2>Try the prototype</h2>
-        <div>
-          <div class="proto" id="proto">
-            <div
-              class="phone"
-              role="group"
-              aria-label="Clickable Mealy prototype"
+      </div>
+      <div class="proto" id="proto">
+        <div class="phone" role="group" aria-label="Clickable Mealy prototype">
+          <div class="app-view" tabindex="-1">
+            <div class="app-canvas">
+              <img
+                src="img/proto/01.jpg"
+                alt="Mealy welcome screen"
+                draggable="false"
+                loading="lazy"
+              />
+              <div class="app-spots"></div>
+            </div>
+          </div>
+          <div class="app-nav" hidden></div>
+        </div>
+        <div class="proto-ctl">
+          <p class="step" aria-live="polite"><b>Welcome</b></p>
+          <div class="btns">
+            <button
+              type="button"
+              class="pbtn"
+              id="app-back"
+              aria-label="Go back one screen"
+              title="Back"
             >
-              <div class="app-view" tabindex="-1">
-                <div class="app-canvas">
-                  <img
-                    src="img/proto/01.jpg"
-                    alt="Mealy welcome screen"
-                    draggable="false"
-                    loading="lazy"
-                  />
-                  <div class="app-spots"></div>
-                </div>
-              </div>
-              <div class="app-nav" hidden></div>
-            </div>
-            <div class="proto-ctl">
-              <p class="step" aria-live="polite"><b>Welcome</b></p>
-              <div class="btns">
-                <button
-                  type="button"
-                  class="pbtn"
-                  id="app-back"
-                  aria-label="Go back one screen"
-                  title="Back"
-                >
-                  ←</button
-                ><button
-                  type="button"
-                  class="pbtn"
-                  id="app-restart"
-                  aria-label="Restart the prototype"
-                  title="Restart"
-                >
-                  ↺
-                </button>
-              </div>
-            </div>
+              ←</button
+            ><button
+              type="button"
+              class="pbtn"
+              id="app-restart"
+              aria-label="Restart the prototype"
+              title="Restart"
+            >
+              ↺
+            </button>
+            <button
+              type="button"
+              class="pbtn pzoom"
+              id="app-zoom"
+              aria-pressed="false"
+            >
+              Zoom in
+            </button>
           </div>
         </div>
       </div>
       <a class="next" href="#scifm">Next project: SciFM Site Redesign</a>
     </div>
 
-    <!-- ============================================================
-     MORE PROJECTS PAGE (link: #client-work), opened by the Fun! card
-     ============================================================ -->
+    <!-- More Projects page -->
     <div class="page wrap" id="p-client-work" hidden>
       <a class="back" href="#work">Back to all projects</a>
       <h1 tabindex="-1">More Projects!</h1>
@@ -2151,9 +2223,7 @@
       </div>
     </div>
 
-    <!-- ============================================================
-     SCRIPT: all interactivity lives in script.js
-     ============================================================ -->
     <script src="script.js"></script>
+    <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
   </body>
 </html>

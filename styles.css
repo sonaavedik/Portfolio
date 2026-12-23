@@ -1,4 +1,22 @@
-/* layout: sans masthead, staggered ticket stubs two-up */
+/* Page defaults */
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* Colors, light and dark */
+
 :root {
   color-scheme: light;
   --bg: #f1f0ee;
@@ -22,17 +40,13 @@
   --todo: #26376f;
 }
 
-/* ==========================================================
-   BASE: reset, page width, links
-   ========================================================== */
+/* Page basics and links */
 
 * {
   box-sizing: border-box;
 }
 
-/* ==========================================================
-   DARK MODE BUTTON AND TRANSITION
-   ========================================================== */
+/* Dark mode button */
 
 ::view-transition-old(root),
 ::view-transition-new(root) {
@@ -84,9 +98,7 @@ a:focus-visible {
   padding: 0 3px;
 }
 
-/* ==========================================================
-   HEADER AND NAVIGATION
-   ========================================================== */
+/* Header and navigation */
 
 .top {
   flex-wrap: wrap;
@@ -98,7 +110,7 @@ a:focus-visible {
   position: relative;
   font: clamp(13px, 0.95vw, 18px) var(--mono);
 }
-/* nav line runs edge to edge of the window */
+/* Line under the navigation */
 .top::after {
   content: "";
   position: absolute;
@@ -122,13 +134,10 @@ a:focus-visible {
   text-underline-offset: 4px;
 }
 
-/* ==========================================================
-   HOME: INTRO / HERO
-   ========================================================== */
+/* Home page intro */
 
 .hero {
   display: grid;
-  /* headline column is as wide as the headline; the song and bio sit right beside it */
   grid-template-columns: max-content minmax(0, 1fr);
   gap: 32px calc(clamp(56px, 6.5vw, 104px) + 20px);
   align-items: end;
@@ -148,9 +157,7 @@ h1 em {
   font: 14px/1.7 var(--mono);
 }
 
-/* ==========================================================
-   HOME: PROJECT CARDS (ticket style)
-   ========================================================== */
+/* Project cards */
 
 .work {
   display: grid;
@@ -243,9 +250,7 @@ figcaption {
   color: var(--muted);
 }
 
-/* ==========================================================
-   HOME: ABOUT, SKILLS, EXPERIENCE, CONTACT SECTIONS
-   ========================================================== */
+/* Home page sections */
 
 section {
   padding-block: 28px 56px;
@@ -290,9 +295,7 @@ a.ticket {
   font: 500 13px var(--mono);
 }
 
-/* ==========================================================
-   CASE STUDY PAGES: shared layout, headings, text blocks
-   ========================================================== */
+/* Case study pages */
 
 .page {
   padding-block: 24px 80px;
@@ -370,9 +373,7 @@ a.ticket {
   }
 }
 
-/* ==========================================================
-   ABOUT AND PORTRAIT
-   ========================================================== */
+/* About */
 
 .about {
   display: grid;
@@ -399,9 +400,7 @@ a.ticket {
   bottom: 22px;
 }
 
-/* ==========================================================
-   SKILLS AND EXPERIENCE CARDS
-   ========================================================== */
+/* Skills and experience cards */
 
 .skills,
 .jobs {
@@ -465,9 +464,7 @@ section h3 {
   font-size: 14px;
 }
 
-/* ==========================================================
-   BUTTONS
-   ========================================================== */
+/* Buttons */
 
 .btn {
   display: inline-block;
@@ -495,9 +492,7 @@ section h3 {
   }
 }
 
-/* ==========================================================
-   SONG PLAYER (hero)
-   ========================================================== */
+/* Song player */
 
 .player {
   display: flex;
@@ -543,7 +538,7 @@ section h3 {
   gap: 24px;
   position: relative;
 }
-/* small wobbling stars above the song player (absolutely placed, so no layout shift) */
+/* Stars */
 .stars {
   position: absolute;
   left: 0;
@@ -570,9 +565,6 @@ section h3 {
     margin-top: 8px;
   }
 }
-/* three hand-drawn "frames" that snap, like stop-motion.
-   Small stars tilt; big stars (.spin) turn. A 5-point star looks identical every 72deg,
-   so three 24deg steps loop with no visible jump. */
 @keyframes wobble {
   0% {
     transform: rotate(-13deg) translateY(1px);
@@ -603,9 +595,7 @@ section h3 {
   animation: none;
 }
 
-/* ==========================================================
-   MORE PROJECTS PAGE: image gallery
-   ========================================================== */
+/* More Projects gallery */
 
 .gallery {
   display: grid;
@@ -747,8 +737,6 @@ figcaption,
 .shot span {
   border-radius: 5px;
 }
-/* Safari clips a filter to the element's box, which showed as a sharp
-   rectangle. Padding gives the shadow room; the negative margin cancels it. */
 .cast {
   filter: drop-shadow(0 5px 8px rgba(20, 20, 20, 0.18));
   padding: 28px;
@@ -781,7 +769,7 @@ figcaption,
     0 10px 22px rgba(0, 0, 0, 0.45);
 }
 
-/* breathing room around project cards */
+/* Project card spacing */
 .work .cast + p {
   margin-top: 24px;
 }
@@ -791,7 +779,7 @@ figcaption,
   row-gap: 32px;
 }
 
-/* case study opener: lede, details strip, key numbers */
+/* Case study intro and details */
 .page .lede {
   font: 500 clamp(22px, 2.6vw, 30px)/1.3 var(--sans);
   letter-spacing: -0.01em;
@@ -817,9 +805,7 @@ figcaption,
   max-width: 34ch;
 }
 
-/* ==========================================================
-   CASE STUDY OPENER: key numbers
-   ========================================================== */
+/* Case study key numbers */
 
 .stats {
   list-style: none;
@@ -862,9 +848,7 @@ img.shot.natural {
   margin: 32px 0 16px;
 }
 
-/* ==========================================================
-   MEALY: clickable prototype
-   ========================================================== */
+/* Mealy prototype */
 
 .proto-note {
   margin-top: 12px !important;
@@ -1022,9 +1006,7 @@ img.shot.natural {
   }
 }
 
-/* ==========================================================
-   MEALY: research themes
-   ========================================================== */
+/* Mealy research themes */
 
 .themes {
   padding-left: 22px !important;
@@ -1043,7 +1025,128 @@ img.shot.natural {
   font-size: 14px;
   color: var(--muted);
 }
-/* user flow: full-width overview that zooms in and pans */
+/* Mealy persona card */
+.persona {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr) minmax(0, 1.15fr);
+  gap: 14px;
+  padding: 22px;
+  margin-bottom: 40px;
+  border-radius: 8px;
+  background: #005476;
+  color: #33365a;
+  font:
+    15px/1.45 Manrope,
+    var(--sans);
+}
+.pc-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pc {
+  flex: 1 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px 20px;
+}
+.persona :is(p, ul, dl, dd, h3) {
+  margin: 0;
+  padding: 0;
+}
+.persona :is(p, li, dd) {
+  font: inherit;
+  color: inherit;
+}
+.persona h3 {
+  margin-bottom: 8px;
+  font:
+    700 17px/1.3 Manrope,
+    var(--sans);
+  color: #005476;
+}
+.persona .pc-kind,
+.page .persona dl dt {
+  font:
+    500 12px/1.4 Manrope,
+    var(--sans);
+  text-transform: uppercase;
+  color: #6f6f6f;
+}
+.persona .pc-kind {
+  text-align: center;
+}
+.persona .pc-name {
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 23px;
+  color: #0d95bd;
+}
+.pc-who img {
+  display: block;
+  width: min(190px, 70%);
+  height: auto;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+}
+.persona dl {
+  display: grid;
+  gap: 9px;
+  border: 0;
+}
+.persona dl div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 0;
+  border: 0;
+}
+.pc-quote {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.pc-quote svg {
+  flex: none;
+  width: 22px;
+  margin-top: 3px;
+  color: #0d95bd;
+}
+.persona ul:not(.pc-tags) {
+  padding-left: 18px;
+}
+.persona li::marker {
+  color: #0d95bd;
+}
+.persona ul:not(.pc-tags) li + li {
+  margin-top: 6px;
+}
+.persona .pc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+}
+.pc-tags li {
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: #f1f1f1;
+  color: #161616;
+}
+.pc-sites {
+  display: block;
+  width: min(284px, 100%);
+  height: auto;
+}
+@media (max-width: 900px) {
+  .persona {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 14px;
+  }
+}
+
+/* Mealy user flow */
 .flow-view {
   overflow: hidden;
   border-radius: 8px;
@@ -1095,13 +1198,13 @@ img.shot.natural {
   background: var(--fg);
   color: var(--bg);
 }
-/* light mode only: lift case study images off the background */
+/* Case study image shadows */
 :root:not([data-theme="dark"])
   .page
   :is(img.lead-img, img.shot, .tall, .flow-view) {
   box-shadow: 0 1px 10px rgba(20, 20, 20, 0.025);
 }
-/* SciFM: every image sits in the same frame on the same two columns */
+/* SciFM images */
 .fig :is(.tall, img.shot) {
   display: block;
   width: 100%;
@@ -1144,11 +1247,8 @@ img.shot.natural {
   margin-top: 8px;
 }
 
-/* ==========================================================
-   SCIFM: navigation map
-   ========================================================== */
+/* SciFM navigation map */
 
-/* navigation map: menu items across, their pages stacked below */
 .navmap {
   padding-block: 24px 32px;
 }
@@ -1239,7 +1339,7 @@ img.shot.natural {
     grid-template-columns: minmax(0, 1fr);
   }
 }
-/* tall page captures scroll inside a fixed frame */
+/* Scrolling page images */
 .tall {
   height: 300px;
   overflow: hidden auto;
@@ -1251,12 +1351,33 @@ img.shot.natural {
   outline: 3px solid var(--blue);
   outline-offset: 3px;
 }
+/* Scrollbars */
+.tall,
+.pan {
+  scrollbar-width: thin;
+  scrollbar-color: #8a8a94 #e8e8ec;
+}
+.tall::-webkit-scrollbar,
+.pan::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.tall::-webkit-scrollbar-track,
+.pan::-webkit-scrollbar-track {
+  background: #e8e8ec;
+}
+.tall::-webkit-scrollbar-thumb,
+.pan::-webkit-scrollbar-thumb {
+  background: #8a8a94;
+  border-radius: 8px;
+  border: 2px solid #e8e8ec;
+}
 .tall img {
   display: block;
   width: 100%;
   height: auto;
 }
-/* washtenaw: logo header, data bank image */
+/* Washtenaw logo and data bank image */
 .page figure.logo-hero {
   margin: 32px 0;
   background: #fff;
@@ -1295,7 +1416,7 @@ img.shot.natural {
   border-radius: 8px;
   background: #f3ede0;
 }
-/* light mode only: lift side work images off the background */
+/* More Projects image shadows */
 :root:not([data-theme="dark"]) .gallery :is(img, video) {
   box-shadow: 0 2px 14px rgba(20, 20, 20, 0.07);
 }
@@ -1303,7 +1424,7 @@ img.shot.natural {
   text-align: center;
   text-wrap: balance;
 }
-/* low-fi wireframes: pan both ways inside a frame */
+/* Mealy low-fidelity wireframes */
 .pan {
   height: min(55vh, 420px);
   overflow: auto;
@@ -1324,7 +1445,7 @@ img.shot.natural {
 :root:not([data-theme="dark"]) .page .pan {
   box-shadow: 0 1px 10px rgba(20, 20, 20, 0.025);
 }
-/* scroll hint on the tall page frames */
+/* Scroll hint */
 .tall-wrap {
   position: relative;
 }
@@ -1365,7 +1486,7 @@ img.shot.natural {
 .tall-wrap.scrolled .scroll-hint {
   opacity: 0;
 }
-/* side work: click an image to enlarge */
+/* More Projects enlarged images */
 .gallery :is(img, video) {
   cursor: zoom-in;
 }
@@ -1482,17 +1603,161 @@ img.shot.natural {
     scroll-behavior: auto !important;
   }
 }
+.tall-wrap:has(> .full-pan) {
+  margin-bottom: 40px;
+}
+/* Mealy full-width images */
+#p-mealy {
+  container-type: inline-size;
+}
+#p-mealy figure:has(.lead-img) {
+  margin-bottom: 40px;
+}
+#p-mealy .lead-img {
+  aspect-ratio: 20/9;
+  object-fit: contain;
+  background: #d8dfe9;
+}
+#p-mealy .flow-view {
+  background: #343434;
+}
+#p-mealy .proto {
+  margin-bottom: 40px;
+}
+.pzoom {
+  display: none;
+}
+@media (min-width: 901px) {
+  #p-mealy :is(.lead-img, .flow-view, .pan, .proto) {
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: auto;
+    height: min(453px, 40cqw);
+  }
+  #p-mealy .persona {
+    box-sizing: border-box;
+    min-height: min(453px, 40cqw);
+    grid-template-columns:
+      minmax(0, 1.08fr) minmax(0, 1.05fr) minmax(0, 1.15fr)
+      minmax(0, 0.95fr);
+    gap: 10px;
+    padding: 14px;
+    font-size: 14px;
+    line-height: 1.38;
+  }
+  #p-mealy .pc-col {
+    gap: 10px;
+  }
+  #p-mealy .pc {
+    padding: 12px 15px;
+  }
+  #p-mealy .persona h3 {
+    margin-bottom: 5px;
+    font-size: 15px;
+  }
+  #p-mealy .persona .pc-name {
+    margin-bottom: 8px;
+    font-size: 20px;
+  }
+  #p-mealy .pc-who img {
+    width: 104px;
+    margin-bottom: 10px;
+  }
+  #p-mealy .persona dl {
+    gap: 5px;
+  }
+  #p-mealy .persona dl div {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 8px;
+  }
+  #p-mealy .persona dl dt {
+    font-size: 11px;
+  }
+  #p-mealy .persona dl dd {
+    font-size: 14px;
+    line-height: 1.38;
+  }
+  #p-mealy .persona ul:not(.pc-tags) li + li {
+    margin-top: 3px;
+  }
+  #p-mealy .pc-tags li {
+    padding: 2px 10px;
+  }
+  #p-mealy .pc-quote {
+    gap: 10px;
+  }
+  #p-mealy .flow-view:not(.zoomed) img {
+    height: 100%;
+    object-fit: contain;
+  }
+  #p-mealy .proto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    padding: 16px 40px;
+  }
+  #p-mealy .proto .phone {
+    grid-column: 2;
+    width: auto;
+    height: calc(min(453px, 40cqw) - 32px);
+    border-radius: 25px;
+  }
+  #p-mealy .proto.zoomed {
+    height: auto;
+    padding-block: 32px;
+  }
+  #p-mealy .proto.zoomed .phone {
+    height: 736px;
+    border-radius: 45px;
+  }
+  .pzoom {
+    display: inline-block;
+    width: auto;
+    padding: 0 20px;
+    border-radius: 99px;
+    font: 500 14px var(--sans);
+  }
+}
+/* About photo */
+.portrait img {
+  background: #d8dfe9;
+  color: #161616;
+}
+#song-embed {
+  display: block;
+  border: 0;
+  border-radius: 12px;
+}
+.player button[hidden],
+#song-embed[hidden] {
+  display: none;
+}
+.player.has-embed span {
+  display: none;
+}
+.player.has-embed + #song-embed {
+  margin-top: -16px;
+}
+.player.has-embed {
+  align-self: end;
+}
 
-/* ==========================================================
-   HIDDEN SPOTIFY PLAYER
-   The player must stay on the page to play, so it is made invisible instead of
-   using display: none. The play button in the hero controls it (see script.js).
-   ========================================================== */
-.song-embed {
+.play-link {
+  width: 32px;
+  height: 32px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--fg);
+  border-radius: 50%;
+  color: var(--fg);
+}
+.play-link:hover,
+.play-link:focus-visible {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.song-frame {
   position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  opacity: 0;
-  pointer-events: none;
+  left: -9999px;
 }

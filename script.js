@@ -752,3 +752,12 @@ document.querySelectorAll(".spin-star").forEach((star) => {
   range.oninput = show;
   show();
 })();
+
+// Course Catalog videos
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll("video[autoplay]").forEach((video) => {
+    video.autoplay = false;
+    video.pause();
+    video.currentTime = 0;
+  });
+}

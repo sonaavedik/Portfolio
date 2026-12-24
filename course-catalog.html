@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>UMSI Course Catalog | Sona</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="img/favicon.svg" />
+    <meta
+      name="description"
+      content="A website that turns UMSI's course spreadsheet into a catalog students can search and filter through."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css?v=22" />
+    <!-- Saved dark mode -->
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("theme") === "dark" ? "dark" : "light";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <!-- Header and navigation -->
+    <div class="wrap">
+      <div class="top" id="top">
+        <a class="name" href="index.html">Sona Avedikian</a>
+        <nav>
+          <a href="index.html#about">about</a><a href="index.html#experience">experience</a
+          ><a href="index.html#contact">contact</a
+          ><button type="button" class="theme" id="theme" aria-pressed="false">
+            Dark mode
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Course Catalog case study -->
+    <div class="page wrap" id="p-course-catalog">
+      <a class="back" href="index.html#work">Back to all projects</a>
+      <h1 tabindex="-1">UMSI Course Catalog</h1>
+      <p class="lede">
+        A website that turns UMSI's course spreadsheet into a catalog students
+        can search and filter through.
+      </p>
+      <dl>
+        <div>
+          <dt>Role</dt>
+          <dd>Solo: data, design and front-end development</dd>
+        </div>
+        <div>
+          <dt>Project type</dt>
+          <dd>Independent project, SI 539</dd>
+        </div>
+        <div>
+          <dt>Built with</dt>
+          <dd>Python, HTML, CSS, JavaScript</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>Fall 2026</dd>
+        </div>
+        <div>
+          <dt>Links</dt>
+          <dd>
+            <a
+              href="https://sonaavedik.github.io/course_catalog/"
+              target="_blank"
+              rel="noopener"
+              >Live site</a
+            >
+            ·
+            <a
+              href="https://github.com/sonaavedik/course_catalog"
+              target="_blank"
+              rel="noopener"
+              >GitHub repo</a
+            >
+          </dd>
+        </div>
+      </dl>
+      <figure>
+        <video
+          class="lead-video"
+          src="img/catalog-demo-wide.mp4"
+          poster="img/catalog-demo-wide-poster.jpg"
+          width="1920"
+          height="922"
+          aria-label="The UMSI Course Catalog in use: searching for design, then filtering to MSI courses"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+      </figure>
+      <div class="block">
+        <h2>Problem</h2>
+        <div>
+          <p>
+            The UMSI Course Catalog is a public Google Sheet split across
+            several tabs. It works as a source of truth, but it's hard to
+            browse. Information is spread across columns and tabs, and there's
+            no quick way to find a course by number or title.
+          </p>
+          <p>My goal was to turn it into a catalog that's easier to scan.</p>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Preparing the data</h2>
+        <div>
+          <p>
+            Before designing anything, the data needed to be consistent. The
+            Excel sheet was changed into a JSON file, which the site reads from.
+          </p>
+          <p>
+            The catalog's tabs were combined into a single courses.json file
+            with consistent fields, and categories that didn't match what the
+            site needed were reorganized. The site now has 218 course listings
+            from three of those tabs.
+          </p>
+          <p>
+            The Python script also fixes errors from the spreadsheet. For
+            example, Google Sheets turned credit ranges like “1-3” into dates,
+            so the script turns them back.
+          </p>
+          <div class="figs">
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-sheet.jpg"
+                width="1500"
+                height="910"
+                loading="lazy"
+                alt="Course catalog spreadsheet with many columns and long descriptions"
+              />
+              <p>The original spreadsheet</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-json.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="JSON record for SI 101 with consistent field names"
+              />
+              <p>The same course in courses.json</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block pic">
+        <h2>First version</h2>
+        <div>
+          <p>
+            The first version put color on the whole card and had a plain search
+            box, with no filters.
+          </p>
+          <p>
+            For the final version, I moved the color to the syllabus links and
+            set white cards against a light blue background. I also gave the
+            header more structure, with a search icon and program filters.
+          </p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/catalog-first.jpg"
+            width="1200"
+            height="728"
+            loading="lazy"
+            alt="First version of the catalog, with pink, green and blue cards and a small search box"
+          />
+          <p>The first version on desktop</p>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Design decisions</h2>
+        <div>
+          <div class="figs">
+            <div>
+              <p>
+                Each card shows only what helps a student skim through a course, like the course
+                name, number, credits, description and syllabus link. Long
+                descriptions stay collapsed until someone opens them, so the
+                grid is easy to scan. The syllabus link colors repeat in a
+                pattern across the white cards, which helps the eye move through
+                a long list.
+              </p>
+              <p>
+                Students can search by course number (like SI 500) or title, and
+                use radio buttons to narrow the list to BSI, MSI or Special
+                Topics. The layout adapts from a single column on phones to a
+                multi-column grid on tablet and desktop.
+              </p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-desktop.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Course catalog on desktop"
+              />
+              <p>The final catalog on desktop</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-search.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Catalog filtered to Special Topics courses with design in the title"
+              />
+              <p>Searching “design” within Special Topics</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-resp.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Catalog in two columns on a tablet and one column on a phone"
+              />
+              <p>Tablet and phone layouts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block media">
+        <h2>Accessibility</h2>
+        <div>
+          <ul>
+            <li>
+              A skip link takes keyboard and screen reader users straight to the
+              course list.
+            </li>
+            <li>
+              A clear heading structure, with one heading per course, makes the
+              page easy to navigate by screen reader.
+            </li>
+            <li>Expandable descriptions work with the keyboard by default.</li>
+            <li>All text meets WCAG AA color contrast.</li>
+          </ul>
+          <div class="figs">
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-skip.jpg"
+                width="1200"
+                height="728"
+                loading="lazy"
+                alt="Skip to Main Content link showing at the top of the page"
+              />
+              <p>The skip link, shown on keyboard focus</p>
+            </div>
+            <div class="fig">
+              <img
+                class="shot natural"
+                src="img/catalog-open.jpg"
+                width="1200"
+                height="729"
+                loading="lazy"
+                alt="A course card with its description expanded"
+              />
+              <p>An expanded description</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Building it</h2>
+        <div>
+          <p>
+            I built the front end in HTML, CSS and JavaScript, loading course
+            data from the JSON file. The hardest part was keeping the data
+            structure, markup and scripts in sync: every field name and
+            reference had to match across all three.
+          </p>
+          <p>
+            That taught me to set clear, consistent naming conventions early.
+            It's a small decision that makes a project much easier to change
+            later.
+          </p>
+          <p>
+            Next, I plan to add study abroad courses and the online data science
+            master’s (MADS) courses, which were left out of this version.
+          </p>
+        </div>
+      </div>
+      <div class="live">
+        <a
+          class="btn"
+          href="https://sonaavedik.github.io/course_catalog/"
+          target="_blank"
+          rel="noopener"
+          >View live site</a
+        >
+      </div>
+      <a class="next" href="mealy.html">Next project: Mealy</a>
+    </div>
+
+    <script src="script.js?v=11"></script>
+  </body>
+</html>

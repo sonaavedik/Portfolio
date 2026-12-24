@@ -1,20 +1,14 @@
-// Page navigation
-const home = document.getElementById("home"),
-  pages = [...document.querySelectorAll(".page")];
-function route(first) {
-  const id = location.hash.slice(1),
-    page = pages.find((p) => p.id === "p-" + id);
-  home.hidden = !!page;
-  pages.forEach((p) => (p.hidden = p !== page));
-  if (page) {
-    scrollTo({ top: 0, behavior: "instant" });
-    if (first !== true) page.querySelector("h1").focus({ preventScroll: true });
-  } else if (id)
-    document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
-  else scrollTo({ top: 0, behavior: "instant" });
-}
-addEventListener("hashchange", route);
-route(true);
+// Old page links
+const moved = {
+  "#mealy": "mealy.html",
+  "#scifm": "scifm.html",
+  "#course-catalog": "course-catalog.html",
+  "#client-work": "more-projects.html",
+};
+if (document.getElementById("home") && moved[location.hash])
+  location.replace(moved[location.hash]);
+
+// Card and photo tilt
 if (
   matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches
 )

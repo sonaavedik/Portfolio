@@ -2,601 +2,552 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>Mealy | Sona</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mealy | Sona Avedikian</title>
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="img/favicon.svg" />
-    <meta
-      name="description"
-      content="A meal-planning app for older adults that adapts to each person's goals."
-    />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
     />
-    <link rel="stylesheet" href="styles.css?v=22" />
-    <!-- Saved dark mode -->
+    <link rel="stylesheet" href="styles.css" />
     <script>
+      // Set dark mode before the page shows so it doesn't flash
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
       } catch (e) {}
     </script>
   </head>
   <body>
-    <!-- Header and navigation -->
-    <div class="wrap">
-      <div class="top" id="top">
-        <a class="name" href="index.html">Sona Avedikian</a>
-        <nav>
-          <a href="index.html#about">about</a><a href="index.html#experience">experience</a
-          ><a href="index.html#contact">contact</a
-          ><button type="button" class="theme" id="theme" aria-pressed="false">
-            Dark mode
-          </button>
-        </nav>
-      </div>
-    </div>
+<!-- Header and navigation -->
+<div id="top"></div>
+<div class="wrap navbar" id="navbar">
+  <div class="top">
+    <a class="name" href="index.html">Sona Avedikian</a>
+    <nav>
+      <a href="index.html#about">about</a><a href="index.html#experience">experience</a><a href="index.html#contact">contact</a
+      ><button type="button" class="theme" id="theme" aria-pressed="false">Dark mode</button>
+    </nav>
+  </div>
+</div>
 
-    <!-- Mealy case study -->
-    <div class="page wrap" id="p-mealy">
-      <a class="back" href="index.html#work">Back to all projects</a>
-      <h1 tabindex="-1">Mealy</h1>
-      <p class="lede">
-        A meal-planning app for older adults that adapts to each person's goals,
-        so planning meals doesn't come with decision fatigue or complicated
-        setups.
+<!-- Mealy case study -->
+<div class="page wrap" id="p-mealy">
+  <a class="back" href="index.html#work">Back to all projects</a>
+  <h1 tabindex="-1">Mealy</h1>
+  <p class="lede">
+    A meal-planning app for older adults that adapts to each person's goals, so planning meals
+    doesn't come with decision fatigue or complicated setups.
+  </p>
+  <dl>
+    <div>
+      <dt>Role</dt>
+      <dd>UX designer</dd>
+    </div>
+    <div>
+      <dt>Team</dt>
+      <dd>Team of 3</dd>
+    </div>
+    <div>
+      <dt>Timeline</dt>
+      <dd>Fall 2026</dd>
+    </div>
+    <div>
+      <dt>Methods</dt>
+      <dd>Interviews, paper prototypes, wireframes, usability evaluations</dd>
+    </div>
+    <div>
+      <dt>Tools</dt>
+      <dd>Figma</dd>
+    </div>
+    <div>
+      <dt>Links</dt>
+      <dd>
+        <a
+          href="https://www.figma.com/proto/Y8VIq81NUk3UQXLarB5gPa/SI-582?node-id=709-286&amp;t=RVJBNsdUwByXzLyR-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=548%253A98"
+          target="_blank"
+          rel="noopener"
+          >Interactive prototype</a
+        >
+      </dd>
+    </div>
+  </dl>
+  <figure>
+    <img
+      class="lead-img"
+      src="img/mealy-hero-phones.webp"
+      alt="Five final Mealy screens: welcome, dashboard, recipe details, Discover and the recipe shelf"
+    />
+  </figure>
+  <div class="block">
+    <h2>My role</h2>
+    <div>
+      <p>
+        <b>UX/UI Designer (team of 3).</b> Contributed across research, wireframing, and
+        prototyping, and owned the design system, building the component library and style guide
+        that unified the app.
       </p>
-      <dl>
-        <div>
-          <dt>Role</dt>
-          <dd>UX designer</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>Team of 3</dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>Fall 2026</dd>
-        </div>
-        <div>
-          <dt>Methods</dt>
-          <dd>
-            Interviews, paper prototypes, wireframes, usability evaluations
-          </dd>
-        </div>
-        <div>
-          <dt>Tools</dt>
-          <dd>Figma</dd>
-        </div>
-        <div>
-          <dt>Links</dt>
-          <dd>
-            <a
-              href="https://www.figma.com/proto/Y8VIq81NUk3UQXLarB5gPa/SI-582?node-id=709-286&amp;t=RVJBNsdUwByXzLyR-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=548%253A98"
-              target="_blank"
-              rel="noopener"
-              >Interactive prototype</a
-            >
-          </dd>
-        </div>
-      </dl>
-      <figure>
-        <img
-          class="lead-img"
-          src="img/mealy-hero-phones.webp"
-          alt="Five final Mealy screens: welcome, dashboard, recipe details, Discover and the recipe shelf"
-        />
-      </figure>
-      <div class="block">
-        <h2>Problem</h2>
-        <div>
-          <p>
-            Older adults going through changes like a more active routine or
-            living alone for the first time often struggle to adjust how they
-            eat. Existing meal planners offer tracking, grocery lists and recipe
-            storage, but people abandon them or never start because of decision
-            fatigue, complicated setups and plans that fall apart when real life
-            gets in the way. Low app use is part of the picture, in a
-            <a
-              href="https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/mobile-health-app-use-among-older-adults"
-              target="_blank"
-              rel="noopener"
-              >2021 University of Michigan poll</a
-            >
-            of U.S. adults ages 50 to 80, only 28% were using a health app of
-            any kind, and 56% had never used one.
-          </p>
-        </div>
-      </div>
-      <div class="block">
-        <h2>Competitive analysis</h2>
-        <div class="rivals">
-          <p>
-            We looked at a direct competitor, a service with a similar purpose and a product from another
-            field. Each one shaped a decision in Mealy.
-          </p>
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Competitor</th>
-                <th scope="col">What we found</th>
-                <th scope="col">What we took into Mealy</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Mealime<small>Meal-planning app</small></th>
-                <td data-label="What we found">Matches recipes to your dietary needs, but you can’t customize a recipe or create your own.</td>
-                <td data-label="What we took into Mealy">People can add and edit their own recipes.</td>
-              </tr>
-              <tr>
-                <th scope="row">Meals on Wheels America<small>Meal delivery service</small></th>
-                <td data-label="What we found">Convenient for older adults, but gives them less control over what they eat.</td>
-                <td data-label="What we took into Mealy">Suggestions support people’s choices instead of making them.</td>
-              </tr>
-              <tr>
-                <th scope="row">TurboTax<small>Tax software</small></th>
-                <td data-label="What we found">Breaks a complicated process into small steps with simple questions.</td>
-                <td data-label="What we took into Mealy">Onboarding questions set up each person’s dashboard.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <div class="block">
-        <h2>Research</h2>
-        <div>
-          <p>
-            We interviewed seven adults ages 51 to 83 who cook for themselves
-            about how they plan meals, shop and think about their health. Three
-            themes came up repeatedly.
-          </p>
-          <ol class="themes">
-            <li>
-              <b
-                >People stick to familiar recipes, even when they want
-                change.</b
-              ><span class="quote"
-                >“I love cooking and finding new recipes, but I definitely have
-                narrowed down the cuisines I enjoy over the years. I need to
-                watch my blood sugar, so I like finding new stuff that work for
-                that, too.”</span
-              ><span class="who">Participant, 63</span>
-            </li>
-            <li>
-              <b>Portions and leftovers are hard to get right.</b
-              ><span class="quote"
-                >“Cooking for only one person is difficult. If I prepare too
-                much food, I cannot finish it. But if I cook only a small
-                amount, it can be difficult to make a healthy and varied
-                meal.”</span
-              ><span class="who">Participant, 51, who lives alone</span>
-            </li>
-            <li>
-              <b>People want help without giving up control.</b
-              ><span class="quote"
-                >“[I don't want a tool] telling me what to eat or how much I
-                should eat.”</span
-              ><span class="who">Participant, 56</span>
-            </li>
-          </ol>
-          <p>
-            Together, these shifted our problem. We started out designing an
-            all-in-one app for planning, dietary guidance and grocery shopping.
-            We ended up designing an experience that adapts to how involved each
-            person wants to be, and supports their decisions instead of making
-            them.
-          </p>
-        </div>
-      </div>
-      <div class="block">
-        <h2>Persona</h2>
-        <div>
-          <p>
-            Our primary persona, Elaine, wants more protein and heart-healthy
-            food and doesn't like tracking nutrition. The prototype follows her
-            version of the app.
-          </p>
-        </div>
-      </div>
-      <!-- Mealy persona card -->
-      <div class="persona" role="group" aria-label="Primary persona card">
-        <div class="pc-col">
-          <div class="pc pc-who">
-            <p class="pc-kind">Primary persona</p>
-            <h3 class="pc-name">Elaine Thompson</h3>
-            <img
-              src="img/mealy-persona-photo.jpg"
-              width="422"
-              height="422"
-              alt="Smiling woman with short curly brown hair in a striped cardigan"
-              loading="lazy"
-            />
-            <dl>
-              <div>
-                <dt>Age</dt>
-                <dd>63</dd>
-              </div>
-              <div>
-                <dt>Education</dt>
-                <dd>Master of Education</dd>
-              </div>
-              <div>
-                <dt>Status</dt>
-                <dd>Married with two adult children</dd>
-              </div>
-              <div>
-                <dt>Occupation</dt>
-                <dd>Elementary School Teacher</dd>
-              </div>
-              <div>
-                <dt>Location</dt>
-                <dd>Ann Arbor, MI</dd>
-              </div>
-              <div>
-                <dt>Cooking experience</dt>
-                <dd>40+ years</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-        <div class="pc-col">
-          <div class="pc">
-            <h3>Bio</h3>
-            <p>
-              Elaine grew up in a house where home-cooked dinners were a big
-              part of her day, that’s where her love of cooking started. As an
-              elementary school teacher, she’s busy on weeknights lesson
-              planning, so she plans meals loosely in her head and picks up
-              groceries on the way home. Ever since her doctor told her to watch
-              her cholesterol, she’s been more careful about what she eats, and
-              she keeps falling back on the same few recipes. She'd love to go
-              back to being more creative with the food she cooks.
-            </p>
-          </div>
-        </div>
-        <div class="pc-col">
-          <div class="pc">
-            <h3>Goals</h3>
-            <ul>
-              <li>Wants to eat a more varied diet</li>
-              <li>
-                Wants to be aware of the ingredients she’s buying for her long
-                term health
-              </li>
-              <li>
-                Wants to channel some of her creative energy into her cooking
-              </li>
-            </ul>
-          </div>
-          <div class="pc">
-            <h3>Frustrations</h3>
-            <ul>
-              <li>Struggles to plan what foods to buy for grocery shopping</li>
-              <li>Doesn’t want meal planning to take the fun out of cooking</li>
-              <li>
-                Doesn’t know what she needs to change in a recipe so it can be
-                adjusted for her high cholesterol
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="pc-col">
-          <div class="pc pc-quote">
-            <svg viewBox="0 0 40 34" aria-hidden="true">
-              <path
-                d="M17 0v6c-5 1-8 4-8 9h8v19H0V16C0 6 6 0 17 0zM39 0v6c-5 1-8 4-8 9h8v19H22V16C22 6 28 0 39 0z"
-                fill="currentColor"
-              />
-            </svg>
-            <p>
-              I love trying new recipes, but lately I eat the same few foods
-              because they feel safe
-            </p>
-          </div>
-          <div class="pc">
-            <h3>Personality</h3>
-            <ul class="pc-tags">
-              <li>Curious</li>
-              <li>Creative</li>
-              <li>Sociable</li>
-              <li>Conscientious</li>
-            </ul>
-          </div>
-          <div class="pc">
-            <h3>Websites used for health advice and recipe searches</h3>
-            <img
-              class="pc-sites"
-              src="img/mealy-persona-sites.png"
-              width="568"
-              height="100"
-              alt="Facebook, YouTube, Half-Baked Harvest and Pinterest"
-              loading="lazy"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="block">
-        <h2>User flow</h2>
-        <div>
-          <p>
-            The user flow maps how people move through the app. Everyone starts
-            with the same onboarding, which turns their personal information,
-            preferences and dietary restrictions into a personalized profile.
-            The path then splits based on what experience the person wants.
-          </p>
-          <ul>
-            <li>
-              <b>Hands-off.</b> Improve a personal recipe with AI-generated
-              options, or browse new recipes and save favorites.
-            </li>
-            <li>
-              <b>Hands-on.</b> Build a grocery list, plan meals for the week, or
-              monitor nutrition and compare it to health goals.
-            </li>
-          </ul>
-          <p>
-            The paths also connect. Someone building a grocery list or checking
-            their nutrition can move into improving a recipe.
-          </p>
-        </div>
-      </div>
-      <div
-        class="flow-view"
-        id="flow"
-        tabindex="0"
-        role="region"
-        aria-label="User flow diagram"
-      >
-        <img
-          src="img/mealy-user-flow-wide.jpg"
-          width="7500"
-          height="3000"
-          draggable="false"
-          loading="lazy"
-          alt="Mealy user flow: onboarding leads to a choice between a hands-off path, with recipe improvement and browsing, and a hands-on path, with a grocery list, weekly meal plan and nutrition monitoring"
-        />
-      </div>
-      <div class="flow-ctl">
-        <button type="button" id="flow-btn" aria-controls="flow">
-          Zoom in
-        </button>
-      </div>
-      <div class="block pic">
-        <h2>Sketches to wireframes</h2>
-        <div>
-          <p>
-            Our first sketches and paper prototypes covered meal planning,
-            dietary guidance and grocery shopping.
-          </p>
-          <p>
-            When we were stuck on how to handle conflicting interviews, we
-            decided on two dashboards, one for tracking nutrition and one for
-            discovering recipes. Our wireframes included both, plus a grocery
-            list built from saved recipes.
-          </p>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-sketch-wireframe.jpg"
-          alt="The hands-on dashboard as a paper sketch, beside its wireframe. Both show the date, nutrition tracking, meals and a bottom menu"
-          loading="lazy"
-        />
-      </div>
-      <div class="block">
-        <h2>Low-fidelity wireframes</h2>
-      </div>
-      <div
-        class="pan full-pan"
-        tabindex="0"
-        role="region"
-        aria-label="Low-fidelity wireframes, scrollable in both directions"
-      >
-        <img
-          src="img/mealy-lowfi.jpg"
-          width="3000"
-          height="4976"
-          loading="lazy"
-          alt="Low-fidelity grayscale wireframes of every Mealy screen with notes: onboarding, both dashboards, my recipes and the grocery list, improving a recipe with AI suggestions, and discovering new recipes"
-        />
-      </div>
-      <div class="block">
-        <h2>Key decision</h2>
-        <div>
-          <p>
-            Some people wanted hands-on planning and tracking, while others
-            wanted inspiration and nothing more. Instead of choosing one group,
-            we designed a single dashboard that adapts to the preferences each
-            person picks during onboarding, and can change anytime. We narrowed
-            the app to personalized meal planning and recipe customization.
-          </p>
-        </div>
-      </div>
-      <div class="block pic">
-        <h2>Onboarding</h2>
-        <div>
-          <p>
-            A short questionnaire asks about goals, meal preferences, dietary
-            restrictions and what the person wants from the app. Their answers
-            decide which goals and panels appear on the dashboard.
-          </p>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-onboarding.jpg"
-          alt="Onboarding screens: goals, dietary preferences and the plan-ready confirmation"
-          loading="lazy"
-        />
-      </div>
-      <div class="block pic">
-        <h2>Dashboard</h2>
-        <div>
-          <p>
-            Elaine's dashboard leaves nutrition tracking off. It shows today's
-            meal plan, ways to discover and improve recipes, and a Goals section
-            that tracks progress and reminds her goals can change anytime.
-          </p>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-dashboard-pair.jpg"
-          alt="Two phone screens of Elaine's dashboard. The first shows today's four-meal plan with a Change meal plan button. The second, scrolled down, shows Your Goals with protein and heart-healthy progress bars and a Change button."
-          loading="lazy"
-        />
-      </div>
-      <div class="block pic">
-        <h2>Improving recipes</h2>
-        <div>
-          <p>
-            In our interviews, people kept coming back to the recipes they
-            already know and love, so we didn't want to ask them to start over.
-            We designed this feature so they can add a favorite recipe, adjust
-            its nutrition to fit their goals, and put it on their meal plan.
-          </p>
-          <p>
-            Elaine adds a recipe by pasting text, adding a link or uploading a
-            photo, and the app suggests changes based on her goals, like more
-            protein or less sodium. If none fit, "Something else" opens a text
-            field for her own idea, which keeps the buttons simple without
-            limiting her.
-          </p>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-improve-typing.jpg"
-          alt="Adding a recipe in the text box, then choosing what to improve, with Something Else selected and a text field open for her own change"
-          loading="lazy"
-        />
-      </div>
-      <div class="block pic">
-        <h2>Recipe shelf</h2>
-        <div>
-          <p>
-            Recipes are saved to a shelf grouped by edited, in today's plan and
-            saved, with edited ones tagged "modified." On Discover she can find
-            new recipes, improve them and save them.
-          </p>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-shelf.jpg"
-          alt="The recipe shelf and the Discover page"
-          loading="lazy"
-        />
-      </div>
-      <div class="block pic">
-        <h2>Testing and iteration</h2>
-        <div>
-          <p>
-            We ran two usability inspections of our first digital prototype and rated each problem from 1
-            to 5. We had focused on what Mealy needed to ask, not on what people needed to understand.
-          </p>
-          <ul>
-            <li>
-              <b>Allergies had no “None.”</b> A blank answer could mean no allergies or a skipped question.
-              Both inspections gave this the highest rating, so we added “None.”
-            </li>
-            <li>
-              <b>Every question looked the same.</b> Questions with one answer and questions with several
-              used the same circles. Now, questions with several answers use checkboxes.
-            </li>
-            <li>
-              <b>Recipe suggestions weren’t explained or editable.</b> We now say they’re based on your
-              goals, and “Something else” lets people type their own change.
-            </li>
-            <li>
-              <b>Recipe filters were too limited.</b> We added filters like Lunch and Quick, plus a “More”
-              option.
-            </li>
-          </ul>
-        </div>
-        <img
-          class="shot"
-          src="img/mealy-testing.jpg"
-          alt="The food allergies question as a wireframe and in the final design, which adds a None option and uses checkboxes instead of circles"
-          loading="lazy"
-        />
-      </div>
-      <div class="block">
-        <h2>Reflection</h2>
-        <div>
-          <p>
-            The interviews changed what we were designing. We started with an
-            all-in-one app, but people told us they wanted help without giving
-            up control. That shaped the features that matter most in Mealy, a
-            dashboard that adapts to each person and suggestions they can ignore
-            or replace with their own.
-          </p>
-          <p>
-            The biggest open question is whether that personalization works in
-            everyday life, since we tested only one dashboard and not over time.
-          </p>
-          <p>
-            An app like this also has to earn trust through accurate nutrition
-            information, accessible screens, and AI suggestions that stay
-            optional and transparent. With that in place, Mealy could help older
-            adults stay independent and eat healthier, while still cooking the
-            recipes they love.
-          </p>
-        </div>
-      </div>
-      <div class="block">
-        <h2>Try the prototype</h2>
-      </div>
-      <div class="proto" id="proto">
-        <div class="phone" role="group" aria-label="Clickable Mealy prototype">
-          <div class="app-view" tabindex="-1">
-            <div class="app-canvas">
-              <img
-                src="img/proto/01.jpg"
-                alt="Mealy welcome screen"
-                draggable="false"
-                loading="lazy"
-              />
-              <div class="app-spots"></div>
-            </div>
-          </div>
-          <div class="app-nav" hidden></div>
-        </div>
-        <div class="proto-ctl">
-          <p class="step" aria-live="polite"><b>Welcome</b></p>
-          <div class="btns">
-            <button
-              type="button"
-              class="pbtn"
-              id="app-back"
-              aria-label="Go back one screen"
-              title="Back"
-            >
-              ←</button
-            ><button
-              type="button"
-              class="pbtn"
-              id="app-restart"
-              aria-label="Restart the prototype"
-              title="Restart"
-            >
-              ↺
-            </button>
-            <button
-              type="button"
-              class="pbtn pzoom"
-              id="app-zoom"
-              aria-pressed="false"
-            >
-              Zoom in
-            </button>
-          </div>
-        </div>
-      </div>
-      <a class="next" href="scifm.html">Next project: SciFM Site Redesign</a>
     </div>
+  </div>
+  <div class="block">
+    <h2>Problem</h2>
+    <div>
+      <p>
+        Older adults going through changes like a more active routine or living alone for the first
+        time often struggle to adjust how they eat. Existing meal planners offer tracking, grocery
+        lists and recipe storage, but people abandon them or never start because of decision
+        fatigue, complicated setups and plans that fall apart when real life gets in the way. Low
+        app use is part of the picture, in a
+        <a
+          href="https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/mobile-health-app-use-among-older-adults"
+          target="_blank"
+          rel="noopener"
+          >2021 University of Michigan poll</a
+        >
+        of U.S. adults ages 50 to 80, only 28% were using a health app of any kind, and 56% had
+        never used one.
+      </p>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Competitive analysis</h2>
+    <div class="rivals">
+      <p>
+        We looked at a direct competitor, a service with a similar purpose and a product from another
+        field. Each one shaped a decision in Mealy.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Competitor</th>
+            <th scope="col">What we found</th>
+            <th scope="col">What we took into Mealy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Mealime<small>Meal-planning app</small></th>
+            <td data-label="What we found">Matches recipes to your dietary needs, but you can’t customize a recipe or create your own.</td>
+            <td data-label="What we took into Mealy">People can add and edit their own recipes.</td>
+          </tr>
+          <tr>
+            <th scope="row">Meals on Wheels America<small>Meal delivery service</small></th>
+            <td data-label="What we found">Convenient for older adults, but gives them less control over what they eat.</td>
+            <td data-label="What we took into Mealy">Suggestions support people’s choices instead of making them.</td>
+          </tr>
+          <tr>
+            <th scope="row">TurboTax<small>Tax software</small></th>
+            <td data-label="What we found">Breaks a complicated process into small steps with simple questions.</td>
+            <td data-label="What we took into Mealy">Onboarding questions set up each person’s dashboard.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Research</h2>
+    <div>
+      <p>
+        We interviewed seven adults ages 51 to 83 who cook for themselves about how they plan meals,
+        shop and think about their health. Three themes came up repeatedly.
+      </p>
+      <ol class="themes">
+        <li>
+          <b>People stick to familiar recipes, even when they want change.</b
+          ><span class="quote"
+            >“I love cooking and finding new recipes, but I definitely have narrowed down the
+            cuisines I enjoy over the years. I need to watch my blood sugar, so I like finding new
+            stuff that work for that, too.”</span
+          ><span class="who">Participant, 63</span>
+        </li>
+        <li>
+          <b>Portions and leftovers are hard to get right.</b
+          ><span class="quote"
+            >“Cooking for only one person is difficult. If I prepare too much food, I cannot finish
+            it. But if I cook only a small amount, it can be difficult to make a healthy and varied
+            meal.”</span
+          ><span class="who">Participant, 51, who lives alone</span>
+        </li>
+        <li>
+          <b>People want help without giving up control.</b
+          ><span class="quote"
+            >“[I don't want a tool] telling me what to eat or how much I should eat.”</span
+          ><span class="who">Participant, 56</span>
+        </li>
+      </ol>
+      <p>
+        Together, these shifted our problem. We started out designing an all-in-one app for
+        planning, dietary guidance and grocery shopping. We ended up designing an experience that
+        adapts to how involved each person wants to be, and supports their decisions instead of
+        making them.
+      </p>
+      <p>
+        While portions and leftovers came up strongly for solo cooks, we scoped the MVP around
+        recipe customization and adaptive planning. People can set servings when they add a meal,
+        but scaling the ingredients to match is a next-phase feature.
+      </p>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Persona</h2>
+    <div>
+      <p>
+        Our primary persona, Elaine, wants more protein and heart-healthy food and doesn't like
+        tracking nutrition. The prototype follows her version of the app.
+      </p>
+    </div>
+  </div>
+  <!-- Mealy persona card -->
+  <div class="persona" role="group" aria-label="Primary persona card">
+    <div class="pc-col">
+      <div class="pc pc-who">
+        <p class="pc-kind">Primary persona</p>
+        <h3 class="pc-name">Elaine Thompson</h3>
+        <img
+          src="img/mealy-persona-photo.jpg"
+          width="422"
+          height="422"
+          alt="Smiling woman with short curly brown hair in a striped cardigan"
+          loading="lazy"
+        />
+        <dl>
+          <div><dt>Age</dt><dd>63</dd></div>
+          <div><dt>Education</dt><dd>Master of Education</dd></div>
+          <div><dt>Status</dt><dd>Married with two adult children</dd></div>
+          <div><dt>Occupation</dt><dd>Elementary School Teacher</dd></div>
+          <div><dt>Location</dt><dd>Ann Arbor, MI</dd></div>
+          <div><dt>Cooking experience</dt><dd>40+ years</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="pc-col">
+      <div class="pc">
+        <h3>Bio</h3>
+        <p>
+          Elaine grew up in a house where home-cooked dinners were a big part of her day, that’s
+          where her love of cooking started. As an elementary school teacher, she’s busy on
+          weeknights lesson planning, so she plans meals loosely in her head and picks up groceries
+          on the way home. Ever since her doctor told her to watch her cholesterol, she’s been more
+          careful about what she eats, and she keeps falling back on the same few recipes. She'd
+          love to go back to being more creative with the food she cooks.
+        </p>
+      </div>
+    </div>
+    <div class="pc-col">
+      <div class="pc">
+        <h3>Goals</h3>
+        <ul>
+          <li>Wants to eat a more varied diet</li>
+          <li>Wants to be aware of the ingredients she’s buying for her long term health</li>
+          <li>Wants to channel some of her creative energy into her cooking</li>
+        </ul>
+      </div>
+      <div class="pc">
+        <h3>Frustrations</h3>
+        <ul>
+          <li>Struggles to plan what foods to buy for grocery shopping</li>
+          <li>Doesn’t want meal planning to take the fun out of cooking</li>
+          <li>
+            Doesn’t know what she needs to change in a recipe so it can be adjusted for her high
+            cholesterol
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="pc-col">
+      <div class="pc pc-quote">
+        <svg viewBox="0 0 40 34" aria-hidden="true">
+          <path
+            d="M17 0v6c-5 1-8 4-8 9h8v19H0V16C0 6 6 0 17 0zM39 0v6c-5 1-8 4-8 9h8v19H22V16C22 6 28 0 39 0z"
+            fill="currentColor"
+          />
+        </svg>
+        <p>I love trying new recipes, but lately I eat the same few foods because they feel safe</p>
+      </div>
+      <div class="pc">
+        <h3>Personality</h3>
+        <ul class="pc-tags">
+          <li>Curious</li>
+          <li>Creative</li>
+          <li>Sociable</li>
+          <li>Conscientious</li>
+        </ul>
+      </div>
+      <div class="pc">
+        <h3>Websites used for health advice and recipe searches</h3>
+        <img
+          class="pc-sites"
+          src="img/mealy-persona-sites.png"
+          width="568"
+          height="100"
+          alt="Facebook, YouTube, Half-Baked Harvest and Pinterest"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+  <div class="block">
+    <h2>User flow</h2>
+    <div>
+      <p>
+        The user flow maps how people move through the app. Everyone starts with the same
+        onboarding, which turns their personal information, preferences and dietary restrictions
+        into a personalized profile. The path then splits based on what experience the person wants.
+      </p>
+      <ul>
+        <li>
+          <b>Hands-off.</b> Improve a personal recipe with AI-generated options, or browse new
+          recipes and save favorites.
+        </li>
+        <li>
+          <b>Hands-on.</b> Build a grocery list, plan meals for the week, or monitor nutrition and
+          compare it to health goals.
+        </li>
+      </ul>
+      <p>
+        The paths also connect. Someone building a grocery list or checking their nutrition can move
+        into improving a recipe.
+      </p>
+    </div>
+  </div>
+  <div class="flow-view" id="flow" tabindex="0" role="region" aria-label="User flow diagram">
+    <img
+      src="img/mealy-user-flow-wide.jpg"
+      width="7500"
+      height="3000"
+      draggable="false"
+      loading="lazy"
+      alt="Mealy user flow: onboarding leads to a choice between a hands-off path, with recipe improvement and browsing, and a hands-on path, with a grocery list, weekly meal plan and nutrition monitoring"
+    />
+  </div>
+  <div class="flow-ctl">
+    <button type="button" id="flow-btn" aria-controls="flow">Zoom in</button>
+  </div>
+  <div class="block pic">
+    <h2>Sketches to wireframes</h2>
+    <div>
+      <p>
+        Our first sketches and paper prototypes covered meal planning, dietary guidance and grocery
+        shopping.
+      </p>
+      <p>
+        When we were stuck on how to handle conflicting interviews, we decided on two dashboards,
+        one for tracking nutrition and one for discovering recipes. Our wireframes included both,
+        plus a grocery list built from saved recipes.
+      </p>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-sketch-wireframe.jpg"
+      alt="The hands-on dashboard as a paper sketch, beside its wireframe. Both show the date, nutrition tracking, meals and a bottom menu"
+      loading="lazy"
+    />
+  </div>
+  <div class="block">
+    <h2>Low-fidelity wireframes</h2>
+  </div>
+  <div
+    class="pan full-pan"
+    tabindex="0"
+    role="region"
+    aria-label="Low-fidelity wireframes, scrollable in both directions"
+  >
+    <img
+      src="img/mealy-lowfi.jpg"
+      width="3000"
+      height="4976"
+      loading="lazy"
+      alt="Low-fidelity grayscale wireframes of every Mealy screen with notes: onboarding, both dashboards, my recipes and the grocery list, improving a recipe with AI suggestions, and discovering new recipes"
+    />
+  </div>
+  <div class="block">
+    <h2>Key decision</h2>
+    <div>
+      <p>
+        Some people wanted hands-on planning and tracking, while others wanted inspiration and
+        nothing more. Instead of choosing one group, we designed a single dashboard that adapts to
+        the preferences each person picks during onboarding, and can change anytime. We narrowed the
+        app to personalized meal planning and recipe customization.
+      </p>
+    </div>
+  </div>
+  <div class="block pic">
+    <h2>Onboarding</h2>
+    <div>
+      <p>
+        A short questionnaire asks about goals, meal preferences, dietary restrictions and what the
+        person wants from the app. Their answers decide which goals and panels appear on the
+        dashboard.
+      </p>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-onboarding.jpg"
+      alt="Onboarding screens: goals, dietary preferences and the plan-ready confirmation"
+      loading="lazy"
+    />
+  </div>
+  <div class="block pic">
+    <h2>Dashboard</h2>
+    <div>
+      <p>
+        Elaine's dashboard leaves nutrition tracking off. It shows today's meal plan, ways to
+        discover and improve recipes, and a Goals section that tracks progress and reminds her goals
+        can change anytime.
+      </p>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-dashboard-pair.jpg"
+      alt="Two phone screens of Elaine's dashboard. The first shows today's four-meal plan with a Change meal plan button. The second, scrolled down, shows Your Goals with protein and heart-healthy progress bars and a Change button."
+      loading="lazy"
+    />
+  </div>
+  <div class="block pic">
+    <h2>Improving recipes</h2>
+    <div>
+      <p>
+        In our interviews, people kept coming back to the recipes they already know and love, so we
+        didn't want to ask them to start over. We designed this feature so they can add a favorite
+        recipe, adjust its nutrition to fit their goals, and put it on their meal plan.
+      </p>
+      <p>
+        Elaine adds a recipe by pasting text, adding a link or uploading a photo, and the app
+        suggests changes based on her goals, like more protein or less sodium. If none fit,
+        "Something else" opens a text field for her own idea, which keeps the buttons simple without
+        limiting her.
+      </p>
+      <p>
+        <b>To keep trust high, every suggestion is optional, tied directly to the user's stated
+        goals, and replaceable, never an automatic rewrite of their recipe.</b>
+      </p>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-improve-typing.jpg"
+      alt="Adding a recipe in the text box, then choosing what to improve, with Something Else selected and a text field open for her own change"
+      loading="lazy"
+    />
+  </div>
+  <div class="block pic">
+    <h2>Recipe shelf</h2>
+    <div>
+      <p>
+        Recipes are saved to a shelf grouped by edited, in today's plan and saved, with edited ones
+        tagged "modified." On Discover she can find new recipes, improve them and save them.
+      </p>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-shelf.jpg"
+      alt="The recipe shelf and the Discover page"
+      loading="lazy"
+    />
+  </div>
+  <div class="block pic">
+    <h2>Testing and iteration</h2>
+    <div>
+      <p>
+        We ran usability tests on our first digital prototype with two older adults, rating each
+        issue from 1 to 5 by severity. The sessions exposed a blind spot. We had focused on what
+        Mealy needed to ask, not on what people needed to understand.
+      </p>
+      <ul>
+        <li>
+          <b>Allergies had no “None.”</b> A blank answer could mean no allergies or a skipped question.
+          It got the highest rating in both sessions, so we added “None.”
+        </li>
+        <li>
+          <b>Every question looked the same.</b> Questions with one answer and questions with several
+          used the same circles. Now, questions with several answers use checkboxes.
+        </li>
+        <li>
+          <b>Survey text was too light and small.</b> We made it larger and darker so older adults
+          could read it more easily, and answer text now has about 14 to 1 contrast.
+        </li>
+        <li>
+          <b>Recipe suggestions weren’t explained or editable.</b> We now say they’re based on your
+          goals, and “Something else” lets people type their own change.
+        </li>
+        <li>
+          <b>Recipe filters were too limited.</b> We added filters like Lunch and Quick, plus a “More”
+          option.
+        </li>
+      </ul>
+    </div>
+    <img
+      class="shot"
+      src="img/mealy-testing.jpg"
+      alt="The food allergies question as a wireframe and in the final design, which adds a None option and uses checkboxes instead of circles"
+      loading="lazy"
+    />
+  </div>
+  <div class="block">
+    <h2>Reflection</h2>
+    <div>
+      <p>
+        The interviews changed what we were designing. We started with an all-in-one app, but people
+        told us they wanted help without giving up control. That shaped the features that matter
+        most in Mealy, a dashboard that adapts to each person and suggestions they can ignore or
+        replace with their own.
+      </p>
+      <p>
+        The biggest open question is whether that personalization works in everyday life, since we
+        tested only one dashboard and not over time.
+      </p>
+      <p>
+        An app like this also has to earn trust through accurate nutrition information, accessible
+        screens, and AI suggestions that stay optional and transparent. With that in place, Mealy
+        could help older adults stay independent and eat healthier, while still cooking the recipes
+        they love.
+      </p>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Try the prototype</h2>
+  </div>
+  <div class="proto" id="proto">
+    <div class="phone" role="group" aria-label="Clickable Mealy prototype">
+      <div class="app-view" tabindex="-1">
+        <div class="app-canvas">
+          <img
+            src="img/proto/01.jpg"
+            alt="Mealy welcome screen"
+            draggable="false"
+            loading="lazy"
+          />
+          <div class="app-spots"></div>
+        </div>
+      </div>
+      <div class="app-nav" hidden></div>
+    </div>
+    <div class="proto-ctl">
+      <p class="step" aria-live="polite"><b>Welcome</b></p>
+      <div class="btns">
+        <button
+          type="button"
+          class="pbtn"
+          id="app-back"
+          aria-label="Go back one screen"
+          title="Back"
+        >
+          ←</button
+        ><button
+          type="button"
+          class="pbtn"
+          id="app-restart"
+          aria-label="Restart the prototype"
+          title="Restart"
+        >
+          ↺
+        </button>
+          <button type="button" class="pbtn pzoom" id="app-zoom" aria-pressed="false">Zoom in</button>
+      </div>
+    </div>
+  </div>
+  <a class="next" href="scifm.html">Next project: SciFM Site Redesign</a>
+</div>
 
-    <script src="script.js?v=11"></script>
+<script src="script.js"></script>
   </body>
 </html>

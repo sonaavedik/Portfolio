@@ -2,297 +2,259 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>More Projects | Sona</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>More Projects | Sona Avedikian</title>
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="img/favicon.svg" />
-    <meta
-      name="description"
-      content="More design and illustration projects by Sona Avedikian."
-    />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
     />
-    <link rel="stylesheet" href="styles.css?v=22" />
-    <!-- Saved dark mode -->
+    <link rel="stylesheet" href="styles.css" />
     <script>
+      // Set dark mode before the page shows so it doesn't flash
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
       } catch (e) {}
     </script>
   </head>
   <body>
-    <!-- Header and navigation -->
-    <div class="wrap">
-      <div class="top" id="top">
-        <a class="name" href="index.html">Sona Avedikian</a>
-        <nav>
-          <a href="index.html#about">about</a><a href="index.html#experience">experience</a
-          ><a href="index.html#contact">contact</a
-          ><button type="button" class="theme" id="theme" aria-pressed="false">
-            Dark mode
-          </button>
-        </nav>
-      </div>
-    </div>
+<!-- Header and navigation -->
+<div id="top"></div>
+<div class="wrap navbar" id="navbar">
+  <div class="top">
+    <a class="name" href="index.html">Sona Avedikian</a>
+    <nav>
+      <a href="index.html#about">about</a><a href="index.html#experience">experience</a><a href="index.html#contact">contact</a
+      ><button type="button" class="theme" id="theme" aria-pressed="false">Dark mode</button>
+    </nav>
+  </div>
+</div>
 
-    <!-- More Projects page -->
-    <div class="page wrap" id="p-client-work">
-      <a class="back" href="index.html#work">Back to all projects</a>
-      <h1 tabindex="-1">More Projects!</h1>
-      <div class="gallery">
-        <div class="gcol">
-          <ul class="stack">
-            <li style="--i: 0">
-              <figure>
-                <img
-                  src="img/side-sos-logo.gif"
-                  alt="Animated Summer of Stories at Farmington Community Library logo over a campfire at dusk"
-                />
-                <figcaption><b>Summer of Stories</b> Animated logo</figcaption>
-              </figure>
-            </li>
-            <li style="--i: 1">
-              <figure>
-                <img
-                  src="img/side-sos-icons.gif"
-                  alt="Flat illustrated icons, including a sun, heart, book, cat and dog, floating over a lake and lighthouse"
-                />
-                <figcaption>
-                  <b>Summer of Stories</b> Animated illustration set
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 2">
-              <figure>
-                <img
-                  src="img/side-sos-shirt.jpg"
-                  alt="Summer of Stories logo printed on a blue tie-dye t-shirt, over a photo of a campsite at dusk"
-                />
-                <figcaption><b>Summer of Stories</b> T-shirt mockup</figcaption>
-              </figure>
-            </li>
-            <li style="--i: 3">
-              <figure>
-                <img
-                  src="img/side-hawk-logo.jpg"
-                  alt="The Hawk logo, a stylized hawk head with concentric arcs, in charcoal, yellow and mint on cream"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>The Hawk, Farmington Hills</b> Logo in three colors
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 4">
-              <figure>
-                <img
-                  src="img/side-illo-figures.jpg"
-                  alt="Flat illustration of people playing tennis, cycling, throwing pottery, swimming, painting and playing basketball"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>The Hawk, Farmington Hills</b> Illustration
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 5">
-              <figure>
-                <video
-                  src="img/side-hawk-site.mp4"
-                  poster="img/side-hawk-site-poster.jpg"
-                  width="540"
-                  height="1168"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="metadata"
-                  aria-label="Screen recording scrolling through The Hawk mobile website: hero illustration, hours, Hawk Pass and amenities icons"
-                ></video>
-                <figcaption>
-                  <b>The Hawk, Farmington Hills</b> Mobile website walkthrough
-                </figcaption>
-              </figure>
-            </li>
-          </ul>
-        </div>
-        <div class="gcol">
-          <ul class="stack">
-            <li style="--i: 6">
-              <figure>
-                <img
-                  src="img/side-extrav-posts.jpg"
-                  alt="Three Instagram post mockups for the Farmington Community Library Extravaganza, in cream, black and event-details versions"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Library Extravaganza</b> Social posts
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 7">
-              <figure>
-                <img
-                  src="img/side-extrav-icons.jpg"
-                  alt="Colorful sticker-style icons including a camera, book, dice, chess pieces, headphones, a puzzle piece and a burger"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Library Extravaganza</b> Custom icon set
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 8">
-              <figure>
-                <img
-                  src="img/side-extrav-alphabet.jpg"
-                  alt="Hand-lettered alphabet, A to Z, each letter in pink, yellow, purple, red or green with a black shadow"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Library Extravaganza</b> Hand-lettered alphabet
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 9">
-              <figure>
-                <img
-                  src="img/side-250-brand.jpg"
-                  alt="Branding for 250 Books Before 6th Grade: bold black 250 with curved text, surrounded by hand-drawn characters, a rocket, a butterfly and an open book on pastel shapes"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>250 Books Before 6th Grade</b> Branding
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 10">
-              <figure>
-                <img
-                  src="img/side-250-characters.jpg"
-                  alt="Six hand-drawn characters on colored squares: a wizard, a girl with pigtails, a chef, a scientist with a pumpkin head, a vampire and a girl in a striped dress and beret"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>250 Books Before 6th Grade</b> Character set
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 11">
-              <figure>
-                <img
-                  src="img/side-250-icons.jpg"
-                  alt="Hand-drawn icons on a cream background, including a cupcake, books, a rainbow, a soccer ball, a whisk, a turtle, a paint palette, a rocket, a wand, a butterfly, a bat and a football"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>250 Books Before 6th Grade</b> Icon set
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 12">
-              <figure>
-                <img
-                  src="img/side-250-tote.jpg"
-                  alt="Hand holding a kraft paper tote bag with green handles printed with the 250 Books Before 6th Grade logo"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>250 Books Before 6th Grade</b> Tote bag mockup
-                </figcaption>
-              </figure>
-            </li>
-          </ul>
-        </div>
-        <div class="gcol">
-          <ul class="stack">
-            <li style="--i: 13">
-              <figure>
-                <img
-                  src="img/side-fcl-anim.gif"
-                  alt="Animated white map pin on a teal background"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Farmington Community Library</b> Logo animation
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 14">
-              <figure>
-                <img
-                  src="img/side-illo-zine.jpg"
-                  alt="Numbered zine cards of animal characters doing library activities, such as getting a library card and joining a book discussion, on a dark background"
-                  loading="lazy"
-                />
-                <figcaption><b>Custom illustrations</b> Zine cards</figcaption>
-              </figure>
-            </li>
-            <li style="--i: 15">
-              <figure>
-                <img
-                  src="img/side-illo-serpent.jpg"
-                  alt="Illustration of a red sea serpent rising from green waves beside a sailing ship and a lighthouse at night"
-                  loading="lazy"
-                />
-                <figcaption><b>Custom illustrations</b> Sea serpent</figcaption>
-              </figure>
-            </li>
-            <li style="--i: 16">
-              <figure>
-                <img
-                  src="img/side-illo-astronaut.jpg"
-                  alt="Illustration of an astronaut on a red planet looking at colorful planets and stars"
-                  loading="lazy"
-                />
-                <figcaption><b>Custom illustrations</b> Astronaut</figcaption>
-              </figure>
-            </li>
-            <li style="--i: 17">
-              <figure>
-                <img
-                  src="img/side-chess-icons.png"
-                  alt="The full custom chess icon set: knight, rook, queen, bishop, pawn and king, each in navy on cream and cream on navy"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Chess icon set</b> Full set of pieces
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 18">
-              <figure>
-                <img
-                  src="img/side-chess-phone.jpg"
-                  alt="Phone showing a chess game with a custom icon set for the pieces, lying on a dark textured surface"
-                  loading="lazy"
-                />
-                <figcaption>
-                  <b>Chess icon set</b> Pieces in a mobile app
-                </figcaption>
-              </figure>
-            </li>
-            <li style="--i: 19">
-              <figure>
-                <img
-                  src="img/side-chess-rules.jpg"
-                  alt="Poster titled The Rules, explaining how each chess piece moves, with the custom piece icons"
-                  loading="lazy"
-                />
-                <figcaption><b>Chess icon set</b> Rules reference</figcaption>
-              </figure>
-            </li>
-          </ul>
-        </div>
-      </div>
+<!-- More Projects page -->
+<div class="page wrap" id="p-client-work">
+  <a class="back" href="index.html#work">Back to all projects</a>
+  <h1 tabindex="-1">More Projects!</h1>
+  <div class="gallery">
+    <div class="gcol">
+      <ul class="stack">
+        <li style="--i: 0">
+          <figure>
+            <img
+              src="img/side-sos-logo.gif"
+              alt="Animated Summer of Stories at Farmington Community Library logo over a campfire at dusk"
+            />
+            <figcaption><b>Summer of Stories</b> Animated logo</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 1">
+          <figure>
+            <img
+              src="img/side-sos-icons.gif"
+              alt="Flat illustrated icons, including a sun, heart, book, cat and dog, floating over a lake and lighthouse"
+            />
+            <figcaption><b>Summer of Stories</b> Animated illustration set</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 2">
+          <figure>
+            <img
+              src="img/side-sos-shirt.jpg"
+              alt="Summer of Stories logo printed on a blue tie-dye t-shirt, over a photo of a campsite at dusk"
+            />
+            <figcaption><b>Summer of Stories</b> T-shirt mockup</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 3">
+          <figure>
+            <img
+              src="img/side-hawk-logo.jpg"
+              alt="The Hawk logo, a stylized hawk head with concentric arcs, in charcoal, yellow and mint on cream"
+              loading="lazy"
+            />
+            <figcaption><b>The Hawk, Farmington Hills</b> Logo in three colors</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 4">
+          <figure>
+            <img
+              src="img/side-illo-figures.jpg"
+              alt="Flat illustration of people playing tennis, cycling, throwing pottery, swimming, painting and playing basketball"
+              loading="lazy"
+            />
+            <figcaption><b>The Hawk, Farmington Hills</b> Illustration</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 5">
+          <figure>
+            <video
+              src="img/side-hawk-site.mp4"
+              poster="img/side-hawk-site-poster.jpg"
+              width="540"
+              height="1168"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Screen recording scrolling through The Hawk mobile website: hero illustration, hours, Hawk Pass and amenities icons"
+            ></video>
+            <figcaption><b>The Hawk, Farmington Hills</b> Mobile website walkthrough</figcaption>
+          </figure>
+        </li>
+      </ul>
     </div>
+    <div class="gcol">
+      <ul class="stack">
+        <li style="--i: 6">
+          <figure>
+            <img
+              src="img/side-extrav-posts.jpg"
+              alt="Three Instagram post mockups for the Farmington Community Library Extravaganza, in cream, black and event-details versions"
+              loading="lazy"
+            />
+            <figcaption><b>Library Extravaganza</b> Social posts</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 7">
+          <figure>
+            <img
+              src="img/side-extrav-icons.jpg"
+              alt="Colorful sticker-style icons including a camera, book, dice, chess pieces, headphones, a puzzle piece and a burger"
+              loading="lazy"
+            />
+            <figcaption><b>Library Extravaganza</b> Custom icon set</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 8">
+          <figure>
+            <img
+              src="img/side-extrav-alphabet.jpg"
+              alt="Hand-lettered alphabet, A to Z, each letter in pink, yellow, purple, red or green with a black shadow"
+              loading="lazy"
+            />
+            <figcaption><b>Library Extravaganza</b> Hand-lettered alphabet</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 9">
+          <figure>
+            <img
+              src="img/side-250-brand.jpg"
+              alt="Branding for 250 Books Before 6th Grade: bold black 250 with curved text, surrounded by hand-drawn characters, a rocket, a butterfly and an open book on pastel shapes"
+              loading="lazy"
+            />
+            <figcaption><b>250 Books Before 6th Grade</b> Branding</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 10">
+          <figure>
+            <img
+              src="img/side-250-characters.jpg"
+              alt="Six hand-drawn characters on colored squares: a wizard, a girl with pigtails, a chef, a scientist with a pumpkin head, a vampire and a girl in a striped dress and beret"
+              loading="lazy"
+            />
+            <figcaption><b>250 Books Before 6th Grade</b> Character set</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 11">
+          <figure>
+            <img
+              src="img/side-250-icons.jpg"
+              alt="Hand-drawn icons on a cream background, including a cupcake, books, a rainbow, a soccer ball, a whisk, a turtle, a paint palette, a rocket, a wand, a butterfly, a bat and a football"
+              loading="lazy"
+            />
+            <figcaption><b>250 Books Before 6th Grade</b> Icon set</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 12">
+          <figure>
+            <img
+              src="img/side-250-tote.jpg"
+              alt="Hand holding a kraft paper tote bag with green handles printed with the 250 Books Before 6th Grade logo"
+              loading="lazy"
+            />
+            <figcaption><b>250 Books Before 6th Grade</b> Tote bag mockup</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+    <div class="gcol">
+      <ul class="stack">
+        <li style="--i: 13">
+          <figure>
+            <img
+              src="img/side-fcl-anim.gif"
+              alt="Animated white map pin on a teal background"
+              loading="lazy"
+            />
+            <figcaption><b>Farmington Community Library</b> Logo animation</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 14">
+          <figure>
+            <img
+              src="img/side-illo-zine.jpg"
+              alt="Numbered zine cards of animal characters doing library activities, such as getting a library card and joining a book discussion, on a dark background"
+              loading="lazy"
+            />
+            <figcaption><b>Custom illustrations</b> Zine cards</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 15">
+          <figure>
+            <img
+              src="img/side-illo-serpent.jpg"
+              alt="Illustration of a red sea serpent rising from green waves beside a sailing ship and a lighthouse at night"
+              loading="lazy"
+            />
+            <figcaption><b>Custom illustrations</b> Sea serpent</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 16">
+          <figure>
+            <img
+              src="img/side-illo-astronaut.jpg"
+              alt="Illustration of an astronaut on a red planet looking at colorful planets and stars"
+              loading="lazy"
+            />
+            <figcaption><b>Custom illustrations</b> Astronaut</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 17">
+          <figure>
+            <img
+              src="img/side-chess-icons.png"
+              alt="The full custom chess icon set: knight, rook, queen, bishop, pawn and king, each in navy on cream and cream on navy"
+              loading="lazy"
+            />
+            <figcaption><b>Chess icon set</b> Full set of pieces</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 18">
+          <figure>
+            <img
+              src="img/side-chess-phone.jpg"
+              alt="Phone showing a chess game with a custom icon set for the pieces, lying on a dark textured surface"
+              loading="lazy"
+            />
+            <figcaption><b>Chess icon set</b> Pieces in a mobile app</figcaption>
+          </figure>
+        </li>
+        <li style="--i: 19">
+          <figure>
+            <img
+              src="img/side-chess-rules.jpg"
+              alt="Poster titled The Rules, explaining how each chess piece moves, with the custom piece icons"
+              loading="lazy"
+            />
+            <figcaption><b>Chess icon set</b> Rules reference</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
 
-    <script src="script.js?v=11"></script>
+<script src="script.js"></script>
   </body>
 </html>

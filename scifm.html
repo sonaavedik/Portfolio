@@ -2,201 +2,231 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <title>SciFM Site Redesign | Sona</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SciFM Site Redesign | Sona Avedikian</title>
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
     <link rel="icon" type="image/svg+xml" sizes="any" href="img/favicon.svg" />
-    <meta
-      name="description"
-      content="A redesign of the SciFM conference website, with a new look and a reorganized information architecture."
-    />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap"
     />
-    <link rel="stylesheet" href="styles.css?v=22" />
-    <!-- Saved dark mode -->
+    <link rel="stylesheet" href="styles.css" />
     <script>
+      // Set dark mode before the page shows so it doesn't flash
       try {
-        document.documentElement.dataset.theme =
-          localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
       } catch (e) {}
     </script>
   </head>
   <body>
-    <!-- Header and navigation -->
-    <div class="wrap">
-      <div class="top" id="top">
-        <a class="name" href="index.html">Sona Avedikian</a>
-        <nav>
-          <a href="index.html#about">about</a><a href="index.html#experience">experience</a
-          ><a href="index.html#contact">contact</a
-          ><button type="button" class="theme" id="theme" aria-pressed="false">
-            Dark mode
-          </button>
-        </nav>
-      </div>
-    </div>
+<!-- Header and navigation -->
+<div id="top"></div>
+<div class="wrap navbar" id="navbar">
+  <div class="top">
+    <a class="name" href="index.html">Sona Avedikian</a>
+    <nav>
+      <a href="index.html#about">about</a><a href="index.html#experience">experience</a><a href="index.html#contact">contact</a
+      ><button type="button" class="theme" id="theme" aria-pressed="false">Dark mode</button>
+    </nav>
+  </div>
+</div>
 
-    <!-- SciFM case study -->
-    <div class="page wrap" id="p-scifm">
-      <a class="back" href="index.html#work">Back to all projects</a>
-      <h1 tabindex="-1">SciFM Site Redesign</h1>
-      <p class="lede">
-        A redesign of the SciFM conference website, with a new look and a
-        reorganized information architecture.
+<!-- SciFM case study -->
+<div class="page wrap" id="p-scifm">
+  <a class="back" href="index.html#work">Back to all projects</a>
+  <h1 tabindex="-1">SciFM Site Redesign</h1>
+  <p class="lede">
+    Redesigning an annual conference site into a handoff-ready system that
+    the next host school can pick up without starting over.
+  </p>
+  <dl>
+    <div>
+      <dt>Role</dt>
+      <dd>Website designer</dd>
+    </div>
+    <div>
+      <dt>Team</dt>
+      <dd>Team of 2</dd>
+    </div>
+    <div>
+      <dt>For</dt>
+      <dd>
+        Michigan Institute for Computational Discovery and Engineering
+        (MICDE)
+      </dd>
+    </div>
+    <div>
+      <dt>Timeline</dt>
+      <dd>July to December 2026</dd>
+    </div>
+    <div>
+      <dt>Links</dt>
+      <dd>
+        <a
+          href="https://www.scifmconferences.org/"
+          target="_blank"
+          rel="noopener"
+          >Live site</a
+        >
+      </dd>
+    </div>
+  </dl>
+  <figure>
+    <img
+      class="lead-img"
+      src="img/scifm-hero-large.jpg"
+      width="2422"
+      height="1342"
+      alt="Redesigned SciFM home page, with a dark hero, the conference tagline and key facts"
+    />
+  </figure>
+  <div class="block">
+    <h2>My role</h2>
+    <div>
+      <p>
+        <b>Website Designer (team of 2).</b> Partnered with a developer and
+        shared the work across navigation, wireframes and page design.
       </p>
-      <dl>
-        <div>
-          <dt>Role</dt>
-          <dd>Website designer</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>Team of 2</dd>
-        </div>
-        <div>
-          <dt>For</dt>
-          <dd>
-            Michigan Institute for Computational Discovery and Engineering
-            (MICDE)
-          </dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>June to December 2026</dd>
-        </div>
-        <div>
-          <dt>Links</dt>
-          <dd>
-            <a
-              href="https://www.scifmconferences.org/"
-              target="_blank"
-              rel="noopener"
-              >Live site</a
-            >
-          </dd>
-        </div>
-      </dl>
-      <figure>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Overview</h2>
+    <div>
+      <p>
+        SciFM, an annual conference series on AI for science, can change
+        host universities from year to year. Every new host risked starting
+        from scratch or locking the series into one school’s brand.
+      </p>
+      <p>
+        We redesigned the site as a system with three parts, a neutral main
+        hub that can grow with the series, conference pages each host can
+        theme, and a modular logo that only needs a new year, color and
+        graphic. We also grouped earlier years under Past Conferences, so the
+        menu no longer needs a new tab for every conference.
+      </p>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Problem</h2>
+    <div>
+      <p>
+        We met with the SciFM site committee to discuss what needed to
+        change. They wanted SciFM to have a clear identity of its own, so
+        the next host school wouldn’t have to worry about rebranding it to
+        fit their school. The new site also needed to cover three things.
+      </p>
+      <ul style="padding: 0; list-style: none">
+        <li>
+          <b>Next conference.</b> Sections that link to the next
+          conference’s site.
+        </li>
+        <li>
+          <b>Navigation.</b> A menu that still makes sense as the series
+          grows, since there would no longer be room to list every
+          conference page.
+        </li>
+        <li><b>Sponsors.</b> A way to highlight sponsors.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="block pic">
+    <h2>Findings</h2>
+    <div>
+      <ul style="margin-top: 0; padding: 0; list-style: none">
+        <li>
+          <b>No clear introduction.</b> The landing page had no hero section
+          explaining what SciFM was, and no links to the current conference.
+        </li>
+        <li><b>Hard to skim.</b> The content was one wall of text.</li>
+        <li>
+          <b>Duplicate pages.</b> The About page and the landing page were
+          exactly the same.
+        </li>
+        <li>
+          <b>Inconsistent styling.</b> Each conference page looked
+          different.
+        </li>
+        <li>
+          <b>No visual identity.</b> There was no branding or imagery
+          describing what SciFM was about.
+        </li>
+      </ul>
+    </div>
+    <div class="fig">
+      <div
+        class="tall"
+        tabindex="0"
+        role="region"
+        aria-label="Original site, scrollable"
+      >
         <img
-          class="lead-img"
-          src="img/scifm-hero-large.jpg"
-          width="2422"
-          height="1342"
-          alt="Redesigned SciFM home page, with a dark hero, the conference tagline and key facts"
+          src="img/scifm-original-full.jpg"
+          width="1431"
+          height="2292"
+          loading="lazy"
+          alt="Original SciFM site: a menu with a tab for each conference year above a long About page, magazine issues and a sponsor footer"
         />
-      </figure>
-      <div class="block">
-        <h2>Overview</h2>
-        <div>
-          <p>
-            SciFM is an annual conference series on foundation models and AI
-            agents for science, founded by MICDE at the University of Michigan
-            in 2024. Its host school can change from year to year, so the site
-            had to be something the next host could take over without starting
-            from scratch.
-          </p>
-          <p>
-            I redesigned it as a system. The main site stays neutral, each
-            conference’s page carries its own style, and the logo only needs a
-            new year, color and graphic. I also redid the information
-            architecture. The old menu gave each conference year its own tab,
-            and the new one has four items: the upcoming conference, About, Past
-            Conferences and Library.
-          </p>
-        </div>
       </div>
-      <div class="block">
-        <h2>Problem</h2>
-        <div>
-          <p>
-            I met with the SciFM site committee to discuss what needed to
-            change. They wanted SciFM to have a clear identity of its own, so
-            the next host school wouldn’t have to worry about rebranding it to
-            fit their school. The new site also needed to cover four things.
-          </p>
-          <ul style="padding: 0; list-style: none">
-            <li>
-              <b>Next conference.</b> Sections that link to the next
-              conference’s site.
-            </li>
-            <li>
-              <b>Navigation.</b> A menu that still makes sense as the series
-              grows, since there would no longer be room to list every
-              conference page.
-            </li>
-            <li>
-              <b>Accessibility.</b> Information that meets WCAG AA standards.
-            </li>
-            <li><b>Sponsors.</b> A way to highlight sponsors.</li>
+      <p>Original landing page</p>
+    </div>
+  </div>
+  <div class="navmap">
+    <h2>Navigation map</h2>
+    <div class="panel">
+      <h3>Original site</h3>
+      <p>
+        Every conference year had its own tab, and SciFM24 left the site for
+        MICDE’s.
+      </p>
+      <ul class="map old">
+        <li><b>About</b></li>
+        <li>
+          <b>SciFM26 Conference</b>
+          <ul>
+            <li>Registration</li>
+            <li>Program</li>
+            <li>Travel</li>
           </ul>
-        </div>
-      </div>
-      <div class="block pic">
-        <h2>Findings</h2>
-        <div>
-          <ul style="margin-top: 0; padding: 0; list-style: none">
-            <li>
-              <b>No clear introduction.</b> The landing page had no hero section
-              explaining what SciFM was, and no links to the current conference.
-            </li>
-            <li><b>Hard to skim.</b> The content was one wall of text.</li>
-            <li>
-              <b>Duplicate pages.</b> The About page and the landing page were
-              exactly the same.
-            </li>
-            <li>
-              <b>Inconsistent styling.</b> Each conference page looked
-              different.
-            </li>
-            <li>
-              <b>No visual identity.</b> There was no branding or imagery
-              describing what SciFM was about.
-            </li>
+        </li>
+        <li>
+          <b>SciFM25 Conference</b>
+          <ul>
+            <li>Registration</li>
+            <li>Program</li>
+            <li>Speakers &amp; Panelists</li>
+            <li>Discover Ann Arbor</li>
           </ul>
-        </div>
-        <div class="fig">
-          <div
-            class="tall"
-            tabindex="0"
-            role="region"
-            aria-label="Original site, scrollable"
-          >
-            <img
-              src="img/scifm-original-full.jpg"
-              width="1431"
-              height="2292"
-              loading="lazy"
-              alt="Original SciFM site: a menu with a tab for each conference year above a long About page, magazine issues and a sponsor footer"
-            />
-          </div>
-          <p>Original landing page</p>
-        </div>
-      </div>
-      <div class="navmap">
-        <h2>Navigation map</h2>
-        <div class="panel">
-          <h3>Original site</h3>
-          <p>
-            Every conference year had its own tab, and SciFM24 left the site for
-            MICDE’s.
-          </p>
-          <ul class="map old">
-            <li><b>About</b></li>
+        </li>
+        <li>
+          <b>SciFM24 Conference</b>
+          <ul>
+            <li>Linked out to the MICDE site</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Redesigned site</h3>
+      <p>
+        The upcoming conference comes first, and earlier years, now
+        including SciFM24, are grouped under Past Conferences.
+      </p>
+      <ul class="map new">
+        <li>
+          <b>SciFM27</b>
+          <ul>
+            <li>Registration</li>
+            <li>Program</li>
+            <li>Speakers &amp; Panelists</li>
+            <li>Travel</li>
+          </ul>
+        </li>
+        <li><b>About</b></li>
+        <li>
+          <b>Past Conferences</b>
+          <ul class="years">
             <li>
-              <b>SciFM26 Conference</b>
-              <ul>
-                <li>Registration</li>
-                <li>Program</li>
-                <li>Travel</li>
-              </ul>
-            </li>
-            <li>
-              <b>SciFM25 Conference</b>
+              <b>SciFM24</b>
               <ul>
                 <li>Registration</li>
                 <li>Program</li>
@@ -205,371 +235,340 @@
               </ul>
             </li>
             <li>
-              <b>SciFM24 Conference</b>
-              <ul>
-                <li>Linked out to the MICDE site</li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-        <div class="panel">
-          <h3>Redesigned site</h3>
-          <p>
-            The upcoming conference comes first, and earlier years, now
-            including SciFM24, are grouped under Past Conferences.
-          </p>
-          <ul class="map new">
-            <li>
-              <b>SciFM27</b>
+              <b>SciFM25</b>
               <ul>
                 <li>Registration</li>
                 <li>Program</li>
                 <li>Speakers &amp; Panelists</li>
+                <li>Discover Ann Arbor</li>
+              </ul>
+            </li>
+            <li>
+              <b>SciFM26</b>
+              <ul>
+                <li>Registration</li>
+                <li>Program</li>
                 <li>Travel</li>
               </ul>
             </li>
-            <li><b>About</b></li>
-            <li>
-              <b>Past Conferences</b>
-              <ul class="years">
-                <li>
-                  <b>SciFM24</b>
-                  <ul>
-                    <li>Registration</li>
-                    <li>Program</li>
-                    <li>Speakers &amp; Panelists</li>
-                    <li>Discover Ann Arbor</li>
-                  </ul>
-                </li>
-                <li>
-                  <b>SciFM25</b>
-                  <ul>
-                    <li>Registration</li>
-                    <li>Program</li>
-                    <li>Speakers &amp; Panelists</li>
-                    <li>Discover Ann Arbor</li>
-                  </ul>
-                </li>
-                <li>
-                  <b>SciFM26</b>
-                  <ul>
-                    <li>Registration</li>
-                    <li>Program</li>
-                    <li>Travel</li>
-                  </ul>
-                </li>
-              </ul>
-            </li>
-            <li><b>Library</b></li>
           </ul>
-        </div>
-      </div>
-      <div class="block media">
-        <h2>Wireframes</h2>
-        <div>
-          <div class="figs">
-            <div class="fig">
-              <div
-                class="tall"
-                tabindex="0"
-                role="region"
-                aria-label="Section breakdown wireframe, scrollable"
-              >
-                <img
-                  src="img/scifm-wire-1.jpg"
-                  width="1044"
-                  height="2371"
-                  loading="lazy"
-                  alt="Section breakdown wireframe"
-                />
-              </div>
-              <p>
-                A breakdown of which sections to include, testing how to split
-                up the original site’s large blocks of text
-              </p>
-            </div>
-            <div class="fig">
-              <div
-                class="tall"
-                tabindex="0"
-                role="region"
-                aria-label="First draft wireframe, scrollable"
-              >
-                <img
-                  src="img/scifm-wire-2.jpg"
-                  width="1044"
-                  height="4558"
-                  loading="lazy"
-                  alt="First draft wireframe"
-                />
-              </div>
-              <p>
-                Our first draft, with a large header instead of the small strip
-                before
-              </p>
-            </div>
-            <div class="fig">
-              <div
-                class="tall"
-                tabindex="0"
-                role="region"
-                aria-label="Draft after feedback wireframe, scrollable"
-              >
-                <img
-                  src="img/scifm-wire-3.jpg"
-                  width="1044"
-                  height="4138"
-                  loading="lazy"
-                  alt="Draft after feedback wireframe"
-                />
-              </div>
-              <p>Draft after feedback</p>
-            </div>
-            <div class="fig">
-              <div
-                class="tall"
-                tabindex="0"
-                role="region"
-                aria-label="Final iteration wireframe, scrollable"
-              >
-                <img
-                  src="img/scifm-wire-4.jpg"
-                  width="1034"
-                  height="3965"
-                  loading="lazy"
-                  alt="Final iteration wireframe"
-                />
-              </div>
-              <p>
-                Final iteration, testing changes to the history, about and
-                sponsor sections
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="block">
-        <h2>Committee feedback</h2>
-        <div>
-          <p>
-            The committee’s feedback on the drafts shaped the final site in four
-            ways.
-          </p>
-          <ul>
-            <li>
-              <b>More focus on past conferences and media.</b> There was too
-              much content for the landing page, so it moved to a new Library.
-            </li>
-            <li>
-              <b>A clearer overview.</b> The header now has a short list of key
-              facts, like who founded SciFM and when.
-            </li>
-            <li>
-              <b>A history section that won’t outgrow the page.</b> This was the
-              hardest part, because it couldn’t keep expanding as the series
-              grows. It now covers only the first three conferences, and the
-              upcoming one has its own section near the top.
-            </li>
-            <li>
-              <b>Fewer images.</b> Images were removed because of the committee’s
-              preferences.
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="block pic">
-        <h2>Redesign</h2>
-        <div>
-          <ul style="margin-top: 0; padding: 0; list-style: none">
-            <li>
-              <b>Header.</b> One large section about SciFM, with a
-              call-to-action button to learn more about the program.
-            </li>
-            <li><b>Next conference.</b> A new section dedicated to SciFM27.</li>
-            <li>
-              <b>Archive.</b> Instead of linking to the magazines, I added a
-              Library page within the site. The “Explore the Archive” section
-              links to it and to the YouTube channel.
-            </li>
-            <li>
-              <b>Sponsors and organizers.</b> Sponsors used to be scattered, and
-              only the most recent conference’s were listed. Now past and
-              current sponsors share one section, with a button for potential
-              sponsors to request a prospectus.
-            </li>
-          </ul>
-          <p>
-            The committee wanted a plain, universal style that could work for
-            whichever school hosts next. Each conference’s own page can then
-            carry its own styling.
-          </p>
-        </div>
-        <div class="fig">
-          <div
-            class="tall"
-            tabindex="0"
-            role="region"
-            aria-label="Full redesigned SciFM home page, scrollable"
-          >
-            <img
-              src="img/scifm-final.jpg"
-              width="1211"
-              height="4633"
-              loading="lazy"
-              alt="Full redesigned SciFM home page"
-            />
-          </div>
-          <p>Redesigned landing page</p>
-        </div>
-      </div>
-      <div class="block pic">
-        <h2>SciFM27 page</h2>
-        <div>
-          <p>
-            The page for the upcoming conference, with registration, the
-            conference focus, confirmed speakers and sponsors.
-          </p>
-          <p>
-            I wanted to use the blue and orange chosen by the committee. They
-            also wanted a background image in the hero section, since that is a
-            running theme across past conference sites.
-          </p>
-        </div>
-        <div class="fig">
-          <div
-            class="tall"
-            tabindex="0"
-            role="region"
-            aria-label="Full SciFM27 conference page, scrollable"
-          >
-            <img
-              src="img/scifm27-page.jpg"
-              width="1211"
-              height="4285"
-              loading="lazy"
-              alt="Full SciFM27 conference page"
-            />
-          </div>
-          <p>SciFM27 page</p>
-        </div>
-      </div>
-      <div class="block media">
-        <h2>SciFM27 logo</h2>
-        <div>
-          <div class="figs">
-            <div>
-              <p>
-                The original SciFM logo and its font came from the University of
-                Chicago. This year’s theme centered on pharmacy, so the MICDE
-                SciFM committee wanted a molecule or a hand, to reference either
-                the theme or last year’s logo.
-              </p>
-              <p>
-                I kept the logo’s text and turned it into a system. Each year,
-                the next host school can change the year number and color, and
-                add a graphic for that year’s theme.
-              </p>
-            </div>
-            <div class="fig">
-              <img
-                class="shot natural"
-                src="img/scifm27-logo-final.png"
-                width="920"
-                height="558"
-                loading="lazy"
-                alt="Final SciFM27 logo: thin line lettering, an orange 27 and a navy molecule"
-              />
-              <p>Final logo</p>
-            </div>
-            <div class="fig">
-              <img
-                class="shot natural"
-                src="img/scifm27-logo-page-2.png"
-                width="2000"
-                height="1214"
-                loading="lazy"
-                alt="Twelve SciFM27 logo drafts with robotic hands, molecules, orbits and a robot arm"
-              />
-              <p>Drafts</p>
-            </div>
-            <div class="fig">
-              <img
-                class="shot natural"
-                src="img/scifm27-logo-page-1.png"
-                width="2000"
-                height="1214"
-                loading="lazy"
-                alt="Three SciFM27 logo options, with the final as number 1, beside matching SciFM26, SciFM25 and SciFM24 logos"
-              />
-              <p>
-                Iterations after feedback. Number 1 was the final logo chosen.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="block pic">
-        <h2>Outcome and accessibility</h2>
-        <div>
-          <p>
-            The redesigned site has launched and meets WCAG AA standards.
-            SciFM27 will open soon to prepare for the conference in spring 2027.
-            Next, I will be working on redesigning the MICDE landing page and
-            performing an information audit on the education pages.
-          </p>
-        </div>
-        <div class="fig">
-          <!-- SciFM before and after slider -->
-          <div class="compare" id="compare">
-            <img
-              src="img/scifm-top-after.jpg"
-              loading="lazy"
-              alt="The redesigned SciFM site, with a short menu and a large title on a dark header"
-            />
-            <img
-              class="compare-before"
-              src="img/scifm-top-before.jpg"
-              loading="lazy"
-              alt="The original SciFM site, with a menu tab for each conference year and long paragraphs of text"
-            />
-            <input
-              type="range"
-              min="0"
-              max="100"
-              step="0.5"
-              value="50"
-              aria-label="Slide between the original site and the redesign"
-            />
-            <span class="compare-handle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18">
-                <path
-                  d="M9 6l-6 6 6 6M15 6l6 6-6 6"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </span>
-          </div>
-          <p>Drag to compare the original site and the redesign</p>
-        </div>
-      </div>
-      <div class="live">
-        <a
-          class="btn"
-          href="https://www.scifmconferences.org/"
-          target="_blank"
-          rel="noopener"
-          >View live site</a
-        >
-      </div>
-      <a class="next" href="course-catalog.html"
-        >Next project: UMSI Course Catalog</a
-      >
+        </li>
+        <li><b>Library</b></li>
+      </ul>
     </div>
+  </div>
+  <div class="block media">
+    <h2>Wireframes</h2>
+    <div>
+      <div class="figs">
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Section breakdown wireframe, scrollable"
+          >
+            <img
+              src="img/scifm-wire-1.jpg"
+              width="1044"
+              height="2371"
+              loading="lazy"
+              alt="Section breakdown wireframe"
+            />
+          </div>
+          <p>
+            A breakdown of which sections to include, testing how to split
+            up the original site’s large blocks of text
+          </p>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="First draft wireframe, scrollable"
+          >
+            <img
+              src="img/scifm-wire-2.jpg"
+              width="1044"
+              height="4558"
+              loading="lazy"
+              alt="First draft wireframe"
+            />
+          </div>
+          <p>
+            Our first draft, with a large header instead of the small strip
+            before
+          </p>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Draft after feedback wireframe, scrollable"
+          >
+            <img
+              src="img/scifm-wire-3.jpg"
+              width="1044"
+              height="4138"
+              loading="lazy"
+              alt="Draft after feedback wireframe"
+            />
+          </div>
+          <p>Draft after feedback</p>
+        </div>
+        <div class="fig">
+          <div
+            class="tall"
+            tabindex="0"
+            role="region"
+            aria-label="Final iteration wireframe, scrollable"
+          >
+            <img
+              src="img/scifm-wire-4.jpg"
+              width="1034"
+              height="3965"
+              loading="lazy"
+              alt="Final iteration wireframe"
+            />
+          </div>
+          <p>
+            Final iteration, testing changes to the history, about and
+            sponsor sections
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="block">
+    <h2>Committee feedback</h2>
+    <div>
+      <p>
+        The committee’s feedback on the drafts shaped the final site in four
+        ways.
+      </p>
+      <ul>
+        <li>
+          <b>More focus on past conferences and media.</b> To cut
+          landing-page clutter without hiding past recordings and magazines,
+          we pulled archival media into a dedicated Library page, giving
+          people one predictable place to find past work.
+        </li>
+        <li>
+          <b>A clearer overview.</b> The header now has a short list of key
+          facts, like who founded SciFM and when.
+        </li>
+        <li>
+          <b>A history section that won’t outgrow the page.</b> The hardest
+          constraint was designing a history section that wouldn’t bloat as
+          the series grows. We capped it at three conferences and moved the
+          upcoming year into its own spotlight near the top, keeping the
+          landing page focused while the Library holds the deeper archives.
+        </li>
+        <li>
+          <b>Fewer images.</b> The committee preferred a minimal layout with
+          few images. With little photography
+          to break up the page, we leaned harder on typography, whitespace and
+          clear section grouping so the redesign wouldn’t slip back into a
+          wall of text.
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="block pic">
+    <h2>Redesign</h2>
+    <div>
+      <ul style="margin-top: 0; padding: 0; list-style: none">
+        <li>
+          <b>Header.</b> One large section about SciFM, with a
+          call-to-action button to learn more about the program.
+        </li>
+        <li><b>Next conference.</b> A new section dedicated to SciFM27.</li>
+        <li>
+          <b>Archive.</b> Instead of linking to the magazines, we added a
+          Library page within the site. The “Explore the Archive” section
+          links to it and to the YouTube channel.
+        </li>
+        <li>
+          <b>Sponsors and organizers.</b> Sponsors used to be scattered, and
+          only the most recent conference’s were listed. Now past and
+          current sponsors share one section, with a button for potential
+          sponsors to request a prospectus.
+        </li>
+      </ul>
+      <p>
+        The committee wanted a plain, universal style that could work for
+        whichever school hosts next. Each conference’s own page can then
+        carry its own styling.
+      </p>
+    </div>
+    <div class="fig">
+      <div
+        class="tall"
+        tabindex="0"
+        role="region"
+        aria-label="Full redesigned SciFM home page, scrollable"
+      >
+        <img
+          src="img/scifm-final.jpg"
+          width="1211"
+          height="4633"
+          loading="lazy"
+          alt="Full redesigned SciFM home page"
+        />
+      </div>
+      <p>Redesigned landing page</p>
+    </div>
+  </div>
+  <div class="block pic">
+    <h2>SciFM27 page</h2>
+    <div>
+      <p>
+        The page for the upcoming conference, with registration, the
+        conference focus, confirmed speakers and sponsors.
+      </p>
+      <p>
+        We wanted to use the blue and orange chosen by the committee. They
+        also wanted a background image in the hero section, since that is a
+        running theme across past conference sites.
+      </p>
+    </div>
+    <div class="fig">
+      <div
+        class="tall"
+        tabindex="0"
+        role="region"
+        aria-label="Full SciFM27 conference page, scrollable"
+      >
+        <img
+          src="img/scifm27-page.jpg"
+          width="1211"
+          height="4285"
+          loading="lazy"
+          alt="Full SciFM27 conference page"
+        />
+      </div>
+      <p>SciFM27 page</p>
+    </div>
+  </div>
+  <div class="block media">
+    <h2>SciFM27 logo</h2>
+    <div>
+      <div class="figs">
+        <div>
+          <p>
+            The original SciFM logo and its font came from the University of
+            Chicago. This year’s theme centered on pharmacy, so the MICDE
+            SciFM committee wanted a molecule or a hand, to reference either
+            the theme or last year’s logo.
+          </p>
+          <p>
+            I kept the logo’s text and turned it into a system. Each year,
+            the next host school can change the year number and color, and
+            add a graphic for that year’s theme.
+          </p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/scifm27-logo-final.png"
+            width="920"
+            height="558"
+            loading="lazy"
+            alt="Final SciFM27 logo: thin line lettering, an orange 27 and a navy molecule"
+          />
+          <p>Final logo</p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/scifm27-logo-page-2.png"
+            width="2000"
+            height="1214"
+            loading="lazy"
+            alt="Twelve SciFM27 logo drafts with robotic hands, molecules, orbits and a robot arm"
+          />
+          <p>Drafts</p>
+        </div>
+        <div class="fig">
+          <img
+            class="shot natural"
+            src="img/scifm27-logo-page-1.png"
+            width="2000"
+            height="1214"
+            loading="lazy"
+            alt="Three SciFM27 logo options, with the final as number 1, beside matching SciFM26, SciFM25 and SciFM24 logos"
+          />
+          <p>
+            Iterations after feedback. Number 1 was the final logo chosen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="block pic">
+    <h2>Outcome</h2>
+    <div>
+      <p>
+        The redesigned site is live, ready for SciFM27 in spring 2027 and
+        built for the next host university to inherit cleanly. After this
+        launch, we’ll be redesigning the main MICDE landing page and auditing
+        their education pages.
+      </p>
+    </div>
+    <div class="fig">
+      <!-- SciFM before and after slider -->
+      <div class="compare" id="compare">
+        <img
+          src="img/scifm-top-after.jpg"
+          loading="lazy"
+          alt="The redesigned SciFM site, with a short menu and a large title on a dark header"
+        />
+        <img
+          class="compare-before"
+          src="img/scifm-top-before.jpg"
+          loading="lazy"
+          alt="The original SciFM site, with a menu tab for each conference year and long paragraphs of text"
+        />
+        <input
+          type="range"
+          min="0"
+          max="100"
+          step="0.5"
+          value="50"
+          aria-label="Slide between the original site and the redesign"
+        />
+        <span class="compare-handle" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18">
+            <path
+              d="M9 6l-6 6 6 6M15 6l6 6-6 6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+      </div>
+      <p>Drag to compare the original site and the redesign</p>
+    </div>
+  </div>
+  <div class="live">
+    <a
+      class="btn"
+      href="https://www.scifmconferences.org/"
+      target="_blank"
+      rel="noopener"
+      >View live site</a
+    >
+  </div>
+  <a class="next" href="course-catalog.html"
+    >Next project: UMSI Course Catalog</a
+  >
+</div>
 
-    <script src="script.js?v=11"></script>
+<script src="script.js"></script>
   </body>
 </html>

@@ -1,28 +1,19 @@
-// Old page links
-const moved = {
-  "#mealy": "mealy.html",
-  "#scifm": "scifm.html",
-  "#course-catalog": "course-catalog.html",
-  "#client-work": "more-projects.html",
-};
-if (document.getElementById("home") && moved[location.hash])
-  location.replace(moved[location.hash]);
-
-// Card and photo tilt
+// Send old links like index.html#mealy to the new pages
 if (
-  matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches
+  document.getElementById("home") &&
+  ["mealy", "scifm", "course-catalog", "client-work"].includes(location.hash.slice(1))
 )
-  document
-    .querySelectorAll("a.ticket,.portrait,.gallery figure")
-    .forEach((t) => {
-      t.onpointermove = (e) => {
-        const r = t.getBoundingClientRect(),
-          x = (e.clientX - r.left) / r.width - 0.5,
-          y = (e.clientY - r.top) / r.height - 0.5;
-        t.style.transform = `perspective(900px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) scale(1.02)`;
-      };
-      t.onpointerleave = () => (t.style.transform = "");
-    });
+  location.replace(location.hash.slice(1).replace("client-work", "more-projects") + ".html");
+if (matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches)
+  document.querySelectorAll("a.ticket,.portrait,.gallery figure").forEach((t) => {
+    t.onpointermove = (e) => {
+      const r = t.getBoundingClientRect(),
+        x = (e.clientX - r.left) / r.width - 0.5,
+        y = (e.clientY - r.top) / r.height - 0.5;
+      t.style.transform = `perspective(900px) rotateY(${x * 9}deg) rotateX(${-y * 9}deg) scale(1.02)`;
+    };
+    t.onpointerleave = () => (t.style.transform = "");
+  });
 
 // Dark mode button
 const root = document.documentElement,
@@ -47,33 +38,18 @@ btn.onclick = () => {
     localStorage.setItem("theme", next);
   } catch (e) {}
   chosen = next;
-  if (
-    !document.startViewTransition ||
-    matchMedia("(prefers-reduced-motion:reduce)").matches
-  )
+  if (!document.startViewTransition || matchMedia("(prefers-reduced-motion:reduce)").matches)
     return go();
   const r = btn.getBoundingClientRect(),
     x = r.left + r.width / 2,
     y = r.top + r.height / 2;
-  const end = Math.hypot(
-    Math.max(x, innerWidth - x),
-    Math.max(y, innerHeight - y),
-  );
+  const end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
   document
     .startViewTransition(go)
     .ready.then(() =>
       root.animate(
-        {
-          clipPath: [
-            `circle(0px at ${x}px ${y}px)`,
-            `circle(${end}px at ${x}px ${y}px)`,
-          ],
-        },
-        {
-          duration: 600,
-          easing: "ease-in-out",
-          pseudoElement: "::view-transition-new(root)",
-        },
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${end}px at ${x}px ${y}px)`] },
+        { duration: 600, easing: "ease-in-out", pseudoElement: "::view-transition-new(root)" },
       ),
     )
     .catch(() => {});
@@ -84,29 +60,59 @@ new MutationObserver(() => {
 }).observe(root, { attributeFilter: ["data-theme"] });
 
 // Spotify player
-// Song player
-window.onSpotifyIframeApiReady = (api) => {
-  const button = document.getElementById("play");
-  const icon = document.getElementById("icon");
-  const options = {
-    uri: "spotify:track:40JQMs7D25XNqopygLGS42",
-    width: 300,
-    height: 80,
+(() => {
+  const f = document.getElementById("song-embed");
+  const own =
+    location.protocol === "file:" || (location.hostname && !/claude|anthropic/.test(location.hostname));
+  if (!f || !own) return;
+  f.hidden = false;
+  document.getElementById("play").hidden = true;
+  f.previousElementSibling.classList.add("has-embed");
+})();
+
+// Sample sound button
+(() => {
+  const b = document.getElementById("play"),
+    icon = document.getElementById("icon");
+  if (!b) return;
+  let ctx, timer;
+  function set(on) {
+    b.setAttribute("aria-pressed", on);
+    b.setAttribute("aria-label", on ? "Stop sample sound" : "Play sample sound");
+    icon.setAttribute("d", on ? "M2 2h8v8H2z" : "M2 1l9 5-9 5z");
+  }
+  function stop() {
+    clearTimeout(timer);
+    ctx && ctx.close();
+    ctx = null;
+    set(false);
+  }
+  addEventListener("hashchange", () => {
+    if (ctx) stop();
+  });
+  b.onclick = () => {
+    if (ctx) return stop();
+    const A = window.AudioContext || window.webkitAudioContext;
+    if (!A) return;
+    ctx = new A();
+    set(true);
+    [262, 330, 392, 494, 440, 392, 330, 294].forEach((f, i) => {
+      const o = ctx.createOscillator(),
+        g = ctx.createGain(),
+        t = ctx.currentTime + i * 0.32;
+      o.type = "triangle";
+      o.frequency.value = f;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(0.12, t + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
+      o.connect(g).connect(ctx.destination);
+      o.start(t);
+      o.stop(t + 0.55);
+    });
+    timer = setTimeout(stop, 3200);
   };
-  api.createController(
-    document.getElementById("song-embed"),
-    options,
-    (player) => {
-      button.onclick = () => player.togglePlay();
-      player.addListener("playback_update", (e) => {
-        const playing = !e.data.isPaused;
-        button.setAttribute("aria-pressed", playing);
-        button.setAttribute("aria-label", playing ? "Pause song" : "Play song");
-        icon.setAttribute("d", playing ? "M2 2h8v8H2z" : "M2 1l9 5-9 5z");
-      });
-    },
-  );
-};
+})();
+
 // About photo animation
 (() => {
   const el = document.querySelector(".portrait");
@@ -127,16 +133,8 @@ window.onSpotifyIframeApiReady = (api) => {
   const r = document.getElementById("proto");
   if (!r) return;
   const S = {
-    welcome: {
-      n: "Welcome",
-      i: "01",
-      s: [[32, 631, 311, 54, "Sign up", "signup"]],
-    },
-    signup: {
-      n: "Sign up",
-      i: "12",
-      s: [[30, 406, 311, 45, "Create an account", "goals", "hd"]],
-    },
+    welcome: { n: "Welcome", i: "01", s: [[32, 631, 311, 54, "Sign up", "signup"]] },
+    signup: { n: "Sign up", i: "12", s: [[30, 406, 311, 45, "Create an account", "goals", "hd"]] },
     goals: {
       n: "Goals",
       i: "02",
@@ -244,11 +242,7 @@ window.onSpotifyIframeApiReady = (api) => {
         [31, 611, 315, 41, "I'd like an overview of my nutrition"],
       ],
     },
-    ready: {
-      n: "Plan ready",
-      i: "04",
-      s: [[40, 514, 226, 53, "See my meal plan", "home", "hg"]],
-    },
+    ready: { n: "Plan ready", i: "04", s: [[40, 514, 226, 53, "See my meal plan", "home", "hg"]] },
     home: {
       n: "Dashboard",
       i: "dashboard-full",
@@ -358,11 +352,7 @@ window.onSpotifyIframeApiReady = (api) => {
         [32, 726, 311, 53, "Back to home", "home", "hd"],
       ],
     },
-    shelf: {
-      n: "Recipe shelf",
-      i: "11",
-      s: [[54, 764, 34, 34, "Home", "home", "", 8]],
-    },
+    shelf: { n: "Recipe shelf", i: "11", s: [[54, 764, 34, 34, "Home", "home", "", 8]] },
   };
   const q = (c) => r.querySelector(c),
     phone = q(".phone"),
@@ -384,8 +374,7 @@ window.onSpotifyIframeApiReady = (api) => {
   const pick = (id, b, name, rad, art) =>
     (on[id] ? art : "") +
     `<button type="button" class="big" ${box(b, rad)} data-id="${id}" aria-pressed="${!!on[id]}" aria-label="${name}"></button>`;
-  const pic = (b, f) =>
-    `<img class="st" ${box(b, 0)} alt="" src="${D}s/${f}.png">`;
+  const pic = (b, f) => `<img class="st" ${box(b, 0)} alt="" src="${D}s/${f}.png">`;
   const draw = () => {
     const c = S[cur];
     let h = "";
@@ -410,13 +399,7 @@ window.onSpotifyIframeApiReady = (api) => {
       h += pick("recipe", b, "Paste a recipe", 26, pic(b, "recipe-filled"));
     }
     if (c.g)
-      [
-        "Lighter",
-        "More protein",
-        "Less sodium",
-        "More fibre",
-        "Something else",
-      ].forEach((n, i) => {
+      ["Lighter", "More protein", "Less sodium", "More fibre", "Something else"].forEach((n, i) => {
         const b = [32, 284 + 75 * i, 311, 66];
         h += pick(
           "goal" + i,
@@ -425,23 +408,18 @@ window.onSpotifyIframeApiReady = (api) => {
           19,
           i < 4
             ? pic(b, "goal" + (i + 1))
-            : pic(
-                [32, 584, 311, 132],
-                on.typed ? "goal5-filled" : "goal5-input",
-              ),
+            : pic([32, 584, 311, 132], on.typed ? "goal5-filled" : "goal5-input"),
         );
         if (i == 4 && on.goal4 && !on.typed)
           h += `<button type="button" class="big" ${box([49, 652, 277, 46], 12)} data-id="typed" aria-label="Type your own change"></button>`;
       });
     if (c.w)
-      [
-        "Swap the cream for yogurt",
-        "Halve the oil, roast instead",
-        "Add white beans",
-      ].forEach((n, i) => {
-        const b = [32, [204, 313, 423][i], 311, 100];
-        h += pick("swap" + i, b, n, 19, pic(b, "swap" + (i + 1)));
-      });
+      ["Swap the cream for yogurt", "Halve the oil, roast instead", "Add white beans"].forEach(
+        (n, i) => {
+          const b = [32, [204, 313, 423][i], 311, 100];
+          h += pick("swap" + i, b, n, 19, pic(b, "swap" + (i + 1)));
+        },
+      );
     spots.innerHTML = h + c.s.map(link).join("");
   };
   const show = async (k) => {
@@ -458,9 +436,7 @@ window.onSpotifyIframeApiReady = (api) => {
     img.alt = "Mealy " + c.n.toLowerCase() + " screen";
     label.textContent = c.n;
     nav.hidden = !c.nav;
-    nav.innerHTML = c.nav
-      ? `<img src="${D}s/nav-home.png" alt="">` + c.f.map(link).join("")
-      : "";
+    nav.innerHTML = c.nav ? `<img src="${D}s/nav-home.png" alt="">` + c.f.map(link).join("") : "";
     draw();
     view.scrollTop = 0;
     c.s.forEach((s) => {
@@ -526,8 +502,7 @@ window.onSpotifyIframeApiReady = (api) => {
 
 // User flow zoom
 document.querySelectorAll(".flow-view").forEach((v) => {
-  const b =
-    v.nextElementSibling && v.nextElementSibling.querySelector("button");
+  const b = v.nextElementSibling && v.nextElementSibling.querySelector("button");
   if (!b) return;
   const im = v.querySelector("img");
   let drag = null,
@@ -582,10 +557,7 @@ document.querySelectorAll(".flow-view").forEach((v) => {
       c = f.querySelector("figcaption");
     m.tabIndex = 0;
     m.setAttribute("role", "button");
-    m.setAttribute(
-      "aria-label",
-      "Enlarge: " + c.textContent.trim().replace(/\s+/g, " "),
-    );
+    m.setAttribute("aria-label", "Enlarge: " + c.textContent.trim().replace(/\s+/g, " "));
   });
   let lb,
     holder,
@@ -693,8 +665,7 @@ document.querySelectorAll(".flow-view").forEach((v) => {
   let wires = 0;
   document.querySelectorAll(".tall,.pan").forEach((t) => {
     const isWire =
-      /wireframe/i.test(t.getAttribute("aria-label") || "") &&
-      !t.classList.contains("pan");
+      /wireframe/i.test(t.getAttribute("aria-label") || "") && !t.classList.contains("pan");
     if (isWire && wires++ > 0) return;
     const w = document.createElement("div");
     w.className = "tall-wrap";
@@ -705,9 +676,7 @@ document.querySelectorAll(".flow-view").forEach((v) => {
     h.setAttribute("aria-hidden", "true");
     h.innerHTML =
       '<span class="hint-text">' +
-      (t.classList.contains("pan")
-        ? "Scroll to explore"
-        : "Scroll to see the full page") +
+      (t.classList.contains("pan") ? "Scroll to explore" : "Scroll to see the full page") +
       '</span> <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5v8M2.5 6.5L6 10l3.5-3.5"/></svg>';
     w.appendChild(h);
     t.addEventListener(
@@ -755,3 +724,12 @@ if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
     video.currentTime = 0;
   });
 }
+
+// Sticky navigation turns into a glass pill after scrolling
+(() => {
+  const bar = document.getElementById("navbar");
+  if (!bar) return;
+  const update = () => bar.classList.toggle("stuck", scrollY > 24);
+  addEventListener("scroll", update, { passive: true });
+  update();
+})();

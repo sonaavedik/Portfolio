@@ -59,58 +59,54 @@ new MutationObserver(() => {
   if (root.dataset.theme !== chosen) theme(chosen);
 }).observe(root, { attributeFilter: ["data-theme"] });
 
-// Spotify player
+// Song player. The play button controls a hidden Spotify player
 (() => {
-  const f = document.getElementById("song-embed");
-  const own =
-    location.protocol === "file:" || (location.hostname && !/claude|anthropic/.test(location.hostname));
-  if (!f || !own) return;
-  f.hidden = false;
-  document.getElementById("play").hidden = true;
-  f.previousElementSibling.classList.add("has-embed");
-})();
-
-// Sample sound button
-(() => {
+  const TRACK = "40JQMs7D25XNqopygLGS42",
+    SONG = "Right Where You Want Me by Jesse McCartney";
   const b = document.getElementById("play"),
-    icon = document.getElementById("icon");
-  if (!b) return;
-  let ctx, timer;
+    icon = document.getElementById("icon"),
+    slot = document.getElementById("song-embed");
+  if (!b || !slot) return;
+  let player,
+    ready = false,
+    started = false,
+    waiting = false;
   function set(on) {
     b.setAttribute("aria-pressed", on);
-    b.setAttribute("aria-label", on ? "Stop sample sound" : "Play sample sound");
+    b.setAttribute("aria-label", (on ? "Pause " : "Play ") + SONG);
     icon.setAttribute("d", on ? "M2 2h8v8H2z" : "M2 1l9 5-9 5z");
   }
-  function stop() {
-    clearTimeout(timer);
-    ctx && ctx.close();
-    ctx = null;
-    set(false);
+  function play() {
+    if (started) player.togglePlay();
+    else player.play();
+    started = true;
   }
-  addEventListener("hashchange", () => {
-    if (ctx) stop();
-  });
   b.onclick = () => {
-    if (ctx) return stop();
-    const A = window.AudioContext || window.webkitAudioContext;
-    if (!A) return;
-    ctx = new A();
-    set(true);
-    [262, 330, 392, 494, 440, 392, 330, 294].forEach((f, i) => {
-      const o = ctx.createOscillator(),
-        g = ctx.createGain(),
-        t = ctx.currentTime + i * 0.32;
-      o.type = "triangle";
-      o.frequency.value = f;
-      g.gain.setValueAtTime(0, t);
-      g.gain.linearRampToValueAtTime(0.12, t + 0.03);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.5);
-      o.connect(g).connect(ctx.destination);
-      o.start(t);
-      o.stop(t + 0.55);
-    });
-    timer = setTimeout(stop, 3200);
+    if (ready) play();
+    else waiting = !waiting;
   };
+  window.onSpotifyIframeApiReady = (api) =>
+    api.createController(slot, { uri: "spotify:track:" + TRACK, width: 300, height: 80 }, (c) => {
+      player = c;
+      c.addListener("ready", () => {
+        ready = true;
+        if (waiting) play();
+        waiting = false;
+      });
+      c.addListener("playback_update", ({ data }) => {
+        set(!data.isPaused);
+        if (data.isPaused && data.duration && data.position >= data.duration - 500) started = false;
+      });
+    });
+  const api = document.createElement("script");
+  api.src = "https://open.spotify.com/embed/iframe-api/v1";
+  api.async = true;
+  // If Spotify is blocked, the button opens the song on Spotify instead
+  api.onerror = () => {
+    b.setAttribute("aria-label", "Open " + SONG + " on Spotify");
+    b.onclick = () => open("https://open.spotify.com/track/" + TRACK, "_blank", "noopener");
+  };
+  document.head.append(api);
 })();
 
 // About photo animation

@@ -2089,3 +2089,16 @@ html {
     background: var(--bg) !important;
   }
 }
+
+/* Hidden Spotify player, controlled by the play button */
+.song-player {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 300px;
+  height: 80px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: -1;
+}

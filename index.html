@@ -60,24 +60,14 @@
         </div>
         <!-- Spotify player -->
         <div class="player">
-          <button type="button" id="play" aria-pressed="false" aria-label="Play sample sound">
+          <button type="button" id="play" aria-pressed="false" aria-label="Play Right Where You Want Me by Jesse McCartney">
             <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
               <path id="icon" d="M2 1l9 5-9 5z" fill="currentColor" />
             </svg>
           </button>
           <p><small>Currently listening to</small><span>Right Where You Want Me, Jesse McCartney</span></p>
         </div>
-        <iframe
-          id="song-embed"
-          src="https://open.spotify.com/embed/track/40JQMs7D25XNqopygLGS42"
-          width="100%"
-          height="80"
-          frameborder="0"
-          allow="encrypted-media"
-          loading="lazy"
-          title="Spotify player: Right Where You Want Me by Jesse McCartney"
-          hidden
-        ></iframe>
+        <div class="song-player" aria-hidden="true" inert><div id="song-embed"></div></div>
         <p>
           UX research and design student, first semester,
           <a
